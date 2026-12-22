@@ -1,0 +1,50 @@
+[
+ {
+  "at": "w01/3",
+  "want": "E io?",
+  "heard": "Ayo.",
+  "err": 0.67
+ },
+ {
+  "at": "w07/2",
+  "want": "Sì. Esci.",
+  "heard": "Seis.",
+  "err": 0.67
+ },
+ {
+  "at": "w13/1",
+  "want": "Giù! Giù! Vai giù!",
+  "heard": "Ju, Ju, vai Ju.",
+  "err": 0.5
+ },
+ {
+  "at": "w13/word",
+  "want": "giù.",
+  "heard": "Ju.",
+  "err": 0.67
+ },
+ {
+  "at": "e4/4",
+  "want": "Mmm…",
+  "heard": "Mim",
+  "err": 0.33
+ },
+ {
+  "at": "e5/4",
+  "want": "Otello!",
+  "heard": "Hotello.",
+  "err": 0.17
+ },
+ {
+  "at": "e6/9",
+  "want": "Tre.",
+  "heard": "Tree.",
+  "err": 0.33
+ },
+ {
+  "at": "w39/2",
+  "want": "Ormai è sua.",
+  "heard": "Or Mayeswa.",
+  "err": 0.22
+ }
+]

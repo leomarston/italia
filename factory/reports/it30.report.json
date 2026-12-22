@@ -1,0 +1,20 @@
+[
+ {
+  "at": "e1/answer",
+  "want": "Trenta.",
+  "heard": "Tenta.",
+  "err": 0.17
+ },
+ {
+  "at": "e3/11",
+  "want": "Uno chi?",
+  "heard": "Uno key?",
+  "err": 0.5
+ },
+ {
+  "at": "e7/14",
+  "want": "Fai il serio.",
+  "heard": "File serio.",
+  "err": 0.3
+ }
+]

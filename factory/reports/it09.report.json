@@ -1,0 +1,32 @@
+[
+ {
+  "at": "w10/2",
+  "want": "E a chi?",
+  "heard": "É aqui.",
+  "err": 0.4
+ },
+ {
+  "at": "e3/answer",
+  "want": "Da Roma.",
+  "heard": "Да Рома.",
+  "err": 1.0
+ },
+ {
+  "at": "w25/2",
+  "want": "A chi?",
+  "heard": "Aqui.",
+  "err": 0.5
+ },
+ {
+  "at": "e5/answer",
+  "want": "Sei.",
+  "heard": "Say.",
+  "err": 0.67
+ },
+ {
+  "at": "e7/5",
+  "want": "A me? Marco? Ahah!",
+  "heard": "A me Marco, ah",
+  "err": 0.17
+ }
+]

@@ -1,0 +1,44 @@
+[
+ {
+  "at": "e1/4",
+  "want": "Quando?",
+  "heard": "Cuando?",
+  "err": 0.17
+ },
+ {
+  "at": "e2/13",
+  "want": "Io.",
+  "heard": "Yo",
+  "err": 0.5
+ },
+ {
+  "at": "w19/1",
+  "want": "Shh! Il cellulare!",
+  "heard": "il cellulare.",
+  "err": 0.21
+ },
+ {
+  "at": "e5/6",
+  "want": "Ahia!",
+  "heard": "Aye.",
+  "err": 0.75
+ },
+ {
+  "at": "w29/1",
+  "want": "Ciao, cara. Ciao, ciao, ciao. Ciao!",
+  "heard": "Tchau cara. Tchau tchau tchau. Tchau.",
+  "err": 0.62
+ },
+ {
+  "at": "w40/2",
+  "want": "Cioè?",
+  "heard": "Choe.",
+  "err": 0.25
+ },
+ {
+  "at": "w40/word",
+  "want": "cioè.",
+  "heard": "Choi.",
+  "err": 0.5
+ }
+]

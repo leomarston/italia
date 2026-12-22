@@ -2,14 +2,14 @@
  {
   "at": "w01/word",
   "want": "ciao.",
-  "heard": "Chao.",
+  "heard": "Chao",
   "err": 0.25
  },
  {
   "at": "w02/2",
   "want": "Sì, sì, sì!",
-  "heard": "C",
-  "err": 1.0
+  "heard": "C see.",
+  "err": 0.83
  },
  {
   "at": "w02/more1",
@@ -20,38 +20,32 @@
  {
   "at": "w02/more3",
   "want": "È un sì?",
-  "heard": "É um sim?",
+  "heard": "É um sim.",
   "err": 0.4
  },
  {
-  "at": "w03/more2",
-  "want": "Io? No, no.",
-  "heard": "Yo, no, no.",
+  "at": "w04/2",
+  "want": "No, no. Io.",
+  "heard": "No no, yo.",
   "err": 0.17
- },
- {
-  "at": "w04/1",
-  "want": "Io, io.",
-  "heard": "Eo yo",
-  "err": 0.5
  },
  {
   "at": "w04/word",
   "want": "io.",
-  "heard": "Yo.",
+  "heard": "Yo",
   "err": 0.5
  },
  {
-  "at": "e1/7",
-  "want": "Boh. Sì.",
-  "heard": "Bo, sì.",
-  "err": 0.2
+  "at": "e1/4",
+  "want": "Ah! Ciao, ciao, ciao.",
+  "heard": "Ah, chao, chao, chao.",
+  "err": 0.21
  },
  {
   "at": "w06/more1",
   "want": "Io? E tu?",
-  "heard": "Joo etu.",
-  "err": 0.4
+  "heard": "Io et tu?",
+  "err": 0.2
  },
  {
   "at": "w07/1",
@@ -62,8 +56,8 @@
  {
   "at": "w07/more1",
   "want": "Chi? Io?",
-  "heard": "Che yo.",
-  "err": 0.4
+  "heard": "Kio.",
+  "err": 0.6
  },
  {
   "at": "w08/1",
@@ -74,14 +68,14 @@
  {
   "at": "w08/2",
   "want": "E… e…",
-  "heard": "It",
+  "heard": "A",
   "err": 1.0
  },
  {
   "at": "w08/3",
   "want": "E io?",
-  "heard": "A!",
-  "err": 1.0
+  "heard": "Eyo.",
+  "err": 0.33
  },
  {
   "at": "w08/word",
@@ -90,22 +84,16 @@
   "err": 1.0
  },
  {
-  "at": "w10/3",
-  "want": "Sono Baffo. Miao.",
-  "heard": "Sono Bafo, miau.",
-  "err": 0.15
- },
- {
   "at": "e2/1",
   "want": "Chi è?",
   "heard": "Que é?",
   "err": 0.75
  },
  {
-  "at": "e2/6",
-  "want": "Io… sì, sì.",
-  "heard": "Yo, sì, sì.",
-  "err": 0.17
+  "at": "e2/2",
+  "want": "Io non…",
+  "heard": "Yo non.",
+  "err": 0.2
  },
  {
   "at": "e2/7",
@@ -114,16 +102,16 @@
   "err": 0.25
  },
  {
-  "at": "e2/answer",
-  "want": "«Mm. No.».",
-  "heard": "Mmm, no.",
-  "err": 0.25
- },
- {
   "at": "w12/1",
   "want": "Dov'è il… il… il…",
-  "heard": "Dove il il",
-  "err": 0.2
+  "heard": "Dov'è i il",
+  "err": 0.3
+ },
+ {
+  "at": "w14/3",
+  "want": "Ahia! Sì, qui.",
+  "heard": "Aya, si qui.",
+  "err": 0.22
  },
  {
   "at": "w15/more1",
@@ -132,28 +120,22 @@
   "err": 0.67
  },
  {
-  "at": "e3/7",
-  "want": "Shh.",
-  "heard": "Psh.",
-  "err": 0.67
- },
- {
   "at": "w19/1",
   "want": "Vuoi?",
-  "heard": "Voi!",
+  "heard": "Voi",
   "err": 0.25
+ },
+ {
+  "at": "w19/more1",
+  "want": "Vuoi la mia?",
+  "heard": "Voi la mie.",
+  "err": 0.22
  },
  {
   "at": "w20/more3",
   "want": "Grazie, ma resto qui.",
-  "heard": "Grazie Maze ma resto qui.",
-  "err": 0.75
- },
- {
-  "at": "e4/3",
-  "want": "Mm… La vuoi?",
-  "heard": "Mim la voi?",
-  "err": 0.25
+  "heard": "Grazie. Grazie, ma resto qui.",
+  "err": 0.88
  },
  {
   "at": "e4/answer",
@@ -164,7 +146,7 @@
  {
   "at": "w21/2",
   "want": "Caffè.",
-  "heard": "Cafe.",
+  "heard": "Cafe",
   "err": 0.2
  },
  {
@@ -176,7 +158,7 @@
  {
   "at": "w26/word",
   "want": "che.",
-  "heard": "K",
+  "heard": "Okay.",
   "err": 0.67
  },
  {
@@ -186,33 +168,15 @@
   "err": 0.5
  },
  {
-  "at": "w32/2",
-  "want": "Mm. Trenta e trenta.",
-  "heard": "Mim, treinta e trinta.",
-  "err": 0.2
+  "at": "w32/word",
+  "want": "trenta.",
+  "heard": "Treinta.",
+  "err": 0.17
  },
  {
-  "at": "w32/more2",
-  "want": "Uno e trenta, grazie.",
-  "heard": "1 e 30, grazie.",
-  "err": 0.56
- },
- {
-  "at": "w33/word",
-  "want": "con.",
-  "heard": "Kon.",
-  "err": 0.33
- },
- {
-  "at": "e7/3",
-  "want": "Io, tu e Otello.",
-  "heard": "Io tuo hotello.",
-  "err": 0.18
- },
- {
-  "at": "e7/ask",
-  "want": "Chi resta trenta giorni ha…?",
-  "heard": "Chi resta 30 giorni ha...",
-  "err": 0.27
+  "at": "w35/1",
+  "want": "Beh… ciao.",
+  "heard": "Beh, tchau.",
+  "err": 0.43
  }
 ]

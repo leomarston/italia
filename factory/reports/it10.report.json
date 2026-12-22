@@ -1,0 +1,68 @@
+[
+ {
+  "at": "w01/3",
+  "want": "Pasta.",
+  "heard": "Basta.",
+  "err": 0.2
+ },
+ {
+  "at": "w07/1",
+  "want": "Bevi.",
+  "heard": "Baby",
+  "err": 0.75
+ },
+ {
+  "at": "w10/2",
+  "want": "Oddio.",
+  "heard": "Odio.",
+  "err": 0.2
+ },
+ {
+  "at": "w10/word",
+  "want": "oddio.",
+  "heard": "Odio.",
+  "err": 0.2
+ },
+ {
+  "at": "e2/8",
+  "want": "Oddio.",
+  "heard": "Odio.",
+  "err": 0.2
+ },
+ {
+  "at": "w16/2",
+  "want": "Baffo!",
+  "heard": "Buffo.",
+  "err": 0.2
+ },
+ {
+  "at": "e5/9",
+  "want": "Io? No.",
+  "heard": "Io",
+  "err": 0.5
+ },
+ {
+  "at": "w31/3",
+  "want": "…Già?",
+  "heard": "Ja?",
+  "err": 0.67
+ },
+ {
+  "at": "w35/2",
+  "want": "Ok.",
+  "heard": "Okay.",
+  "err": 1.5
+ },
+ {
+  "at": "w35/word",
+  "want": "ok.",
+  "heard": "Okay.",
+  "err": 1.5
+ },
+ {
+  "at": "e7/3",
+  "want": "Ok.",
+  "heard": "Okay.",
+  "err": 1.5
+ }
+]

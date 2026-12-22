@@ -1,0 +1,44 @@
+[
+ {
+  "at": "e2/13",
+  "want": "Ehi!",
+  "heard": "A",
+  "err": 1.0
+ },
+ {
+  "at": "w15/2",
+  "want": "Otello.",
+  "heard": "Hotello.",
+  "err": 0.17
+ },
+ {
+  "at": "e3/12",
+  "want": "…Artisti.",
+  "heard": "Артisti.",
+  "err": 0.43
+ },
+ {
+  "at": "w20/word",
+  "want": "vi.",
+  "heard": "V",
+  "err": 0.5
+ },
+ {
+  "at": "w24/word",
+  "want": "po'.",
+  "heard": "Ball.",
+  "err": 2.0
+ },
+ {
+  "at": "e6/3",
+  "want": "Oddio!",
+  "heard": "Odio.",
+  "err": 0.2
+ },
+ {
+  "at": "e6/answer",
+  "want": "Di Enzo.",
+  "heard": "Vienzo.",
+  "err": 0.17
+ }
+]

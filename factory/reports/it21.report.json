@@ -1,0 +1,26 @@
+[
+ {
+  "at": "e1/answer",
+  "want": "Otello.",
+  "heard": "Hotello.",
+  "err": 0.17
+ },
+ {
+  "at": "w20/2",
+  "want": "Ah sì?",
+  "heard": "Ah see.",
+  "err": 0.5
+ },
+ {
+  "at": "w27/3",
+  "want": "Mio.",
+  "heard": "Mia.",
+  "err": 0.33
+ },
+ {
+  "at": "w32/2",
+  "want": "Chi è?",
+  "heard": "Que é?",
+  "err": 0.75
+ }
+]

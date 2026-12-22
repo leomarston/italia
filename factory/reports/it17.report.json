@@ -1,0 +1,14 @@
+[
+ {
+  "at": "e4/12",
+  "want": "Chi?",
+  "heard": "K",
+  "err": 1.0
+ },
+ {
+  "at": "w40/word",
+  "want": "cui.",
+  "heard": "Kuy.",
+  "err": 0.67
+ }
+]

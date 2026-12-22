@@ -1,32 +1,14 @@
 [
  {
-  "at": "w04/word",
-  "want": "ogni.",
-  "heard": "Oni.",
-  "err": 0.25
+  "at": "w07/word",
+  "want": "lo.",
+  "heard": "Law",
+  "err": 1.0
  },
  {
-  "at": "e4/3",
-  "want": "Ah. Noi in trenta.",
-  "heard": "Ah, noi in 30.",
-  "err": 0.46
- },
- {
-  "at": "e4/8",
-  "want": "E i tuoi trenta?",
-  "heard": "E i tuoi 30?",
-  "err": 0.5
- },
- {
-  "at": "w34/more3",
-  "want": "Arrivo tra dieci minuti.",
-  "heard": "Arrivo tra 10 minuti.",
-  "err": 0.25
- },
- {
-  "at": "e8/2",
-  "want": "È Baffo.",
-  "heard": "E buffo.",
-  "err": 0.17
+  "at": "e4/10",
+  "want": "Shh. Il film.",
+  "heard": "Shill film.",
+  "err": 0.22
  }
 ]

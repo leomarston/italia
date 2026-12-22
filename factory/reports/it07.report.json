@@ -1,0 +1,50 @@
+[
+ {
+  "at": "w08/1",
+  "want": "Sei!",
+  "heard": "Say.",
+  "err": 0.67
+ },
+ {
+  "at": "w08/3",
+  "want": "Eh sì. Sei.",
+  "heard": "S. C. say.",
+  "err": 0.71
+ },
+ {
+  "at": "e2/9",
+  "want": "Mio.",
+  "heard": "Meo.",
+  "err": 0.33
+ },
+ {
+  "at": "w18/2",
+  "want": "Trenta.",
+  "heard": "Treinta.",
+  "err": 0.17
+ },
+ {
+  "at": "w23/word",
+  "want": "suo.",
+  "heard": "Sua.",
+  "err": 0.33
+ },
+ {
+  "at": "w31/word",
+  "want": "ne.",
+  "heard": "Nee.",
+  "err": 0.5
+ },
+ {
+  "at": "w32/word",
+  "want": "gli.",
+  "heard": "Dlee.",
+  "err": 1.0
+ },
+ {
+  "at": "e8/10",
+  "want": "Etciù!",
+  "heard": "Echo.",
+  "err": 0.6
+ }
+]

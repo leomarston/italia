@@ -1,0 +1,86 @@
+[
+ {
+  "at": "e3/3",
+  "want": "Otello è verde.",
+  "heard": "Hotello verde.",
+  "err": 0.17
+ },
+ {
+  "at": "e4/10",
+  "want": "Miao.",
+  "heard": "Meow.",
+  "err": 0.75
+ },
+ {
+  "at": "e4/12",
+  "want": "Miao.",
+  "heard": "Meow.",
+  "err": 0.75
+ },
+ {
+  "at": "w22/2",
+  "want": "No. Te.",
+  "heard": "No.",
+  "err": 0.5
+ },
+ {
+  "at": "w23/3",
+  "want": "Le sei.",
+  "heard": "Lessey.",
+  "err": 0.4
+ },
+ {
+  "at": "w28/word",
+  "want": "fisico.",
+  "heard": "Fizico.",
+  "err": 0.17
+ },
+ {
+  "at": "e6/12",
+  "want": "Otello!",
+  "heard": "Hotello.",
+  "err": 0.17
+ },
+ {
+  "at": "e6/answer",
+  "want": "Otello.",
+  "heard": "Hotello.",
+  "err": 0.17
+ },
+ {
+  "at": "w31/2",
+  "want": "…Poi.",
+  "heard": "Boy.",
+  "err": 0.67
+ },
+ {
+  "at": "e7/9",
+  "want": "Chi?",
+  "heard": "T.",
+  "err": 1.0
+ },
+ {
+  "at": "w38/3",
+  "want": "Mio.",
+  "heard": "Meo.",
+  "err": 0.33
+ },
+ {
+  "at": "w39/2",
+  "want": "Le mie.",
+  "heard": "Lemme.",
+  "err": 0.2
+ },
+ {
+  "at": "e8/6",
+  "want": "…Ah, già.",
+  "heard": "Ah ja.",
+  "err": 0.4
+ },
+ {
+  "at": "e8/12",
+  "want": "Shh!",
+  "heard": "Sha.",
+  "err": 0.33
+ }
+]

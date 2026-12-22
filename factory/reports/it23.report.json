@@ -1,0 +1,62 @@
+[
+ {
+  "at": "e1/1",
+  "want": "Area: otto metri per quattro… trentadue!",
+  "heard": "Area 8 metri x 4, 32.",
+  "err": 0.38
+ },
+ {
+  "at": "e1/14",
+  "want": "Allora sono trentuno. Bella posizione comunque, Paola.",
+  "heard": "Allora sono 31. Bella posizione comunque Paola.",
+  "err": 0.18
+ },
+ {
+  "at": "e2/1",
+  "want": "Regola trentanove: niente computer in cucina.",
+  "heard": "Regola 39. Niente computer in cucina.",
+  "err": 0.26
+ },
+ {
+  "at": "e2/3",
+  "want": "Io ne ho trecento. Le gestisce lui.",
+  "heard": "Io ne ho 300, le gestisce lui.",
+  "err": 0.3
+ },
+ {
+  "at": "e3/1",
+  "want": "Dunque. Cinquant'anni fa c'era un treno…",
+  "heard": "Dunque, 50 anni fa c'era un treno.",
+  "err": 0.26
+ },
+ {
+  "at": "w17/2",
+  "want": "Shh. Sto creando.",
+  "heard": "Ya sto creando.",
+  "err": 0.23
+ },
+ {
+  "at": "w21/3",
+  "want": "Mio.",
+  "heard": "Meo.",
+  "err": 0.33
+ },
+ {
+  "at": "e7/3",
+  "want": "Trentotto. Ma vada diretta alla fine: si firma lì.",
+  "heard": "38. Ma vada diretta alla fine, si firma lì.",
+  "err": 0.23
+ },
+ {
+  "at": "e8/14",
+  "want": "Otello?",
+  "heard": "Hotello?",
+  "err": 0.17
+ },
+ {
+  "at": "e8/answer",
+  "want": "Ferri.",
+  "heard": "Ferry.",
+  "err": 0.2
+ }
+]

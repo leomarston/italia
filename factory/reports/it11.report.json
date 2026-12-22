@@ -1,0 +1,26 @@
+[
+ {
+  "at": "w02/2",
+  "want": "Chi, io?",
+  "heard": "Kio.",
+  "err": 0.6
+ },
+ {
+  "at": "e1/10",
+  "want": "Oddio.",
+  "heard": "Odio.",
+  "err": 0.2
+ },
+ {
+  "at": "w14/1",
+  "want": "Nemico! Nemico!",
+  "heard": "Nemiko, nemiko.",
+  "err": 0.17
+ },
+ {
+  "at": "e6/answer",
+  "want": "Sei.",
+  "heard": "Say.",
+  "err": 0.67
+ }
+]

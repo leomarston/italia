@@ -1,0 +1,56 @@
+[
+ {
+  "at": "e1/3",
+  "want": "E io?",
+  "heard": "Eyo.",
+  "err": 0.33
+ },
+ {
+  "at": "e1/7",
+  "want": "Cose.",
+  "heard": "Cause.",
+  "err": 0.5
+ },
+ {
+  "at": "e3/1",
+  "want": "Chi è?",
+  "heard": "Chia.",
+  "err": 0.25
+ },
+ {
+  "at": "w22/3",
+  "want": "Le sei.",
+  "heard": "Lise.",
+  "err": 0.4
+ },
+ {
+  "at": "w25/2",
+  "want": "A chi?",
+  "heard": "Aki?",
+  "err": 0.5
+ },
+ {
+  "at": "w25/3",
+  "want": "A me.",
+  "heard": "I'm it.",
+  "err": 1.0
+ },
+ {
+  "at": "w30/word",
+  "want": "blu.",
+  "heard": "Blue.",
+  "err": 0.33
+ },
+ {
+  "at": "w32/more3",
+  "want": "Grazie comunque.",
+  "heard": "Graci Mp. Grazie, le ringrazie comunque.",
+  "err": 1.79
+ },
+ {
+  "at": "e7/9",
+  "want": "Baffo.",
+  "heard": "Buffo",
+  "err": 0.2
+ }
+]

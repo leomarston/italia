@@ -1,0 +1,44 @@
+[
+ {
+  "at": "e2/4",
+  "want": "Aldo? Lei? …Mm. No.",
+  "heard": "Aldo, lei? No.",
+  "err": 0.18
+ },
+ {
+  "at": "e2/14",
+  "want": "E il mio?",
+  "heard": "El mio.",
+  "err": 0.17
+ },
+ {
+  "at": "e3/13",
+  "want": "Zio!",
+  "heard": "",
+  "err": 1.0
+ },
+ {
+  "at": "e3/17",
+  "want": "Tre.",
+  "heard": "Tree.",
+  "err": 0.33
+ },
+ {
+  "at": "e5/15",
+  "want": "…Zio?",
+  "heard": "See?",
+  "err": 0.67
+ },
+ {
+  "at": "e8/7",
+  "want": "Zio.",
+  "heard": "See.",
+  "err": 0.67
+ },
+ {
+  "at": "e8/answer",
+  "want": "Baffo.",
+  "heard": "Buffo.",
+  "err": 0.2
+ }
+]

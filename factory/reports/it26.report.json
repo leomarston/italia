@@ -1,0 +1,26 @@
+[
+ {
+  "at": "e2/3",
+  "want": "Sua.",
+  "heard": "Swa.",
+  "err": 0.33
+ },
+ {
+  "at": "e3/16",
+  "want": "Mangi?",
+  "heard": "Mongi",
+  "err": 0.2
+ },
+ {
+  "at": "e6/9",
+  "want": "Mio.",
+  "heard": "Meu.",
+  "err": 0.67
+ },
+ {
+  "at": "e6/10",
+  "want": "…Baffo?",
+  "heard": "Bafo.",
+  "err": 0.2
+ }
+]

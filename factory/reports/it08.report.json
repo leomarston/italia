@@ -1,0 +1,26 @@
+[
+ {
+  "at": "w12/2",
+  "want": "Sì. Ieri.",
+  "heard": "Sieri.",
+  "err": 0.17
+ },
+ {
+  "at": "w15/2",
+  "want": "Signora a chi?",
+  "heard": "Signora Key?",
+  "err": 0.36
+ },
+ {
+  "at": "w19/1",
+  "want": "Chi è?",
+  "heard": "Que é?",
+  "err": 0.75
+ },
+ {
+  "at": "w25/1",
+  "want": "Ho un'idea.",
+  "heard": "Only there.",
+  "err": 1.0
+ }
+]

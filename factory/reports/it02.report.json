@@ -1,21 +1,15 @@
 [
  {
-  "at": "w03/2",
-  "want": "No, no. Trenta minuti.",
-  "heard": "No, no, 3 minuti.",
-  "err": 0.38
- },
- {
   "at": "e1/answer",
   "want": "Otello.",
   "heard": "Hotello.",
   "err": 0.17
  },
  {
-  "at": "w06/1",
-  "want": "Regola uno: no.",
-  "heard": "Regola 1 o no.",
-  "err": 0.18
+  "at": "w07/3",
+  "want": "Due, due.",
+  "heard": "Due du.",
+  "err": 0.17
  },
  {
   "at": "w08/3",
@@ -26,14 +20,8 @@
  {
   "at": "w08/word",
   "want": "tre.",
-  "heard": "Try.",
+  "heard": "Tree.",
   "err": 0.33
- },
- {
-  "at": "e2/2",
-  "want": "Due: il letto è mio. Tre: il bagno…",
-  "heard": "2. Il letto è mio. 3. Il bagno",
-  "err": 0.25
  },
  {
   "at": "e2/answer",
@@ -54,40 +42,28 @@
   "err": 0.2
  },
  {
-  "at": "w16/1",
-  "want": "Io e un bambino.",
-  "heard": "Io ho un bambino.",
-  "err": 0.17
+  "at": "w16/3",
+  "want": "Ciao!",
+  "heard": "Tchau.",
+  "err": 0.75
  },
  {
   "at": "w17/2",
   "want": "Eh?",
-  "heard": "Yeah.",
-  "err": 1.0
+  "heard": "Eh?",
+  "err": 0.5
  },
  {
-  "at": "w18/1",
-  "want": "Tre euro per un caffè?",
-  "heard": "3 euro per un caffè.",
-  "err": 0.18
- },
- {
-  "at": "w20/more2",
-  "want": "Ho tre euro.",
-  "heard": "Ho 3 euro.",
+  "at": "w17/3",
+  "want": "Mio.",
+  "heard": "Meo",
   "err": 0.33
  },
  {
-  "at": "e4/4",
-  "want": "Due euro? Per un bambino?",
-  "heard": "2 euro per un bambino",
-  "err": 0.16
- },
- {
-  "at": "e4/answer",
-  "want": "Due euro e due gelati.",
-  "heard": "2 euro e 2 gelati.",
-  "err": 0.35
+  "at": "w17/more3",
+  "want": "Com'è il gelato?",
+  "heard": "Com'è gelato?",
+  "err": 0.17
  },
  {
   "at": "w21/3",
@@ -96,16 +72,16 @@
   "err": 0.33
  },
  {
-  "at": "w23/3",
-  "want": "A letto!",
-  "heard": "Ha letto.",
-  "err": 0.17
- },
- {
   "at": "w23/word",
   "want": "a.",
   "heard": "Uh.",
   "err": 2.0
+ },
+ {
+  "at": "w25/2",
+  "want": "Lì.",
+  "heard": "Lee.",
+  "err": 1.0
  },
  {
   "at": "w25/word",
@@ -128,7 +104,7 @@
  {
   "at": "w27/word",
   "want": "ci.",
-  "heard": "Chi",
+  "heard": "Chi.",
   "err": 0.5
  },
  {
@@ -146,8 +122,14 @@
  {
   "at": "w33/1",
   "want": "Mm. Bene.",
-  "heard": "Mimbene.",
+  "heard": "Mim bene.",
   "err": 0.17
+ },
+ {
+  "at": "e7/1",
+  "want": "Ah! Chi è?",
+  "heard": "Uh, kie.",
+  "err": 0.5
  },
  {
   "at": "w37/1",
@@ -158,7 +140,7 @@
  {
   "at": "e8/1",
   "want": "Shh. C'è lei.",
-  "heard": "Szczelei.",
+  "heard": "Szacelej.",
   "err": 0.38
  }
 ]

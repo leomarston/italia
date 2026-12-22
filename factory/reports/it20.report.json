@@ -1,0 +1,50 @@
+[
+ {
+  "at": "w04/2",
+  "want": "Io sì.",
+  "heard": "You see.",
+  "err": 1.0
+ },
+ {
+  "at": "w12/word",
+  "want": "vuoto.",
+  "heard": "Vuo.",
+  "err": 0.4
+ },
+ {
+  "at": "w13/3",
+  "want": "Mio.",
+  "heard": "Meo.",
+  "err": 0.33
+ },
+ {
+  "at": "e3/2",
+  "want": "Shh. Lavoro.",
+  "heard": "Slavoro",
+  "err": 0.22
+ },
+ {
+  "at": "w19/word",
+  "want": "mica.",
+  "heard": "Mika.",
+  "err": 0.25
+ },
+ {
+  "at": "w26/1",
+  "want": "Guarda che cielo.",
+  "heard": "Guarda Danzel che aggià cielo.",
+  "err": 1.29
+ },
+ {
+  "at": "e6/11",
+  "want": "Trentadue minuti.",
+  "heard": "32 minuti.",
+  "err": 0.6
+ },
+ {
+  "at": "e6/answer",
+  "want": "Trentadue minuti.",
+  "heard": "32 minuti.",
+  "err": 0.6
+ }
+]
