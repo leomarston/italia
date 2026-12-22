@@ -1,0 +1,56 @@
+[
+ {
+  "at": "w01/2",
+  "want": "Una linea. Trenta euro.",
+  "heard": "Una linea. 30 euro.",
+  "err": 0.33
+ },
+ {
+  "at": "e1/3",
+  "want": "Tutta.",
+  "heard": "Tuta.",
+  "err": 0.2
+ },
+ {
+  "at": "w10/3",
+  "want": "Metà caffè.",
+  "heard": "MetaKafe",
+  "err": 0.22
+ },
+ {
+  "at": "w11/word",
+  "want": "o.",
+  "heard": "Oh.",
+  "err": 1.0
+ },
+ {
+  "at": "w15/more2",
+  "want": "Ho solo dieci euro.",
+  "heard": "Ho solo 10 euro.",
+  "err": 0.33
+ },
+ {
+  "at": "w24/word",
+  "want": "più.",
+  "heard": "Pew.",
+  "err": 0.67
+ },
+ {
+  "at": "w26/1",
+  "want": "Chi è?",
+  "heard": "Que é.",
+  "err": 0.75
+ },
+ {
+  "at": "w26/word",
+  "want": "l'amico.",
+  "heard": "Lamiko",
+  "err": 0.17
+ },
+ {
+  "at": "w36/1",
+  "want": "Due gelati, dieci euro. Capisci?",
+  "heard": "Due gelati, 10 euro. Capisci?",
+  "err": 0.2
+ }
+]
