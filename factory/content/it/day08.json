@@ -581,12 +581,12 @@
        "Have you done your homework?"
       ],
       [
-       "I compiti? Non mi ricordo.",
-       "Homework? I don't remember."
+       "I compiti? Quali compiti?",
+       "Homework? What homework?"
       ],
       [
-       "Niente televisione, prima i compiti.",
-       "No TV, homework first."
+       "I compiti si fanno a casa.",
+       "Homework gets done at home."
       ]
      ]
     },
@@ -848,8 +848,8 @@
      },
      {
       "who": "pietro",
-      "t": "Devo fare i compiti. Conosci il re?",
-      "en": "I have to do my homework. Do you know the king?",
+      "t": "Ho i compiti di storia. Tu conosci il re?",
+      "en": "I've got history homework. Do you know the king?",
       "do": [
        "enter pietro CR",
        "hold pietro notebook",
@@ -1172,8 +1172,8 @@
        "The key is behind the door."
       ],
       [
-       "Cosa c'è dietro questa domanda?",
-       "What's behind this question?"
+       "Chi c'è dietro questa storia?",
+       "Who's behind all this?"
       ]
      ]
     },
@@ -1382,12 +1382,18 @@
      },
      {
       "who": "enzo",
-      "t": "Le piace ieri.",
-      "en": "She likes yesterday.",
+      "t": "Eh. Anche lei è di ieri.",
+      "en": "Well. So is she.",
       "do": [
        "cam enzo close",
        "look enzo up",
        "fx sweat enzo"
+      ],
+      "after": [
+       "cam gi mid",
+       "shake giulia",
+       "fx anger gi",
+       "sfx whoosh"
       ]
      },
      {
@@ -1595,8 +1601,8 @@
      },
      "more": [
       [
-       "Lavori anche domenica?",
-       "Are you working on Sunday too?"
+       "Lavori anche la domenica?",
+       "Do you work on Sundays too?"
       ],
       [
        "Adesso lavoro, parliamo dopo.",
@@ -1783,7 +1789,7 @@
      },
      "more": [
       [
-       "Che domanda è?",
+       "Ma che domanda è?",
        "What kind of question is that?"
       ],
       [
@@ -2199,8 +2205,8 @@
       "say": [
        {
         "who": "marco",
-        "t": "Che bella sera.",
-        "en": "What a lovely evening.",
+        "t": "È bella, Roma, di sera.",
+        "en": "Rome's lovely in the evening.",
         "do": [
          "hold marco wineglass",
          "mood marco love",
@@ -2412,8 +2418,8 @@
      },
      {
       "who": "enzo",
-      "t": "Ho un'idea. Venerdì sera suoni qui, niente conto.",
-      "en": "I have an idea. You play here Friday night, no bill.",
+      "t": "Ho un'idea. Venerdì sera suoni qui, e niente conto.",
+      "en": "I have an idea. You play here Friday night, and no bill.",
       "do": [
        "cam wide",
        "think enzo guitar",
@@ -2856,8 +2862,8 @@
      },
      {
       "who": "marco",
-      "t": "Sei seria?",
-      "en": "Are you serious?",
+      "t": "Sul serio?",
+      "en": "Seriously?",
       "do": [
        "cam marco close",
        "mood marco happy",
@@ -2919,8 +2925,8 @@
      },
      {
       "who": "marco",
-      "t": "Ma devo tornare!",
-      "en": "But I have to get back!",
+      "t": "Ma devo tornare di là!",
+      "en": "But I have to get back to my side!",
       "do": [
        "cam marco mid",
        "mood marco surprised",
@@ -3146,8 +3152,8 @@
        "There's something under the bed."
       ],
       [
-       "Ho mandato qualcosa alla mamma.",
-       "I sent something to Mum."
+       "Mangi qualcosa con noi?",
+       "Will you have something to eat with us?"
       ]
      ]
     },
@@ -3405,8 +3411,8 @@
      },
      {
       "who": "giulia",
-      "t": "Se ho tempo? Un attimo.",
-      "en": "Do I have time? Just a second.",
+      "t": "Se ho tempo domani? Un attimo.",
+      "en": "Do I have time tomorrow? Just a second.",
       "do": [
        "cam giulia mid",
        "mood giulia surprised",
@@ -3594,7 +3600,7 @@
       "say": [
        {
         "who": "enzo",
-        "t": "Non riesco ad aprire…",
+        "t": "Non riesco ad aprirlo…",
         "en": "I can't get it open…",
         "do": [
          "hold enzo jam",
@@ -3630,8 +3636,8 @@
        "I can't sleep."
       ],
       [
-       "Riesci a sentirmi?",
-       "Can you hear me?"
+       "Riesci a venire domani?",
+       "Can you make it tomorrow?"
       ],
       [
        "Ieri non sono riuscito a chiamarti.",
@@ -3874,8 +3880,8 @@
      },
      {
       "who": "ded",
-      "t": "Voglio il mio libro. È lì, sul letto.",
-      "en": "I want my book. It's over there, on the bed.",
+      "t": "Voglio il mio libro. È di là, sul letto.",
+      "en": "I want my book. It's over there, on my bed.",
       "do": [
        "cam ded mid",
        "hold ded none",

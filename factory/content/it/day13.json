@@ -123,8 +123,8 @@
        "The bus hasn't moved for ten minutes."
       ],
       [
-       "Qui non si muove mai niente.",
-       "Nothing ever moves around here."
+       "Dai, muoviti, sono già tutti in macchina.",
+       "Come on, get moving, everyone's already in the car."
       ],
       [
        "Si è mosso qualcosa lì dietro.",
@@ -188,8 +188,8 @@
        "Don't push, there's room for everyone."
       ],
       [
-       "Piano, non spingere.",
-       "Easy, don't push."
+       "Spingi, spingi, ci siamo quasi!",
+       "Push, push, we're nearly there!"
       ],
       [
        "Qualcuno mi ha spinto.",
@@ -258,7 +258,7 @@
       ],
       [
        "Forza Roma, sempre.",
-       "Come on Roma, always."
+       "Go Roma, always."
       ]
      ]
     },
@@ -530,7 +530,7 @@
      },
      {
       "who": "giulia",
-      "t": "Marco. Cosa hai toccato?",
+      "t": "Marco. Che hai toccato?",
       "en": "Marco. What did you touch?",
       "do": [
        "cam wide"
@@ -1851,8 +1851,8 @@
       },
       "props": [
        "t=table@C",
-       "a=icecream@CL*.9 on:t",
-       "b=icecream@CR*.9 on:t"
+       "a=icecream@CL*.75 on:t",
+       "b=icecream@C*.75 on:t"
       ],
       "say": [
        {
@@ -2423,8 +2423,8 @@
      },
      "more": [
       [
-       "Mi scrivi il tuo numero?",
-       "Will you write down your number for me?"
+       "Mi dai il tuo numero?",
+       "Can I have your number?"
       ],
       [
        "Scusi, ho sbagliato numero.",
@@ -2549,8 +2549,8 @@
      },
      "more": [
       [
-       "Ci vediamo dopo, alle otto.",
-       "See you later, at eight."
+       "Allora ci vediamo alle otto.",
+       "See you at eight, then."
       ],
       [
        "Ho lavorato otto ore, sono morta.",
@@ -3217,8 +3217,8 @@
      },
      {
       "who": "pietro",
-      "t": "Aldo mi ha dato del denaro per inviarla.",
-      "en": "Aldo gave me money to post it.",
+      "t": "Ho ricevuto del denaro per inviarla. Da Aldo.",
+      "en": "I received a sum of money to send it. From Aldo.",
       "do": [
        "cam pietro mid",
        "mood pietro neutral",
@@ -3227,8 +3227,8 @@
      },
      {
       "who": "marco",
-      "t": "E tu non l'hai inviata?",
-      "en": "And you didn't post it?",
+      "t": "E tu?",
+      "en": "And you?",
       "do": [
        "cam marco close",
        "mood marco surprised",
@@ -3560,8 +3560,8 @@
       "set": "stairwell",
       "time": "day",
       "cast": {
-       "rosa": "CR",
-       "giulia": "OFFL"
+       "rosa": "L",
+       "giulia": "OFFR"
       },
       "props": [],
       "say": [
@@ -3572,8 +3572,9 @@
         "do": [
          "cam wide",
          "mood rosa thinking",
-         "look rosa right",
-         "enter giulia L",
+         "look rosa left",
+         "enter giulia R",
+         "sfx steps",
          "look giulia rosa",
          "mood giulia neutral"
         ]
@@ -3721,8 +3722,8 @@
      },
      {
       "who": "marco",
-      "t": "Trenta euro! E adesso che ci fai?",
-      "en": "Thirty euros! So what are you going to do with it?",
+      "t": "Trenta euro! E che ci fai?",
+      "en": "Thirty euros! And what are you doing with it?",
       "do": [
        "cam marco mid",
        "hold marco none",
@@ -3732,8 +3733,8 @@
      },
      {
       "who": "giulia",
-      "t": "Già fatto. La cena.",
-      "en": "Already done it. Dinner.",
+      "t": "La cena.",
+      "en": "Dinner.",
       "do": [
        "cam wide",
        "hold giulia none",
@@ -3757,8 +3758,8 @@
      },
      {
       "who": "giulia",
-      "t": "Fermo. La condividiamo: metà mia, metà tua.",
-      "en": "Wait. We're sharing it: my half, your half.",
+      "t": "Fermo. La pizza si condivide: metà mia, metà tua.",
+      "en": "Hold it. Pizza gets shared: my half, your half.",
       "do": [
        "cam wide",
        "gest giulia raise",
@@ -4316,8 +4317,8 @@
      },
      {
       "who": "rosa",
-      "t": "Io? È solo un gioco.",
-      "en": "Me? It's only a game.",
+      "t": "Quale carta? È solo un gioco.",
+      "en": "What card? It's only a game.",
       "do": [
        "cam rosa close",
        "hold rosa none",

@@ -189,7 +189,7 @@
      },
      {
       "who": "marco",
-      "t": "Io torno a dormire. Tu invece?",
+      "t": "Io torno a dormire. Tu invece che fai?",
       "en": "I'm going back to bed. What about you?",
       "do": [
        "cam marco mid",
@@ -200,8 +200,8 @@
      },
      {
       "who": "giulia",
-      "t": "No, no… È presto…",
-      "en": "No, no… It's early…",
+      "t": "Io resto sveglia… È presto…",
+      "en": "I'm staying up… It's early…",
       "do": [
        "cam giulia close",
        "mood giulia sleepy",
@@ -418,8 +418,8 @@
      },
      {
       "who": "enzo",
-      "t": "Non ci credo. E tu come facevi a saperlo?",
-      "en": "I don't believe it. How could you know?",
+      "t": "Non ci credo. E tu come l'hai capito?",
+      "en": "I don't believe it. How did you figure that out?",
       "do": [
        "cam enzo close",
        "look enzo pietro",
@@ -495,8 +495,8 @@
      },
      {
       "who": "enzo",
-      "t": "Che bel regalo! Ma il gelato lo offri proprio a tutti?",
-      "en": "What a lovely present! You're really buying ice cream for everybody?",
+      "t": "Gelato per tutti? E offri tu?",
+      "en": "Ice cream for everybody? And you're paying?",
       "do": [
        "cam wide",
        "sfx music",
@@ -524,8 +524,8 @@
      },
      {
       "who": "rosa",
-      "t": "E dei mille euro, cosa resta?",
-      "en": "And what's left of the thousand euros?",
+      "t": "E quanto ti resta?",
+      "en": "And how much have you got left?",
       "do": [
        "cam rosa close",
        "look rosa pietro",
@@ -631,7 +631,7 @@
       "t": "E dove? Non c'è fretta.",
       "en": "Where to? There's no hurry.",
       "do": [
-       "cam giulia mid",
+       "cam giulia close",
        "look giulia dima",
        "mood giulia neutral"
       ]
@@ -688,8 +688,8 @@
      },
      {
       "who": "pietro",
-      "t": "Mia madre ha una stanza libera. Di sopra, a sinistra.",
-      "en": "My mum has a room free. Upstairs, on the left.",
+      "t": "Da noi c'è di nuovo una stanza libera. Di sopra, a sinistra.",
+      "en": "We've got a room free again. Upstairs, on the left.",
       "do": [
        "cam wide",
        "enter pietro L",
@@ -746,7 +746,7 @@
       "t": "«Ciao, amore…»",
       "en": "“Bye, my love…”",
       "do": [
-       "cam giulia mid",
+       "cam giulia close",
        "mood giulia surprised",
        "look giulia pietro"
       ],
@@ -812,7 +812,7 @@
       "t": "Ciao, Giulia!",
       "en": "Bye, Giulia!",
       "do": [
-       "cam giulia mid",
+       "cam giulia close",
        "look giulia up",
        "mood giulia surprised"
       ],
@@ -907,8 +907,8 @@
      },
      {
       "who": "rosa",
-      "t": "Giorno dieci: esce con il giornale.",
-      "en": "Day ten: goes out with the newspaper.",
+      "t": "Giorno dieci: esce con il giornale. Anche il giorno dopo.",
+      "en": "Day ten: goes out with the newspaper. The day after, too.",
       "do": [
        "cam rosa mid",
        "look rosa down",
@@ -942,8 +942,8 @@
      },
      {
       "who": "rosa",
-      "t": "Varie: canta di notte. Ruba le carte.",
-      "en": "Various: sings at night. Steals cards.",
+      "t": "Varie: canta di notte. Ruba a carte.",
+      "en": "Various: sings at night. Cheats at cards.",
       "do": [
        "cam rosa mid",
        "look rosa down",
@@ -975,8 +975,8 @@
      },
      {
       "who": "ded",
-      "t": "E dietro? Vedo che hai scritto anche dietro.",
-      "en": "And the back? I can see you've written on the back, too.",
+      "t": "E dietro? C'è scritto qualcosa anche dietro.",
+      "en": "And the back? There's something on the back, too.",
       "do": [
        "cam wide",
        "gest ded rest",
@@ -1037,8 +1037,8 @@
      },
      {
       "who": "ded",
-      "t": "E la decisione?",
-      "en": "And your decision?",
+      "t": "E quindi? Rimango?",
+      "en": "So? Am I staying?",
       "do": [
        "cam ded close",
        "look ded rosa",
@@ -1234,8 +1234,8 @@
      },
      {
       "who": "ded",
-      "t": "Io ormai sto di là. Qualcuno deve restare con lui.",
-      "en": "I live over there now. Somebody has to stay with him.",
+      "t": "Io ormai sto di là. E lui da solo non può restare.",
+      "en": "I live over there now. And he can't stay here on his own.",
       "do": [
        "cam wide",
        "gest marco rest",
@@ -1335,8 +1335,8 @@
      },
      {
       "who": "ded",
-      "t": "Torno qui. E il letto è solo mio.",
-      "en": "I come back here. And the bed is all mine.",
+      "t": "Torno qui. E il letto è mio.",
+      "en": "I come back here. And the bed is mine.",
       "do": [
        "cam ded close",
        "look ded giulia",
@@ -1446,8 +1446,8 @@
      },
      {
       "who": "enzo",
-      "t": "Suona, dai! Questa sera non paga nessuno.",
-      "en": "Come on, play! Nobody's paying tonight.",
+      "t": "Suona, dai! Oggi non paga nessuno.",
+      "en": "Come on, play! Nobody's paying today.",
       "do": [
        "cam wide",
        "mood enzo happy",
@@ -1495,7 +1495,7 @@
      },
      {
       "who": "marco",
-      "t": "«Alle cinque tu sei sveglia già. Lo dici tu, ma non è la verità.»",
+      "t": "«Alle cinque sei sveglia già. Lo dici tu, ma non è la verità.»",
       "en": "“At five you're already up. So you say, but it isn't true.”",
       "do": [
        "cam marco mid",
@@ -1743,8 +1743,8 @@
     "say": [
      {
       "who": "giulia",
-      "t": "Senti. Cominciamo di nuovo. Tu sei Marco?",
-      "en": "Listen. Let's start again. You're Marco?",
+      "t": "Senti. Facciamo da capo. Tu sei Marco?",
+      "en": "Listen. Let's start over. You're Marco?",
       "do": [
        "cam wide",
        "mood giulia neutral",
@@ -2052,8 +2052,8 @@
      },
      {
       "who": "rosa",
-      "t": "Vuoi qualcosa da mangiare?",
-      "en": "Do you want something to eat?",
+      "t": "Hai mangiato?",
+      "en": "Have you eaten?",
       "do": [
        "cam wide",
        "look rosa ded",
@@ -2064,8 +2064,8 @@
      },
      {
       "who": "ded",
-      "t": "Rosa. Ho già mangiato due volte.",
-      "en": "Rosa. I've already eaten twice.",
+      "t": "Due volte, Rosa.",
+      "en": "Twice, Rosa.",
       "do": [
        "cam ded close",
        "look ded rosa",
@@ -2103,8 +2103,8 @@
      },
      {
       "who": "dima",
-      "t": "Mamma? Ho una stanza. …Quanti metri? Non lo so. È bella.",
-      "en": "Mum? I've got a room. …How many square metres? I don't know. It's nice.",
+      "t": "Mamma? Ho una stanza. …Quanti metri? Non lo so. È blu.",
+      "en": "Mum? I've got a room. …How many square metres? I don't know. It's blue.",
       "do": [
        "cam wide",
        "hold dima phone",

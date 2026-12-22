@@ -51,8 +51,8 @@
      },
      "more": [
       [
-       "Fare la spesa in centro è troppo caro.",
-       "Food shopping in the centre is too expensive."
+       "Fare la spesa in centro costa troppo.",
+       "Food shopping in the centre costs too much."
       ],
       [
        "Oggi la spesa la fai tu.",
@@ -180,7 +180,7 @@
        "My phone's never charged."
       ],
       [
-       "L'auto è già carica, non c'è spazio.",
+       "La macchina è già carica, non c'è posto.",
        "The car's already loaded, there's no room."
       ],
       [
@@ -195,11 +195,11 @@
       "set": "dacha",
       "time": "day",
       "cast": {
-       "marco": "CL",
-       "rosa": "CR"
+       "marco": "L",
+       "rosa": "C"
       },
       "props": [
-       "a=tree@RR*1.3"
+       "a=tree@R*1.5"
       ],
       "say": [
        {
@@ -223,7 +223,8 @@
          "cam rosa mid",
          "look rosa marco",
          "mood rosa neutral",
-         "nod rosa"
+         "nod rosa",
+         "gest rosa point"
         ]
        },
        {
@@ -234,7 +235,8 @@
          "cam wide",
          "look marco a",
          "look rosa a",
-         "mood marco confused"
+         "mood marco confused",
+         "gest rosa rest"
         ],
         "after": [
          "look marco rosa",
@@ -328,18 +330,18 @@
     "set": "stairwell",
     "time": "day",
     "cast": {
-     "rosa": "OFFR",
-     "giulia": "OFFR"
+     "rosa": "OFFL",
+     "giulia": "OFFL"
     },
     "props": [],
     "say": [
      {
       "do": [
        "cam wide",
-       "enter rosa L",
+       "enter rosa R",
        "hold rosa groceries",
        "mood rosa angry",
-       "look rosa left",
+       "look rosa right",
        "prop s=sack@C*1.1 slide",
        "prop u=word:ANIMALI@C*.5 slide",
        "sfx steps",
@@ -353,7 +355,7 @@
       "en": "Rosa! You're loaded up like a…",
       "do": [
        "cam wide",
-       "enter giulia R pop",
+       "enter giulia L pop",
        "sfx door",
        "mood giulia surprised",
        "look giulia rosa",
@@ -508,7 +510,7 @@
       "en": "Better not. I've already had breakfast.",
       "do": [
        "cam wide",
-       "look rosa left",
+       "look rosa right",
        "mood rosa scared",
        "gest giulia rest"
       ],
@@ -516,14 +518,14 @@
        "unprop u",
        "unprop s",
        "hold rosa sack",
-       "exit rosa left",
+       "exit rosa right",
        "sfx door"
       ]
      },
      {
       "do": [
        "cam wide",
-       "look giulia left",
+       "look giulia right",
        "mood giulia thinking"
       ],
       "wait": 1.0
@@ -535,7 +537,7 @@
       "off": true,
       "do": [
        "cam giulia close",
-       "look giulia left",
+       "look giulia right",
        "hold giulia notebook"
       ],
       "after": [
@@ -598,6 +600,7 @@
         "en": "Why?",
         "do": [
          "cam wide",
+         "spin enzo",
          "look enzo right",
          "mood enzo confused"
         ],
@@ -671,7 +674,8 @@
         "do": [
          "cam marco mid",
          "look marco rosa",
-         "mood marco scared"
+         "mood marco scared",
+         "think marco trafficlight"
         ]
        },
        {
@@ -981,8 +985,8 @@
      },
      {
       "who": "dima",
-      "t": "Belle scarpe. Un amico di papà le aveva così.",
-      "en": "Nice boots. A friend of my dad's had some like that.",
+      "t": "Belle scarpe. Un amico di papà aveva le stesse.",
+      "en": "Nice boots. A friend of my dad's had the same ones.",
       "do": [
        "cam wide",
        "look dima b",
@@ -991,8 +995,8 @@
      },
      {
       "who": "ded",
-      "t": "Sono comuni.",
-      "en": "They're very common.",
+      "t": "Ce le hanno tutti.",
+      "en": "Everybody's got them.",
       "off": true,
       "do": [
        "cam n mid",
@@ -1001,8 +1005,8 @@
      },
      {
       "who": "dima",
-      "t": "Per noi era un membro della famiglia.",
-      "en": "He was one of the family, for us.",
+      "t": "Per noi era quasi un membro della famiglia.",
+      "en": "He was practically one of the family.",
       "do": [
        "cam dima mid",
        "look dima up",
@@ -1551,8 +1555,8 @@
      },
      {
       "who": "enzo",
-      "t": "Nessuno! Dicevo uno zio così. Mica uno zio reale.",
-      "en": "Nobody! I meant just any uncle. Not a real uncle.",
+      "t": "Nessuno! Dicevo uno zio a caso. Mica uno reale.",
+      "en": "Nobody! I meant some random uncle. Not a real one.",
       "do": [
        "cam enzo mid",
        "look enzo up",
@@ -1670,20 +1674,20 @@
      }
     ],
     "ask": {
-     "q": "Quando ha visto lo zio, Enzo?",
-     "en": "When did Enzo see the uncle?",
+     "q": "Da quando Enzo non vede lo zio?",
+     "en": "How long is it since Enzo last saw the uncle?",
      "a": [
-      "Ieri",
-      "Yesterday"
+      "Da ieri",
+      "Since yesterday"
      ],
      "no": [
       [
-       "Un mese fa",
-       "A month ago"
+       "Da un mese",
+       "A month"
       ],
       [
-       "Mai",
-       "Never"
+       "Da dieci anni",
+       "Ten years"
       ]
      ]
     }
@@ -1738,8 +1742,8 @@
        "I was the tallest in the class."
       ],
       [
-       "In classe avevamo dieci ragazzi.",
-       "We had ten boys in our class."
+       "In classe eravamo in trenta.",
+       "There were thirty of us in the class."
       ],
       [
        "È nella tua classe, vero?",
@@ -2445,7 +2449,7 @@
        },
        {
         "who": "giulia",
-        "t": "Certo che riesco. Te lo dimostro subito, guarda, basta…",
+        "t": "Certo che ci riesco. Te lo dimostro subito, guarda, basta…",
         "en": "Of course I can. I'll prove it right now, look, you just…",
         "do": [
          "cam giulia mid",
@@ -2523,6 +2527,9 @@
          "cam rosa close",
          "look rosa cam",
          "mood rosa neutral"
+        ],
+        "after": [
+         "look rosa d"
         ]
        },
        {
@@ -2531,12 +2538,19 @@
         "en": "Mine.",
         "do": [
          "cam wide",
-         "enter boris RR",
+         "enter boris C pop",
+         "sfx boing",
          "look boris d",
          "mood boris smug",
          "look giulia boris",
          "look rosa boris",
          "mood giulia surprised"
+        ],
+        "after": [
+         "shake boris",
+         "mood boris confused",
+         "look rosa cam",
+         "mood rosa smug"
         ]
        }
       ]
@@ -2575,7 +2589,7 @@
     "say": [
      {
       "who": "marco",
-      "t": "O lo dice Lei, o lo dico io.",
+      "t": "O glielo dice Lei, o glielo dico io.",
       "en": "Either you tell her or I do.",
       "do": [
        "cam wide",
@@ -2665,8 +2679,8 @@
      },
      {
       "who": "ded",
-      "t": "Proprio tu parli di bugie?",
-      "en": "You of all people are talking about lies?",
+      "t": "Di bugie? Senti chi parla.",
+      "en": "Lies? Look who's talking.",
       "do": [
        "cam ded close",
        "look ded marco",
@@ -2796,9 +2810,19 @@
        "marco": "OFFR"
       },
       "props": [
-       "b=bed@C*1.1"
+       "m=clothespile@C*1.1",
+       "n=trashbin@CR*.9"
       ],
       "say": [
+       {
+        "do": [
+         "cam wide",
+         "hold giulia broom",
+         "look giulia m",
+         "mood giulia angry"
+        ],
+        "wait": 1.1
+       },
        {
         "who": "giulia",
         "t": "Ho trasformato la tua camera.",
@@ -2807,9 +2831,12 @@
          "cam wide",
          "hold giulia broom",
          "mood giulia smug",
+         "unprop m poof",
+         "unprop n poof",
+         "prop b=bed@C*1.1 pop",
+         "sfx whoosh",
          "look giulia right",
          "enter marco R",
-         "sfx door",
          "mood marco surprised",
          "look marco b"
         ]
@@ -2903,8 +2930,8 @@
        "There's nobody in the hall."
       ],
       [
-       "La sala è aperta da martedì.",
-       "The hall's been open since Tuesday."
+       "La sala grande è al primo piano.",
+       "The big hall is on the first floor."
       ],
       [
        "La sala era piena di studenti russi.",
@@ -3233,8 +3260,8 @@
      },
      {
       "who": "dima",
-      "t": "Lei non c'è più. Alle nove arriva il cliente russo.",
-      "en": "You're gone. The Russian client gets here at nine.",
+      "t": "Lei non c'è più. Alle nove chiama il cliente russo.",
+      "en": "You're gone. The Russian client's calling at nine.",
       "do": [
        "cam dima mid",
        "look dima giulia",
@@ -3730,8 +3757,8 @@
     "set": "stairwell",
     "time": "night",
     "cast": {
-     "ded": "OFFL",
-     "rosa": "OFFL"
+     "ded": "OFFR",
+     "rosa": "OFFR"
     },
     "props": [],
     "say": [
@@ -3742,8 +3769,8 @@
        "enter ded C",
        "hold ded moka",
        "mood ded scared",
-       "look ded right",
-       "enter rosa L pop",
+       "look ded left",
+       "enter rosa R pop",
        "mood rosa neutral",
        "look rosa ded"
       ],
@@ -3775,9 +3802,9 @@
       "en": "One… two… three…",
       "do": [
        "cam wide",
-       "move ded CR",
+       "move ded CL",
        "sfx steps",
-       "look ded right",
+       "look ded left",
        "look rosa ded"
       ]
      },
@@ -3823,9 +3850,9 @@
       ],
       "after": [
        "cam wide",
-       "exit rosa left",
+       "exit rosa right",
        "sfx door",
-       "look ded right",
+       "look ded left",
        "mood ded scared"
       ]
      },
@@ -3855,8 +3882,8 @@
        "set": "stairwell",
        "time": "night",
        "cast": {
-        "ded": "CR",
-        "rosa": "OFFL"
+        "ded": "CL",
+        "rosa": "OFFR"
        },
        "props": []
       }
@@ -3869,8 +3896,8 @@
        "cam wide",
        "hold ded moka",
        "mood ded sad",
-       "look ded right",
-       "enter rosa L pop",
+       "look ded left",
+       "enter rosa R pop",
        "sfx door",
        "look rosa ded",
        "mood rosa neutral"
@@ -3924,7 +3951,7 @@
       "en": "And if it goes badly, there's pasta.",
       "do": [
        "cam wide",
-       "move rosa CL",
+       "move rosa CR",
        "sfx steps",
        "look rosa ded",
        "mood rosa happy"
@@ -3941,16 +3968,16 @@
       ],
       "after": [
        "cam wide",
-       "look ded right",
+       "look ded left",
        "mood ded happy",
-       "move rosa L"
+       "move rosa R"
       ]
      },
      {
       "do": [
        "cam ded mid",
        "gest ded raise",
-       "look ded right",
+       "look ded left",
        "mood ded scared"
       ],
       "wait": 1.3
@@ -3967,7 +3994,7 @@
       ],
       "after": [
        "cam wide",
-       "exit ded left",
+       "exit ded right",
        "sfx steps",
        "look rosa cam"
       ]
@@ -4008,74 +4035,71 @@
     {
      "id": "incontro",
      "clip": {
-      "set": "vicolo",
-      "time": "evening",
+      "set": "cafe",
+      "time": "day",
       "cast": {
-       "pietro": "C",
-       "gosha": "L",
-       "boris": "R"
+       "dima": "L",
+       "giulia": "R"
       },
-      "props": [],
+      "props": [
+       "t=table@C*.9",
+       "q=espresso@CR*.4 on:t"
+      ],
       "say": [
        {
-        "who": "pietro",
-        "t": "Ed ecco l'incontro dell'anno!",
-        "en": "And here it is, the match of the year!",
+        "who": "dima",
+        "t": "Scusi, Paola, questo tavolo mi serve. Ho un incontro.",
+        "en": "Sorry, Paola, I need this table. I've got a meeting.",
         "do": [
          "cam wide",
-         "mood pietro neutral",
-         "gest pietro raise",
-         "look pietro cam",
-         "mood gosha angry",
-         "look gosha boris",
-         "mood boris neutral",
-         "look boris cam",
-         "sfx cheer"
+         "hold dima folder",
+         "mood dima happy",
+         "look dima giulia",
+         "mood giulia neutral",
+         "look giulia dima",
+         "think dima handshake"
         ]
        },
        {
-        "who": "gosha",
-        "t": "Nemico!",
-        "en": "Enemy!",
+        "who": "giulia",
+        "t": "Con chi?",
+        "en": "Who with?",
         "do": [
-         "cam gosha close",
-         "gest pietro rest",
-         "look gosha boris",
-         "mood gosha angry"
-        ],
-        "after": [
-         "sfx ding"
+         "cam giulia mid",
+         "look giulia dima",
+         "mood giulia neutral"
         ]
        },
        {
-        "who": "boris",
-        "t": "Mio.",
-        "en": "Mine.",
+        "who": "dima",
+        "t": "Con una certa Giulia.",
+        "en": "Somebody called Giulia.",
         "do": [
-         "cam boris close",
-         "look boris gosha",
-         "mood boris smug"
+         "cam dima mid",
+         "hold dima phone",
+         "look dima down",
+         "mood dima thinking"
         ],
         "after": [
-         "cam wide",
-         "exit gosha left",
-         "look pietro cam"
+         "cam giulia close",
+         "look giulia cam",
+         "mood giulia angry"
         ]
        }
       ]
      },
      "more": [
       [
-       "Spero di vincere l'incontro.",
-       "I hope I win the match."
+       "L'incontro è alle nove in punto.",
+       "The meeting's at nine o'clock sharp."
       ],
       [
        "È stato un bell'incontro.",
-       "It was a good match."
+       "It was a nice meeting."
       ],
       [
        "Abbiamo un incontro in tribunale.",
-       "We've got a meeting at the courthouse."
+       "We have a meeting at the courthouse."
       ]
      ]
     },
@@ -4164,8 +4188,8 @@
        },
        {
         "who": "marco",
-        "t": "Aspetto da tre ore.",
-        "en": "I've been waiting for three hours.",
+        "t": "Eh. Sono qui da tre ore.",
+        "en": "Well. I've been here for three hours.",
         "do": [
          "cam marco close",
          "look marco enzo",
@@ -4186,8 +4210,8 @@
        "You look better today."
       ],
       [
-       "Ti aspetto davanti al negozio.",
-       "I'll wait for you outside the shop."
+       "L'aspetto non è tutto.",
+       "Looks aren't everything."
       ],
       [
        "Ha un bell'aspetto, questo vino.",
@@ -4317,8 +4341,8 @@
        "I'm the older sister."
       ],
       [
-       "Il fratello maggiore fa sempre il contrario.",
-       "The older brother always does the opposite."
+       "Il problema maggiore è il tempo.",
+       "The biggest problem is time."
       ]
      ]
     }
@@ -4331,9 +4355,9 @@
     "set": "stairwell",
     "time": "night",
     "cast": {
-     "ded": "OFFL",
-     "giulia": "OFFR",
-     "gosha": "OFFL"
+     "ded": "OFFR",
+     "giulia": "OFFL",
+     "gosha": "OFFR"
     },
     "props": [],
     "say": [
@@ -4347,11 +4371,11 @@
      {
       "do": [
        "cam wide",
-       "enter giulia R pop",
+       "enter giulia L pop",
        "hold giulia notebook",
-       "enter ded CL pop",
+       "enter ded CR pop",
        "hold ded moka",
-       "enter gosha L pop",
+       "enter gosha RR pop",
        "sfx door",
        "look giulia down",
        "look ded down",
@@ -4434,8 +4458,8 @@
      },
      {
       "who": "giulia",
-      "t": "Quasi un mese.",
-      "en": "Nearly a month.",
+      "t": "Di quasi un mese.",
+      "en": "By nearly a month.",
       "do": [
        "cam giulia close",
        "look giulia ded",
@@ -4495,7 +4519,7 @@
      {
       "do": [
        "cam ded close",
-       "look ded left",
+       "look ded right",
        "look ded cam",
        "mood ded scared",
        "fx sweat ded"

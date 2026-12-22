@@ -54,8 +54,8 @@
      },
      {
       "who": "ded",
-      "t": "Quello delle nove. Un altro non c'è.",
-      "en": "The nine o'clock. There isn't another one.",
+      "t": "Quello delle nove. Perché, ce n'è un altro?",
+      "en": "The nine o'clock. Why, is there another one?",
       "do": [
        "cam ded mid",
        "look ded giulia",
@@ -99,7 +99,7 @@
      },
      {
       "who": "enzo",
-      "t": "Dentro tutti! Guido io.",
+      "t": "Tutti dentro! Guido io.",
       "en": "Everybody in! I'm driving.",
       "do": [
        "cam wide",
@@ -194,8 +194,8 @@
      },
      {
       "who": "dima",
-      "t": "…Che c'è? Avete bisogno di qualcosa?",
-      "en": "…What is it? Do you need something?",
+      "t": "…Che c'è? Perché mi guardate così?",
+      "en": "…What? Why are you all looking at me like that?",
       "do": [
        "cam dima mid",
        "look dima giulia",
@@ -215,8 +215,8 @@
      },
      {
       "who": "dima",
-      "t": "Ho anche un incontro! Con il cliente russo. Alle nove!",
-      "en": "I also have a meeting! With the Russian client. At nine!",
+      "t": "Ho anche un appuntamento! Con il cliente russo. Alle nove!",
+      "en": "I've also got an appointment! With the Russian client. At nine!",
       "do": [
        "cam dima mid",
        "look dima giulia",
@@ -225,8 +225,8 @@
      },
      {
       "who": "ded",
-      "t": "Anch'io ho un incontro alle nove.",
-      "en": "I have a meeting at nine, too.",
+      "t": "Anch'io ho un appuntamento alle nove.",
+      "en": "I've got a date at nine, too.",
       "do": [
        "cam ded close",
        "look ded dima",
@@ -377,8 +377,8 @@
      },
      {
       "who": "enzo",
-      "t": "No! Al contrario, a sinistra! Io qui ci guido da una vita.",
-      "en": "No! The other way, left! I've been driving here all my life.",
+      "t": "No! A sinistra! Io qui ci guido da una vita.",
+      "en": "No! Left! I've been driving here all my life.",
       "do": [
        "cam enzo close",
        "look enzo dima",
@@ -397,8 +397,8 @@
      },
      {
       "who": "enzo",
-      "t": "Il computer non è di Roma.",
-      "en": "The computer isn't from Rome.",
+      "t": "Lui non è di Roma.",
+      "en": "He isn't from Rome.",
       "do": [
        "cam enzo close",
        "look enzo cam",
@@ -484,8 +484,8 @@
      },
      {
       "who": "ded",
-      "t": "Quasi otto e mezza!",
-      "en": "Nearly half past eight!",
+      "t": "Sono quasi le otto e mezza!",
+      "en": "It's nearly half past eight!",
       "do": [
        "cam enzo close",
        "look enzo cam",
@@ -597,8 +597,8 @@
      },
      {
       "who": "dima",
-      "t": "Ma il telefono è morto…",
-      "en": "But the phone's dead…",
+      "t": "Ma… mi è morto il telefono.",
+      "en": "But… my phone's dead.",
       "do": [
        "cam dima mid",
        "hold dima phone",
@@ -619,8 +619,8 @@
      },
      {
       "who": "dima",
-      "t": "Da ieri sera.",
-      "en": "Since last night.",
+      "t": "…Dalle otto e dieci.",
+      "en": "…Since ten past eight.",
       "do": [
        "cam dima close",
        "look dima enzo",
@@ -943,7 +943,7 @@
      },
      {
       "who": "marco",
-      "t": "Perdiamo i fiori!",
+      "t": "Stiamo perdendo i fiori!",
       "en": "We're losing the flowers!",
       "do": [
        "cam wide",
@@ -1007,8 +1007,8 @@
     "say": [
      {
       "who": "rosa",
-      "t": "Non guardarmi così. Nessuno ti ha chiesto di venire.",
-      "en": "Don't look at me like that. Nobody asked you to come.",
+      "t": "E tu che vuoi? Nessuno ti ha chiesto di venire.",
+      "en": "And what do you want? Nobody asked you to come.",
       "do": [
        "cam wide",
        "hold rosa bag",
@@ -1070,8 +1070,8 @@
      },
      {
       "who": "rosa",
-      "t": "I capelli come sono?",
-      "en": "How's my hair?",
+      "t": "Come sto?",
+      "en": "How do I look?",
       "do": [
        "cam wide",
        "hold rosa none",
@@ -1133,7 +1133,7 @@
       "t": "Ecco. Le nove.",
       "en": "There. Nine o'clock.",
       "do": [
-       "cam wide",
+       "cam rosa mid",
        "look rosa left",
        "mood rosa scared",
        "look boris left",
@@ -1604,8 +1604,8 @@
      },
      {
       "who": "giulia",
-      "t": "Hai sbagliato lato, Marco.",
-      "en": "You picked the wrong side, Marco.",
+      "t": "Marco. Hai sbagliato di nuovo.",
+      "en": "Marco. You got it wrong again.",
       "do": [
        "cam giulia close",
        "look giulia marco",
@@ -1614,8 +1614,8 @@
      },
      {
       "who": "marco",
-      "t": "L'ultima volta è andata bene.",
-      "en": "Last time it worked out fine.",
+      "t": "L'altra volta mi è andata bene.",
+      "en": "It worked out fine last time.",
       "do": [
        "cam marco close",
        "look marco giulia",
@@ -1883,8 +1883,8 @@
    "words": [],
    "ep": {
     "title": {
-     "t": "Il tema di Pietro",
-     "en": "Pietro's essay"
+     "t": "Due ore di ritardo",
+     "en": "Two hours late"
     },
     "set": "classroom",
     "time": "day",
@@ -1909,8 +1909,8 @@
      },
      {
       "who": "pietro",
-      "t": "Scusi il ritardo, maestra. Due ore.",
-      "en": "Sorry I'm late, Miss. Two hours.",
+      "t": "Scusi il ritardo, maestro. Due ore.",
+      "en": "Sorry I'm late, sir. Two hours.",
       "do": [
        "cam pietro mid",
        "look pietro left",
@@ -1956,8 +1956,8 @@
      },
      {
       "who": "pietro",
-      "t": "È successo questo: lui doveva andare lì, e qualcuno doveva pagare.",
-      "en": "What happened is this: he had to get there, and somebody had to pay.",
+      "t": "È successo questo: lui doveva correre alla stazione, e qualcuno doveva pagare.",
+      "en": "What happened is this: he had to get to the station fast, and somebody had to pay.",
       "do": [
        "cam wide",
        "look pietro cam",
@@ -1977,8 +1977,8 @@
      },
      {
       "who": "pietro",
-      "t": "Miei, maestra. Miei.",
-      "en": "Mine, Miss. My own.",
+      "t": "Miei, maestro. Miei.",
+      "en": "Mine, sir. My own.",
       "do": [
        "cam pietro close",
        "look pietro left",
@@ -2219,8 +2219,8 @@
      },
      {
       "who": "rosa",
-      "t": "Dentro. Lì fuori non ci passa neanche il gatto.",
-      "en": "Inside. Not even the cat can get past it out there.",
+      "t": "Dentro. Lì in mezzo non ci passa neanche il gatto.",
+      "en": "Inside. Not even the cat can get past it there.",
       "do": [
        "cam rosa mid",
        "look rosa ded",

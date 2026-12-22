@@ -105,5 +105,6 @@
  },
  "props": {
   "coin": "onecoin"
- }
+ },
+ "catdoor": 1
 }

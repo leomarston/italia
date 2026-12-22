@@ -261,8 +261,8 @@
      },
      {
       "who": "enzo",
-      "t": "Fermi tutti. Non ho più energia.",
-      "en": "Everybody stop. I've got no energy left.",
+      "t": "Fermi tutti. Non ce la faccio più.",
+      "en": "Everybody stop. I can't go on.",
       "do": [
        "cam wide",
        "exit boris left",
@@ -507,8 +507,8 @@
      },
      {
       "who": "giulia",
-      "t": "Un mese in due con una chiave, e l'altra era qui!",
-      "en": "Two of us with one key for a month, and here's the other one!",
+      "t": "Un mese con una chiave in due, e l'altra era qui!",
+      "en": "A month sharing one key, and the other one was here!",
       "do": [
        "cam giulia mid",
        "unprop ki",
@@ -545,8 +545,8 @@
      },
      {
       "who": "giulia",
-      "t": "E questo mancava dalla porta di casa.",
-      "en": "And this went missing from our front door.",
+      "t": "E questo? Era sulla nostra porta!",
+      "en": "And this? This was on our front door!",
       "do": [
        "cam wide",
        "prop al=word:ALDO@C*.55 pop",
@@ -586,8 +586,8 @@
      },
      {
       "who": "giulia",
-      "t": "L'uovo di Marco. Una settimana lì sotto, ed è intero.",
-      "en": "Marco's egg. A week under there, and it's in one piece.",
+      "t": "L'uovo di Marco! Una settimana sotto Baffo, ed è quasi intero.",
+      "en": "Marco's egg! A week under Baffo, and it's almost in one piece.",
       "do": [
        "cam wide",
        "gest giulia rest",
@@ -840,8 +840,8 @@
      },
      {
       "who": "marco",
-      "t": "Ma Rosa L'ha già mandata via.",
-      "en": "But Rosa has already thrown you out.",
+      "t": "Ma… Lei è già tornato.",
+      "en": "But… you're already back.",
       "do": [
        "cam marco mid",
        "look marco ded",
@@ -881,8 +881,8 @@
      },
      {
       "who": "marco",
-      "t": "Puoi ripetere l'ultima parola?",
-      "en": "Can you say the last word again?",
+      "t": "Aspetta. Com'è che finisce?",
+      "en": "Wait. How does it end again?",
       "do": [
        "cam marco mid",
        "look marco giulia",
@@ -1188,7 +1188,7 @@
      },
      {
       "who": "giulia",
-      "t": "«Chi vive in casa deve essere d'accordo.» Questo l'ha scritto Lei?",
+      "t": "«Chi vive nella casa deve essere d'accordo.» Questo l'ha scritto Lei?",
       "en": "“Everyone living in the flat must agree.” Did you write this one?",
       "do": [
        "cam giulia close",
@@ -1562,12 +1562,20 @@
      },
      {
       "who": "rosa",
-      "t": "Mangia, che diventa freddo.",
-      "en": "Eat, it's getting cold.",
+      "t": "Mangia. La pasta non aspetta.",
+      "en": "Eat. Pasta doesn't wait.",
       "do": [
-       "cam rosa mid",
+       "cam wide",
+       "prop pb=pasta@CL*.9 on:t drop",
+       "sfx boing",
        "look rosa dima",
-       "mood rosa neutral"
+       "mood rosa neutral",
+       "look dima pb",
+       "mood dima surprised"
+      ],
+      "after": [
+       "cam rosa close",
+       "look rosa cam"
       ]
      }
     ],
@@ -1656,8 +1664,8 @@
      },
      {
       "who": "dima",
-      "t": "Per Aldo. Quella notte Rosa è rimasta alla stazione. Ad aspettare lui.",
-      "en": "To Aldo. That night Rosa stayed at the station. Waiting for him.",
+      "t": "Per Aldo. Quella notte Rosa era alla stazione. Aspettava lui.",
+      "en": "To Aldo. That night Rosa was at the station. Waiting for him.",
       "do": [
        "cam dima close",
        "gest dima rest",
@@ -2033,7 +2041,7 @@
       "t": "Sono già giù.",
       "en": "I'm already down.",
       "do": [
-       "cam giulia mid",
+       "cam giulia close",
        "look giulia marco"
       ],
       "after": [
@@ -2252,7 +2260,7 @@
      },
      {
       "who": "marco",
-      "t": "Abbiamo mangiato, abbiamo preso aria… E quei fiori? È presto!",
+      "t": "Abbiamo mangiato, abbiamo preso un po' d'aria… E quei fiori? È presto!",
       "en": "We ate, we got some air… What about those flowers? It's early!",
       "do": [
        "cam marco mid",
@@ -2381,8 +2389,8 @@
      },
      {
       "who": "marco",
-      "t": "È tutto freddo. Qui non è mai freddo.",
-      "en": "Everything's cold. It's never cold in here.",
+      "t": "Fa freddo. Da Rosa non fa mai freddo.",
+      "en": "It's cold in here. It's never cold at Rosa's.",
       "do": [
        "cam marco mid",
        "look marco right",

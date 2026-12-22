@@ -185,8 +185,8 @@
       "say": [
        {
         "who": "giulia",
-        "t": "La chiave è nella borsa. Un attimo.",
-        "en": "The key's in my bag. Just a second.",
+        "t": "Aspetta, la chiave è nella borsa.",
+        "en": "Hang on, the key's in my bag.",
         "do": [
          "hold giulia bag",
          "look giulia down",
@@ -1170,8 +1170,8 @@
       "say": [
        {
         "who": "enzo",
-        "t": "Questa è mia sorella. È come me.",
-        "en": "This is my sister. She's just like me.",
+        "t": "Questa è mia sorella. Ha la mia faccia, no?",
+        "en": "This is my sister. She's got my face, hasn't she?",
         "do": [
          "prop f=photo@C*1.6 pop",
          "mood enzo smug",
@@ -1585,8 +1585,8 @@
      },
      {
       "who": "ded",
-      "t": "Era mia sorella. Lei un segreto non lo sa tenere.",
-      "en": "That was my sister. She can't keep a secret.",
+      "t": "Era mia sorella. Quella un segreto non lo sa tenere.",
+      "en": "That was my sister. That woman can't keep a secret.",
       "do": [
        "cam wide",
        "mood ded angry",
@@ -1673,8 +1673,8 @@
        },
        {
         "who": "ded",
-        "t": "Eh. Lui è un gatto.",
-        "en": "Yeah. He's a cat, you see.",
+        "t": "E quello è un gatto?",
+        "en": "And that's a cat?",
         "do": [
          "cam ded mid",
          "mood ded smug",
@@ -2043,8 +2043,28 @@
      },
      {
       "who": "marco",
-      "t": "No, intendo… veramente!",
-      "en": "No, I mean… really!",
+      "t": "Neanche tu? …E che significa?",
+      "en": "You neither? …What does that mean?",
+      "do": [
+       "cam marco close",
+       "mood marco confused",
+       "look marco giulia"
+      ]
+     },
+     {
+      "who": "giulia",
+      "t": "Siamo tutti diversi, Marco.",
+      "en": "We're all different, Marco.",
+      "do": [
+       "cam giulia close",
+       "mood giulia love",
+       "look giulia marco"
+      ]
+     },
+     {
+      "who": "marco",
+      "t": "No, no, io intendo… veramente!",
+      "en": "No, no, I mean… really!",
       "do": [
        "cam wide",
        "gest marco chest",
@@ -2054,31 +2074,12 @@
      },
      {
       "who": "giulia",
-      "t": "Lo so. Siamo tutti diversi.",
-      "en": "I know. We're all different.",
-      "do": [
-       "cam giulia close",
-       "mood giulia love",
-       "look giulia marco"
-      ]
-     },
-     {
-      "who": "marco",
-      "t": "Giulia, significa che io…",
-      "en": "Giulia, it means that I…",
+      "t": "Shh. Non dire altro.",
+      "en": "Shh. Don't say any more.",
       "do": [
        "cam wide",
        "gest marco rest",
        "move giulia CR",
-       "look marco giulia"
-      ]
-     },
-     {
-      "who": "giulia",
-      "t": "Shh. Non dire altro.",
-      "en": "Shh. Don't say any more.",
-      "do": [
-       "cam giulia close",
        "mood giulia love",
        "look giulia marco"
       ]
@@ -2588,7 +2589,7 @@
      {
       "who": "marco",
       "t": "Cosa? Fermala subito!",
-      "en": "What? Stop it right now!",
+      "en": "What? Stop that letter, right now!",
       "do": [
        "cam wide",
        "gest marco raise",
@@ -2599,8 +2600,8 @@
      },
      {
       "who": "pietro",
-      "t": "Era la cosa giusta. Sono stato male due notti.",
-      "en": "It was the right thing to do. I felt sick for two nights.",
+      "t": "Era la cosa giusta. Sono stato male tutta la notte.",
+      "en": "It was the right thing to do. I felt sick all night.",
       "do": [
        "cam pietro close",
        "mood pietro confused",
@@ -2917,8 +2918,8 @@
        },
        {
         "who": "giulia",
-        "t": "Aspetta. Guardo bene.",
-        "en": "Wait. I'm having a proper look.",
+        "t": "Aspetta. Controllo.",
+        "en": "Wait. I'm checking.",
         "do": [
          "cam giulia mid",
          "look giulia left",
@@ -3283,7 +3284,7 @@
        {
         "who": "enzo",
         "t": "Mi è venuto un dubbio.",
-        "en": "Hm. I've just had a doubt.",
+        "en": "I've just had a doubt.",
         "do": [
          "mood enzo thinking",
          "look enzo cam",
@@ -3636,8 +3637,8 @@
      },
      {
       "who": "giulia",
-      "t": "E questo caffè? L'hai bevuto tu?",
-      "en": "And this coffee? Did you drink it?",
+      "t": "E questo caffè? L'hai fatto tu?",
+      "en": "And this coffee? Did you make it?",
       "do": [
        "cam wide",
        "gest marco rest",
@@ -3715,8 +3716,8 @@
      },
      {
       "who": "giulia",
-      "t": "Un gatto che beve il caffè e risponde al telefono.",
-      "en": "A cat who drinks coffee and answers the phone.",
+      "t": "Un gatto che fa il caffè e risponde al telefono.",
+      "en": "A cat who makes coffee and answers the phone.",
       "do": [
        "cam giulia mid",
        "gest giulia hips",
@@ -3805,31 +3806,46 @@
        "enzo": "R"
       },
       "props": [
-       "a=suitcase@CL*1.1",
-       "b=suitcase@C*1.1",
-       "c=suitcase@C*.9 on:b",
-       "d=suitcase@CL*.8 on:a"
+       "a=suitcase@C*1.4"
       ],
       "say": [
        {
         "who": "enzo",
-        "t": "Quattro valigie. Resta un mese, signora?",
-        "en": "Four suitcases. Are you staying a month, madam?",
+        "t": "Porto io la valigia, signora?",
+        "en": "Shall I take your suitcase, madam?",
         "do": [
-         "mood enzo surprised",
-         "look enzo c",
+         "mood enzo happy",
+         "look enzo rosa",
+         "gest enzo point",
          "look rosa enzo",
          "mood rosa neutral"
+        ],
+        "after": [
+         "cam wide",
+         "gest enzo rest",
+         "shake enzo",
+         "sfx meow",
+         "mood enzo scared",
+         "look enzo a"
         ]
        },
        {
         "who": "rosa",
-        "t": "Una notte.",
-        "en": "One night.",
+        "t": "Piano. Dentro c'è Baffo.",
+        "en": "Careful. Baffo's in there.",
         "do": [
          "cam rosa mid",
          "look rosa enzo",
          "mood rosa neutral"
+        ],
+        "after": [
+         "cam wide",
+         "unprop a",
+         "enter boris C pop",
+         "mood boris angry",
+         "look boris enzo",
+         "jump enzo",
+         "sfx pop"
         ]
        }
       ]
@@ -4097,7 +4113,7 @@
     "time": "night",
     "weather": "none",
     "cast": {
-     "gosha": "C",
+     "gosha": "CL",
      "marco": "OFFR",
      "giulia": "OFFL"
     },
@@ -4250,8 +4266,8 @@
      },
      {
       "who": "giulia",
-      "t": "Domani la colazione la faccio io, invece di te. Alle sette.",
-      "en": "Tomorrow I'm making breakfast instead of you. At seven.",
+      "t": "Domani invece la colazione la faccio io. Alle sette.",
+      "en": "Tomorrow I'll make breakfast instead. At seven.",
       "do": [
        "cam giulia close",
        "look giulia right",
@@ -4291,7 +4307,7 @@
        "time": "night",
        "weather": "none",
        "cast": {
-        "gosha": "C",
+        "gosha": "CL",
         "marco": "R"
        },
        "props": [

@@ -892,8 +892,8 @@
     "say": [
      {
       "who": "enzo",
-      "t": "Tavolo uno: caffè e latte, grande. Alle cinque!",
-      "en": "Table one: coffee and milk, a big one. At five o'clock!",
+      "t": "Tavolo uno: caffè con il latte, grande. Alle cinque!",
+      "en": "Table one: a big milky coffee. At five in the afternoon!",
       "do": [
        "cam wide",
        "hold giulia notebook",
@@ -935,8 +935,8 @@
      },
      {
       "who": "giulia",
-      "t": "Leggo soltanto cosa prendono.",
-      "en": "I just read what they're having.",
+      "t": "Mi basta sapere cosa prende.",
+      "en": "All I need to know is what he's having.",
       "do": [
        "cam giulia close",
        "mood giulia smug",
@@ -1165,8 +1165,8 @@
        },
        {
         "who": "enzo",
-        "t": "Non ero pronto.",
-        "en": "I wasn't ready.",
+        "t": "Non vale. Non ero pronto.",
+        "en": "Doesn't count. I wasn't ready.",
         "do": [
          "cam enzo mid",
          "mood enzo angry",
@@ -1424,8 +1424,8 @@
       "say": [
        {
         "who": "giulia",
-        "t": "No, ti prego. Cambia radio.",
-        "en": "Oh please, no. Change the station.",
+        "t": "Marco, ti prego. Cambia radio.",
+        "en": "Marco, please. Change the station.",
         "do": [
          "cam wide",
          "sfx music",
@@ -1449,8 +1449,8 @@
        },
        {
         "who": "marco",
-        "t": "Quale radio?",
-        "en": "What radio?",
+        "t": "Non è la radio. Sono io.",
+        "en": "It's not the radio. It's me.",
         "do": [
          "cam marco mid",
          "mood marco confused",
@@ -1624,8 +1624,8 @@
      },
      {
       "who": "ded",
-      "t": "Colpisci di testa! Di testa! …No.",
-      "en": "Head it! Head it! …No.",
+      "t": "Colpiscila, dai! Di testa! …No.",
+      "en": "Hit it, come on! With your head! …No.",
       "do": [
        "cam wide",
        "mood enzo scared",
@@ -1648,8 +1648,8 @@
      },
      {
       "who": "enzo",
-      "t": "Di testa! Colpisci di… No.",
-      "en": "Head it! Head… No.",
+      "t": "Colpiscila! Di testa! …No.",
+      "en": "Hit it! With your head! …No.",
       "do": [
        "cam wide",
        "gest enzo rest",
@@ -2074,8 +2074,8 @@
        },
        {
         "who": "pietro",
-        "t": "È il progetto per la mia banca.",
-        "en": "It's the plan for my bank.",
+        "t": "È il progetto della mia banca.",
+        "en": "It's the plan of my bank.",
         "do": [
          "cam pietro close",
          "look pietro marco",
@@ -2200,8 +2200,8 @@
      },
      {
       "who": "dima",
-      "t": "Bello! Allora, Paola: vado in banca con il mio progetto…",
-      "en": "Lovely! So, Paola: I go to the bank with my project…",
+      "t": "Bel nome! Allora, Paola: vado in banca con il mio progetto…",
+      "en": "Nice name! So, Paola: I go to the bank with my project…",
       "do": [
        "cam wide",
        "hold dima floorplan",
@@ -3003,16 +3003,16 @@
      },
      "more": [
       [
-       "È caro. Inoltre, il caffè è freddo.",
-       "It's expensive. Besides, the coffee's cold."
+       "È caro, e inoltre il caffè è freddo.",
+       "It's expensive, and besides, the coffee's cold."
       ],
       [
        "È tardi, e inoltre piove.",
        "It's late, and what's more, it's raining."
       ],
       [
-       "Inoltre, non ho fame.",
-       "Besides, I'm not hungry."
+       "Non mi va. Inoltre, non ho soldi.",
+       "I don't feel like it. Besides, I've got no money."
       ]
      ]
     },
@@ -3161,8 +3161,8 @@
      },
      {
       "who": "marco",
-      "t": "Assolutamente. …E lui com'è?",
-      "en": "Absolutely. …What's he like, then?",
+      "t": "Assolutamente sì. …E lui com'è?",
+      "en": "Absolutely. …And what's he like?",
       "do": [
        "cam marco mid",
        "gest marco cover",
@@ -3236,8 +3236,8 @@
      },
      {
       "who": "giulia",
-      "t": "Non è che siete della stessa famiglia?",
-      "en": "You're not from the same family, are you?",
+      "t": "Non è che siete parenti?",
+      "en": "You two aren't related, by any chance?",
       "do": [
        "cam wide",
        "move giulia C",
@@ -3704,9 +3704,9 @@
     "set": "stairwell",
     "time": "night",
     "cast": {
-     "rosa": "L",
+     "rosa": "R",
      "pietro": "C",
-     "marco": "R"
+     "marco": "L"
     },
     "props": [],
     "say": [
@@ -3768,9 +3768,9 @@
        "time": "night",
        "weather": "none",
        "cast": {
-        "rosa": "L",
+        "rosa": "R",
         "pietro": "C",
-        "marco": "R"
+        "marco": "L"
        },
        "props": []
       }
@@ -3830,9 +3830,9 @@
        "time": "night",
        "weather": "none",
        "cast": {
-        "rosa": "L",
+        "rosa": "R",
         "pietro": "C",
-        "marco": "R"
+        "marco": "L"
        },
        "props": []
       }
@@ -3898,9 +3898,9 @@
        "gest rosa point",
        "gest pietro point",
        "gest marco point",
-       "look rosa pietro",
-       "look pietro marco",
-       "look marco rosa",
+       "look rosa marco",
+       "look pietro rosa",
+       "look marco pietro",
        "sfx ding"
       ],
       "wait": 1.6

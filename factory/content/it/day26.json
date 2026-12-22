@@ -12,12 +12,12 @@
     "time": "night",
     "weather": "none",
     "cast": {
-     "gosha": "L",
-     "ded": "C",
-     "giulia": "R"
+     "gosha": "RR",
+     "ded": "CR",
+     "giulia": "L"
     },
     "props": [
-     "m=moka@CR*.55"
+     "m=moka@CL*.55"
     ],
     "say": [
      {
@@ -86,8 +86,8 @@
      },
      {
       "who": "ded",
-      "t": "Cioè, no. Servizio acqua. È un controllo.",
-      "en": "I mean, no. Water company. It's an inspection.",
+      "t": "Cioè, no. Sono quello dell'acqua. Un controllo.",
+      "en": "I mean, no. I'm the water man. An inspection.",
       "do": [
        "cam wide",
        "look ded giulia",
@@ -187,7 +187,7 @@
      {
       "do": [
        "cam wide",
-       "move giulia CR",
+       "move giulia CL",
        "sfx steps",
        "look giulia down",
        "look ded giulia",
@@ -234,7 +234,7 @@
       "do": [
        "cam wide",
        "hold giulia newspaper",
-       "prop m3=moka@R*.6 pop",
+       "prop m3=moka@L*.6 pop",
        "sfx crash",
        "shake ded",
        "fx stars ded",
@@ -258,7 +258,6 @@
        "cam wide",
        "hold giulia none",
        "gest ded rest",
-       "move ded CL",
        "move giulia C",
        "mood giulia sad",
        "cry giulia",
@@ -296,8 +295,8 @@
      }
     ],
     "ask": {
-     "q": "Aldo dice che è il servizio acqua. È vero?",
-     "en": "Aldo says he's from the water company. Is it true?",
+     "q": "Aldo dice che è quello dell'acqua. È vero?",
+     "en": "Aldo says he's the water man. Is it true?",
      "a": [
       "No, è lo zio",
       "No, he's the uncle"
@@ -351,7 +350,7 @@
      },
      {
       "who": "giulia",
-      "t": "L'una di mattina. Avanti: di chi è stata l'idea?",
+      "t": "L'una di notte. Avanti: di chi è stata l'idea?",
       "en": "One in the morning. Right: whose idea was it?",
       "do": [
        "cam giulia mid",
@@ -454,8 +453,8 @@
      },
      {
       "who": "ded",
-      "t": "Trenta giorni. L'ho promesso a lei. È un periodo di prova.",
-      "en": "Thirty days. I promised her. It's a trial period.",
+      "t": "Trenta giorni. L'ho promesso a lei. Periodo di prova.",
+      "en": "Thirty days. I promised her. Trial period.",
       "do": [
        "cam wide",
        "look ded rosa",
@@ -494,8 +493,8 @@
      },
      {
       "who": "rosa",
-      "t": "I trenta giorni erano un'idea mia. Lui l'ha rubata.",
-      "en": "The thirty days were my idea. He stole it.",
+      "t": "I trenta giorni erano un'idea mia. Lui me l'ha rubata.",
+      "en": "The thirty days were my idea. He stole it from me.",
       "do": [
        "cam wide",
        "look rosa giulia",
@@ -622,9 +621,9 @@
       "do": [
        "cam wide",
        "mood marco scared",
-       "look marco left",
+       "look marco right",
        "sfx door",
-       "enter giulia L pop",
+       "enter giulia R pop",
        "mood giulia thinking",
        "look giulia marco"
       ],
@@ -662,8 +661,8 @@
      },
      {
       "who": "marco",
-      "t": "Da lunedì. All'inizio pensavo a uno spirito.",
-      "en": "Since Monday. At first I thought he was a ghost.",
+      "t": "Da lunedì. All'inizio l'ho preso per uno spirito.",
+      "en": "Since Monday. At first I took him for a ghost.",
       "do": [
        "cam marco mid",
        "look marco giulia",
@@ -683,18 +682,18 @@
      {
       "do": [
        "cam wide",
-       "move marco CL",
-       "move giulia R",
+       "move marco CR",
+       "move giulia L",
        "sfx steps",
        "look marco giulia",
-       "look giulia right"
+       "look giulia left"
       ],
       "wait": 1.3
      },
      {
       "who": "giulia",
-      "t": "Per tre settimane mi hai raccontato bugie. E io ci ho creduto.",
-      "en": "For three weeks you told me lies. And I believed them.",
+      "t": "Per tre settimane mi hai raccontato un sacco di bugie. E io ci ho creduto.",
+      "en": "For three weeks you told me a load of lies. And I believed them.",
       "do": [
        "cam giulia mid",
        "look giulia marco",
@@ -745,8 +744,8 @@
      },
      {
       "who": "marco",
-      "t": "…Già. Non so cosa rispondere.",
-      "en": "…Yeah. I don't know what to say to that.",
+      "t": "…Già. Non so che dire.",
+      "en": "…Yeah. I don't know what to say.",
       "do": [
        "cam marco close",
        "look marco down",
@@ -755,8 +754,8 @@
      },
      {
       "who": "giulia",
-      "t": "Due verità in una settimana. Attento alla terza.",
-      "en": "Two truths in one week. Careful with the third.",
+      "t": "Due verità in una settimana. Non ti riconosco più.",
+      "en": "Two truths in one week. I hardly recognise you.",
       "do": [
        "cam giulia mid",
        "look giulia marco",
@@ -764,17 +763,17 @@
       ],
       "after": [
        "cam wide",
-       "exit giulia right",
+       "exit giulia left",
        "sfx door",
-       "look marco right"
+       "look marco left"
       ]
      },
      {
       "do": [
        "cam wide",
-       "move marco CR",
+       "move marco CL",
        "sfx steps",
-       "look marco right",
+       "look marco left",
        "mood marco sad"
       ],
       "wait": 1.3
@@ -785,7 +784,7 @@
       "en": "You don't have to open. I'm only talking to the door.",
       "do": [
        "cam marco mid",
-       "look marco right",
+       "look marco left",
        "mood marco neutral"
       ]
      },
@@ -795,14 +794,14 @@
       "en": "The brother was made up. And the horse… was a tree.",
       "do": [
        "cam marco close",
-       "look marco right",
+       "look marco left",
        "mood marco sad"
       ]
      },
      {
       "do": [
        "cam wide",
-       "look marco right",
+       "look marco left",
        "look marco down"
       ],
       "wait": 1.6
@@ -823,7 +822,7 @@
       "en": "Hungry?",
       "do": [
        "cam wide",
-       "enter rosa L pop",
+       "enter rosa R pop",
        "sfx door",
        "hold rosa pasta",
        "mood rosa neutral",
@@ -857,7 +856,7 @@
        "hold rosa none",
        "prop p=pasta@C*.8 drop",
        "sfx click",
-       "exit rosa left",
+       "exit rosa right",
        "look marco p"
       ],
       "wait": 1.4
@@ -869,13 +868,13 @@
       "do": [
        "cam wide",
        "unprop p",
-       "prop p2=pasta@CR*.8 slide",
+       "prop p2=pasta@CL*.8 slide",
        "move marco C",
-       "look marco right",
+       "look marco left",
        "mood marco neutral"
       ],
       "after": [
-       "exit marco left",
+       "exit marco right",
        "sfx door"
       ]
      },
@@ -888,9 +887,9 @@
      {
       "do": [
        "cam wide",
-       "enter giulia R pop",
+       "enter giulia L pop",
        "sfx door",
-       "look giulia left",
+       "look giulia right",
        "mood giulia thinking"
       ],
       "wait": 1.6
@@ -1093,8 +1092,8 @@
      },
      {
       "who": "dima",
-      "t": "Una lettera, trenta giorni… Uno pensa.",
-      "en": "A letter, thirty days… It makes you wonder.",
+      "t": "Una lettera, trenta giorni… Uno pensa male.",
+      "en": "A letter, thirty days… You fear the worst.",
       "do": [
        "cam dima mid",
        "look dima down",
@@ -1128,8 +1127,8 @@
      },
      {
       "who": "dima",
-      "t": "Ma è meglio! È molto, molto meglio!",
-      "en": "But that's better! That's much, much better!",
+      "t": "Ma così è meglio! Molto, molto meglio!",
+      "en": "But that's better! Much, much better!",
       "do": [
        "cam wide",
        "gest dima raise",
@@ -1364,8 +1363,8 @@
      },
      {
       "who": "enzo",
-      "t": "Un momento! Per cose di questo tipo ci sono le regole, ovviamente.",
-      "en": "Hold on! For this sort of thing there are rules, obviously.",
+      "t": "Un momento! Per questi casi c'è una regola, ovviamente.",
+      "en": "Hold on! There's a rule for cases like this, obviously.",
       "do": [
        "cam enzo mid",
        "look enzo down",
@@ -1458,8 +1457,8 @@
      },
      {
       "who": "enzo",
-      "t": "Oh. È ancora chiusa. E dentro?",
-      "en": "Oh. It's still sealed. And inside?",
+      "t": "Oh. È ancora chiusa. Che c'è dentro?",
+      "en": "Oh. It's still sealed. What's inside?",
       "do": [
        "cam enzo mid",
        "gest pietro rest",
@@ -1505,7 +1504,7 @@
      },
      {
       "who": "enzo",
-      "t": "Cosa? Che cosa hai visto?",
+      "t": "Cosa? Cos'hai visto?",
       "en": "What? What did you see?",
       "do": [
        "cam enzo mid",
@@ -1801,8 +1800,8 @@
      },
      {
       "who": "rosa",
-      "t": "Non l'ho mica nascosto. Lui non l'ha mai chiesto.",
-      "en": "I never hid it. He never asked.",
+      "t": "Non l'ho mica nascosto. Lui non me l'ha mai chiesto.",
+      "en": "I never hid it. He never asked me.",
       "do": [
        "cam rosa mid",
        "look rosa down",
@@ -2292,7 +2291,7 @@
       "en": "Over there it's all “Aldo, your feet!”",
       "do": [
        "cam ded close",
-       "look ded left",
+       "look ded right",
        "mood ded angry"
       ]
      },
@@ -2323,7 +2322,7 @@
      {
       "do": [
        "cam wide",
-       "look ded left",
+       "look ded right",
        "mood ded neutral",
        "look gosha cam"
       ],
@@ -2335,7 +2334,7 @@
       "en": "Poor Rosa. All alone over there.",
       "do": [
        "cam ded close",
-       "look ded left",
+       "look ded right",
        "mood ded sad"
       ]
      },
@@ -2402,7 +2401,7 @@
        "cam wide",
        "move ded C",
        "sfx steps",
-       "look ded left",
+       "look ded right",
        "look gosha ded"
       ],
       "wait": 1.5
@@ -2413,7 +2412,7 @@
       "en": "And at five past nine I was…",
       "do": [
        "cam ded close",
-       "look ded left",
+       "look ded right",
        "mood ded thinking"
       ]
      },
@@ -2458,7 +2457,7 @@
       "en": "Seven o'clock. Now she's going to hear from me.",
       "do": [
        "cam ded close",
-       "look ded left",
+       "look ded right",
        "mood ded angry"
       ],
       "after": [

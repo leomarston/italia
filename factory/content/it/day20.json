@@ -1166,8 +1166,8 @@
        },
        {
         "who": "enzo",
-        "t": "Lo so. Ma qui c'è il sole.",
-        "en": "I know. But this is where the sun is.",
+        "t": "Lo so. Ma qui ci sei tu.",
+        "en": "I know. But this is where you are.",
         "do": [
          "cam wide",
          "look enzo rosa",
@@ -1301,8 +1301,8 @@
      },
      "more": [
       [
-       "Raccolgo le mie cose e vado lontano.",
-       "I'll gather up my things and go far away."
+       "Raccolgo le mie cose e me ne vado.",
+       "I'll get my things and go."
       ],
       [
        "Chi raccoglie quella carta?",
@@ -1437,8 +1437,8 @@
      },
      {
       "who": "giulia",
-      "t": "E quella borsa? È enorme.",
-      "en": "And that bag? It's huge.",
+      "t": "E quella borsa enorme? Che cosa contiene?",
+      "en": "And that huge bag? What's in it?",
       "do": [
        "cam wide",
        "gest giulia point",
@@ -1448,8 +1448,8 @@
      },
      {
       "who": "rosa",
-      "t": "Contiene poco. Spero che basti.",
-      "en": "It doesn't hold much. I hope it'll do.",
+      "t": "Ancora niente.",
+      "en": "Nothing yet.",
       "do": [
        "cam ba mid",
        "hold rosa none",
@@ -1664,6 +1664,7 @@
         "t": "Rosa, guarda che bella!",
         "en": "Rosa, look at this beauty!",
         "do": [
+         "weather snow",
          "gest enzo raise",
          "mood enzo happy",
          "look enzo rosa",
@@ -2900,8 +2901,8 @@
      },
      {
       "who": "giulia",
-      "t": "Purtroppo volevi un altro dolce.",
-      "en": "Unfortunately, you wanted more cake.",
+      "t": "Purtroppo volevi ancora un pezzo di dolce.",
+      "en": "Unfortunately, you wanted one more piece of cake.",
       "do": [
        "cam giulia close",
        "look giulia marco",
@@ -3454,8 +3455,8 @@
      },
      {
       "who": "giulia",
-      "t": "Stai bene, qui con noi?",
-      "en": "Are you happy, here with us?",
+      "t": "Stai bene, con noi?",
+      "en": "Are you happy, with us?",
       "do": [
        "cam giulia close",
        "look giulia marco"
@@ -3838,8 +3839,8 @@
          "cam wide",
          "time evening",
          "sfx click",
-         "mood enzo sleepy",
-         "look enzo cam"
+         "sleep enzo",
+         "fx zzz enzo"
         ],
         "wait": 1.8
        },
@@ -3854,8 +3855,8 @@
         ],
         "after": [
          "cam wide",
-         "faint enzo",
-         "sfx crash"
+         "look rosa enzo",
+         "mood rosa neutral"
         ]
        }
       ]
@@ -4063,8 +4064,8 @@
      },
      {
       "who": "dima",
-      "t": "Ma di Marco Ferri, temo, ci sono solo io.",
-      "en": "But as for Marco Ferri, I'm afraid there's only me.",
+      "t": "Ma di Marco Ferri, temo, ce n'è uno solo.",
+      "en": "But of Marco Ferris, I'm afraid, there's only one.",
       "do": [
        "cam giulia close",
        "look giulia cam",

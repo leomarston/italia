@@ -37,8 +37,8 @@
        },
        {
         "who": "rosa",
-        "t": "Guida. Il treno è questo.",
-        "en": "Guide. It's this train.",
+        "t": "E la guida dove va? Il treno è qui.",
+        "en": "And where's the guide off to? The train's here.",
         "do": [
          "cam rosa mid",
          "look rosa enzo",
@@ -181,8 +181,8 @@
        "My uncle sells antique books."
       ],
       [
-       "Quella parola è molto antica.",
-       "That's a very old word."
+       "Hai delle idee un po' antiche.",
+       "You've got some rather old-fashioned ideas."
       ]
      ]
     },
@@ -525,8 +525,8 @@
      },
      {
       "who": "pietro",
-      "t": "Vista da dietro. Fanno otto euro.",
-      "en": "Seen from behind. That's eight euros.",
+      "t": "Sì, ma da dietro. Fanno otto euro.",
+      "en": "Yes, but from behind. That's eight euros.",
       "do": [
        "cam pietro close",
        "look pietro cam",
@@ -542,7 +542,7 @@
      }
     ],
     "ask": {
-     "q": "Quante chiese ha visto Ferri, davvero?",
+     "q": "Quante chiese ha visto davvero Ferri?",
      "en": "How many churches has Ferri really seen?",
      "a": [
       "Una",
@@ -584,24 +584,32 @@
          "look dima down",
          "look rosa dima",
          "mood rosa neutral"
+        ],
+        "after": [
+         "cam wide",
+         "hold dima none",
+         "hold rosa pencil",
+         "prop li=list@C*1.3 slide",
+         "look rosa li",
+         "sfx click"
         ]
        },
        {
         "who": "rosa",
-        "t": "Adesso sì.",
-        "en": "It is now.",
+        "t": "Guardi meglio.",
+        "en": "Look again.",
         "do": [
-         "cam wide",
-         "hold dima none",
-         "hold rosa list",
-         "look rosa down",
-         "mood dima surprised",
-         "sfx click"
-        ],
-        "after": [
          "cam rosa close",
          "mood rosa smug",
-         "look rosa cam"
+         "look rosa dima"
+        ],
+        "after": [
+         "cam wide",
+         "unprop li",
+         "hold rosa none",
+         "hold dima list",
+         "look dima down",
+         "mood dima surprised"
         ]
        }
       ]
@@ -787,8 +795,8 @@
        "This isn't my style."
       ],
       [
-       "È uno stile un po' vecchio.",
-       "It's a slightly old style."
+       "Che stile! Ma dove vai?",
+       "Very stylish! Where are you off to?"
       ]
      ]
     },
@@ -1168,8 +1176,8 @@
        "I don't know that guy's name."
       ],
       [
-       "Un tizio risponde al tuo cellulare.",
-       "Some guy's answering your mobile."
+       "Al tuo cellulare ha risposto un tizio.",
+       "Some guy answered your phone."
       ]
      ]
     },
@@ -1179,7 +1187,7 @@
       "set": "stairwell",
       "time": "day",
       "cast": {
-       "rosa": "R"
+       "rosa": "L"
       },
       "props": [],
       "say": [
@@ -1189,27 +1197,27 @@
         "en": "Rosa, what are you doing?",
         "do": [
          "hold rosa glass",
-         "look rosa right",
+         "look rosa left",
          "mood rosa thinking",
-         "enter pietro L",
+         "enter pietro R",
          "look pietro rosa",
          "mood pietro neutral"
         ]
        },
        {
         "who": "rosa",
-        "t": "Shh. È interessante.",
-        "en": "Shh. This is interesting.",
+        "t": "Shh. Si fa interessante.",
+        "en": "Shh. It's getting interesting.",
         "do": [
          "cam rosa close",
-         "look rosa right",
+         "look rosa left",
          "mood rosa happy"
         ],
         "after": [
          "cam wide",
          "move pietro C",
          "hold pietro glass",
-         "look pietro right"
+         "look pietro left"
         ]
        }
       ]
@@ -1511,8 +1519,8 @@
      },
      {
       "who": "marco",
-      "t": "…Comunque ho liste anch'io. Di qualsiasi tipo.",
-      "en": "…Anyway, I have lists too. All kinds.",
+      "t": "…Comunque le liste le faccio anch'io. Di qualsiasi tipo.",
+      "en": "…Anyway, I make lists too. All kinds.",
       "do": [
        "cam marco mid",
        "gest marco hips",
@@ -1747,14 +1755,14 @@
       "set": "stairwell",
       "time": "day",
       "cast": {
-       "rosa": "L"
+       "rosa": "R"
       },
       "props": [
-       "a=cabbage@CL*.9",
+       "a=cabbage@CR*.9",
        "b=cabbage@C*.9",
-       "c=cabbage@CL*.9 on:a",
+       "c=cabbage@CR*.9 on:a",
        "d=cabbage@C*.9 on:b",
-       "e=cabbage@CL*.9 on:c"
+       "e=cabbage@CR*.9 on:c"
       ],
       "say": [
        {
@@ -1762,7 +1770,7 @@
         "t": "Cinque cavoli? Ma vivi da sola.",
         "en": "Five cabbages? But you live alone.",
         "do": [
-         "enter giulia R",
+         "enter giulia L",
          "mood giulia confused",
          "look giulia d",
          "mood rosa happy",
@@ -1781,7 +1789,7 @@
         "after": [
          "cam wide",
          "sfx door",
-         "look rosa left",
+         "look rosa right",
          "mood rosa scared"
         ]
        }
@@ -1908,8 +1916,8 @@
      },
      "more": [
       [
-       "Il tuo programma è piuttosto interessante.",
-       "Your programme is rather interesting."
+       "È piuttosto tardi, andiamo.",
+       "It's rather late, let's go."
       ],
       [
        "Oggi fa piuttosto freddo.",
@@ -1931,14 +1939,14 @@
     "time": "day",
     "cast": {
      "boris": "C",
-     "dima": "R"
+     "dima": "L"
     },
     "props": [],
     "say": [
      {
       "do": [
        "sfx ring",
-       "look dima left",
+       "look dima right",
        "mood dima happy",
        "mood boris sleepy",
        "cam wide"
@@ -1951,7 +1959,7 @@
       "en": "You again? No Aldo here.",
       "do": [
        "cam wide",
-       "enter rosa L pop",
+       "enter rosa R pop",
        "sfx door",
        "hold rosa broom",
        "mood rosa angry",
@@ -2031,12 +2039,12 @@
      },
      {
       "who": "dima",
-      "t": "L'appartamento. Edificio antico, zona centrale. Le faccio un'offerta.",
+      "t": "L'appartamento. Palazzo antico, zona centrale. Le faccio un'offerta.",
       "en": "The flat. Old building, central area. I'll make you an offer.",
       "do": [
        "cam wide",
        "hold dima floorplan",
-       "look dima left",
+       "look dima right",
        "mood dima happy",
        "mood rosa neutral"
       ]
@@ -2053,8 +2061,8 @@
      },
      {
       "who": "dima",
-      "t": "Dica un numero. Si può sempre trattare.",
-      "en": "Name a number. We can always negotiate.",
+      "t": "Mi dica un prezzo. Si può sempre trattare.",
+      "en": "Name your price. We can always negotiate.",
       "do": [
        "cam dima mid",
        "look dima rosa",
@@ -2063,7 +2071,7 @@
      },
      {
       "who": "rosa",
-      "t": "Piuttosto mangio il gatto.",
+      "t": "Piuttosto mi mangio il gatto.",
       "en": "I'd rather eat the cat.",
       "do": [
        "cam rosa close",
@@ -2072,7 +2080,7 @@
       ],
       "after": [
        "cam wide",
-       "exit rosa left",
+       "exit rosa right",
        "sfx door",
        "jump dima",
        "jump boris",
@@ -2585,8 +2593,8 @@
      },
      {
       "who": "ded",
-      "t": "Il mio cervello funziona.",
-      "en": "My brain works fine.",
+      "t": "Il mio cervello funziona benissimo.",
+      "en": "My brain works perfectly well.",
       "do": [
        "cam ded close",
        "mood ded angry",
@@ -2658,7 +2666,7 @@
      }
     ],
     "ask": {
-     "q": "Secondo Aldo, chi è l'uomo in strada?",
+     "q": "Secondo Aldo, chi è l'uomo per strada?",
      "en": "According to Aldo, who is the man in the street?",
      "a": [
       "Il figlio di Ferri",
@@ -2909,16 +2917,16 @@
      },
      "more": [
       [
-       "Desidera una camera, signora?",
-       "Would you like a room, madam?"
+       "Desidera altro, signora?",
+       "Anything else, madam?"
       ],
       [
        "Non desidero niente, grazie.",
        "I don't want anything, thank you."
       ],
       [
-       "Desidero solo un po' di pace.",
-       "All I want is a bit of peace."
+       "Ti fai sempre desiderare, eh?",
+       "You always keep us waiting, don't you?"
       ]
      ]
     },
@@ -2997,14 +3005,14 @@
     "set": "stairwell",
     "time": "day",
     "cast": {
-     "dima": "L"
+     "dima": "R"
     },
     "props": [],
     "say": [
      {
       "do": [
        "sfx ring",
-       "look dima right",
+       "look dima left",
        "mood dima happy",
        "hold dima envelope",
        "cam wide"
@@ -3017,7 +3025,7 @@
       "en": "Yes? Can I help you?",
       "do": [
        "cam wide",
-       "enter marco R pop",
+       "enter marco L pop",
        "sfx door",
        "mood marco happy",
        "look marco dima"
@@ -3070,7 +3078,7 @@
       "do": [
        "cam wide",
        "mood marco scared",
-       "look marco left"
+       "look marco right"
       ]
      },
      {
@@ -3085,8 +3093,8 @@
      },
      {
       "who": "marco",
-      "t": "Non c'è né lei né lui.",
-      "en": "Neither of them is in.",
+      "t": "Non ci sono. Né lei né lui.",
+      "en": "They're out. Both her and him.",
       "do": [
        "cam marco mid",
        "gest marco cover",
@@ -3179,7 +3187,7 @@
       ],
       "after": [
        "cam wide",
-       "exit marco right",
+       "exit marco left",
        "sfx door",
        "look dima enzo",
        "look enzo dima"
@@ -3246,8 +3254,8 @@
        },
        {
         "who": "marco",
-        "t": "Mi sono fidato.",
-        "en": "I trusted you.",
+        "t": "E io che mi sono fidato…",
+        "en": "And I trusted you…",
         "do": [
          "cam wide",
          "fx splash c",
@@ -3322,8 +3330,8 @@
      },
      "more": [
       [
-       "Conosco il mare meglio di chiunque.",
-       "I know the sea better than anyone."
+       "Lo conosco meglio di chiunque.",
+       "I know him better than anyone."
       ],
       [
        "Lo sa fare chiunque.",
@@ -3399,8 +3407,8 @@
        "Exactly! I've always said so."
       ],
       [
-       "Piove, infatti non esco.",
-       "It's raining, so I'm not going out."
+       "Venerdì infatti non è venuto nessuno.",
+       "And sure enough, nobody came on Friday."
       ]
      ]
     },
@@ -3566,8 +3574,8 @@
      },
      {
       "who": "enzo",
-      "t": "Di me? Di me si fida chiunque.",
-      "en": "Me? Everybody trusts me.",
+      "t": "Di me? Chiedi a chiunque!",
+      "en": "Me? Ask anyone!",
       "do": [
        "cam enzo mid",
        "hold enzo none",
@@ -3577,8 +3585,8 @@
      },
      {
       "who": "marco",
-      "t": "Infatti ho un po' paura.",
-      "en": "That's just what scares me.",
+      "t": "Infatti. È questo che mi fa paura.",
+      "en": "Exactly. That's what scares me.",
       "do": [
        "cam marco close",
        "look marco cam",
@@ -3699,7 +3707,7 @@
      },
      {
       "who": "enzo",
-      "t": "Ciao, falso Marco!",
+      "t": "Ciao, finto Marco!",
       "en": "Hi, fake Marco!",
       "do": [
        "cam wide",
@@ -3762,7 +3770,7 @@
      },
      {
       "who": "giulia",
-      "t": "Falso? Chi è falso?",
+      "t": "Finto? Chi è finto?",
       "en": "Fake? Who's fake?",
       "off": true,
       "do": [
@@ -4193,8 +4201,8 @@
      },
      {
       "who": "giulia",
-      "t": "Pensavo al vestito rosa.",
-      "en": "I was thinking of the pink dress.",
+      "t": "Dici che il vestito rosa va bene?",
+      "en": "Do you think the pink dress will do?",
       "do": [
        "cam giulia close",
        "mood giulia thinking",

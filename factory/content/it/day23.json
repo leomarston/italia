@@ -19,8 +19,8 @@
       "say": [
        {
         "who": "rosa",
-        "t": "Il gelato è martedì. Oggi è lunedì.",
-        "en": "Ice cream is on Tuesday. Today's Monday.",
+        "t": "Il gelato te lo compro martedì. Oggi è lunedì.",
+        "en": "I'll buy you an ice cream on Tuesday. Today's Monday.",
         "do": [
          "cam wide",
          "mood rosa neutral",
@@ -191,8 +191,8 @@
        "The toilet is inside."
       ],
       [
-       "Possiamo parlare all'interno?",
-       "Can we talk inside?"
+       "All'interno o fuori, signora?",
+       "Inside or outside, madam?"
       ],
       [
        "È un problema interno dell'azienda.",
@@ -258,8 +258,8 @@
        "Is there an area for children?"
       ],
       [
-       "È la mia area. Resti fuori.",
-       "It's my area. Stay out."
+       "Quest'area è solo per i clienti.",
+       "This area is for customers only."
       ]
      ]
     },
@@ -313,8 +313,8 @@
        "I live a hundred metres from here."
       ],
       [
-       "Ho preso la metro ieri.",
-       "I took the underground yesterday."
+       "Ieri ho preso la metro.",
+       "Yesterday I took the underground."
       ],
       [
        "A me bastano pochi metri.",
@@ -351,14 +351,15 @@
        "enter dima R",
        "hold dima laptop",
        "mood dima happy",
-       "look dima left"
+       "look dima left",
+       "prop va=suitcase@RR*.9 slide"
       ],
       "wait": 1.1
      },
      {
       "who": "dima",
-      "t": "Otto metri per quattro… trentadue!",
-      "en": "Eight metres by four… thirty-two!",
+      "t": "Area: otto metri per quattro… trentadue!",
+      "en": "Area: eight metres by four… thirty-two!",
       "do": [
        "cam wide",
        "hold dima none",
@@ -480,8 +481,8 @@
      },
      {
       "who": "dima",
-      "t": "E lui, quanta area occupa?",
-      "en": "And him, how much area does he take up?",
+      "t": "E lui, quanto spazio occupa?",
+      "en": "And him, how much space does he take up?",
       "do": [
        "cam wide",
        "look dima gosha",
@@ -620,15 +621,15 @@
      },
      "more": [
       [
-       "Voglio comprare un nuovo computer.",
-       "I want to buy a new computer."
+       "Devo comprare un computer nuovo.",
+       "I need to buy a new computer."
       ],
       [
        "I computer rendono la gente stupida.",
        "Computers make people stupid."
       ],
       [
-       "Mi mostri il tuo nuovo computer?",
+       "Mi fai vedere il tuo computer nuovo?",
        "Will you show me your new computer?"
       ]
      ]
@@ -691,7 +692,7 @@
      },
      "more": [
       [
-       "Ricordi il codice?",
+       "Te lo ricordi, il codice?",
        "Do you remember the code?"
       ],
       [
@@ -893,8 +894,8 @@
        "It's for internal use only."
       ],
       [
-       "Terrò questo per un uso futuro.",
-       "I'll keep this for future use."
+       "Qui si paga anche l'uso del bagno.",
+       "Here you even pay to use the toilet."
       ]
      ]
     }
@@ -1380,8 +1381,8 @@
        "Please, don't go."
       ],
       [
-       "Prego per un futuro migliore.",
-       "I pray for a better future."
+       "Prego per te tutte le sere.",
+       "I pray for you every night."
       ],
       [
        "Vi prego, un po' di silenzio.",
@@ -1558,8 +1559,8 @@
      },
      {
       "who": "ded",
-      "t": "Trenta giorni qui con lei, poi decide. Giulia non deve saperlo.",
-      "en": "Thirty days here with her, then she decides. Giulia mustn't know.",
+      "t": "Sono in prova da lei: trenta giorni, poi decide. Giulia non deve saperlo.",
+      "en": "I'm on trial with her: thirty days, then she decides. Giulia mustn't know.",
       "do": [
        "cam wide",
        "gest marco rest",
@@ -1860,8 +1861,8 @@
        "I'm still in shape at my age."
       ],
       [
-       "Che forma ha il tuo tavolo?",
-       "What shape is your table?"
+       "La forma non conta, contano i metri.",
+       "The shape doesn't matter, the metres do."
       ]
      ]
     },
@@ -2295,8 +2296,8 @@
       "set": "stairwell",
       "time": "day",
       "cast": {
-       "dima": "CR",
-       "rosa": "OFFL"
+       "dima": "CL",
+       "rosa": "OFFR"
       },
       "props": [],
       "say": [
@@ -2308,8 +2309,8 @@
          "cam wide",
          "hold dima boxclosed",
          "mood dima happy",
-         "look dima left",
-         "enter rosa L pop",
+         "look dima right",
+         "enter rosa R pop",
          "sfx door",
          "mood rosa neutral",
          "look rosa dima"
@@ -2326,7 +2327,7 @@
         ],
         "after": [
          "cam wide",
-         "exit rosa left",
+         "exit rosa right",
          "sfx door",
          "mood dima confused",
          "look dima cam"
@@ -2344,8 +2345,8 @@
        "This product costs too much."
       ],
       [
-       "A questi eventi vendono pochi prodotti.",
-       "They sell few products at these events."
+       "Vendiamo solo prodotti italiani.",
+       "We only sell Italian products."
       ]
      ]
     },
@@ -2802,8 +2803,8 @@
        "Rosa's chair"
       ],
       [
-       "Un caffè",
-       "A coffee"
+       "Il palazzo",
+       "The building"
       ]
      ]
     }
@@ -2866,8 +2867,8 @@
        "It's a ten-episode series."
       ],
       [
-       "Martedì inizia anche la seconda serie.",
-       "The second series starts on Tuesday too."
+       "Martedì inizia una serie nuova.",
+       "There's a new series starting on Tuesday."
       ]
      ]
     },
@@ -2932,56 +2933,61 @@
        "There are various reasons."
       ],
       [
-       "Tra le varie cose, abbiamo parlato del tempo.",
-       "Among other things, we talked about the weather."
+       "Tra le varie cose, abbiamo parlato di soldi.",
+       "Among other things, we talked about money."
       ]
      ]
     },
     {
      "id": "interesse",
      "clip": {
-      "set": "stairwell",
-      "time": "day",
+      "set": "vicolo",
+      "time": "evening",
       "cast": {
-       "marco": "CR",
-       "rosa": "OFFL"
+       "marco": "L",
+       "rosa": "OFFR",
+       "boris": "C"
       },
       "props": [],
       "say": [
        {
         "who": "marco",
-        "t": "Ecco l'uovo di lunedì, Rosa.",
-        "en": "Here's the egg from Monday, Rosa.",
+        "t": "Nessun interesse.",
+        "en": "No interest at all.",
         "do": [
          "cam wide",
-         "hold marco egg",
-         "mood marco happy",
-         "look marco left",
-         "enter rosa L pop",
-         "sfx door",
-         "look rosa marco",
-         "mood rosa neutral"
+         "hold marco guitar",
+         "fx notes marco",
+         "sleep boris",
+         "mood marco sad",
+         "look marco boris"
+        ],
+        "after": [
+         "enter rosa R",
+         "hold rosa friedfish",
+         "sfx ding",
+         "wake boris",
+         "jump boris",
+         "mood boris love",
+         "look boris rosa",
+         "fx hearts boris",
+         "look marco rosa"
         ]
        },
        {
         "who": "rosa",
-        "t": "E l'interesse?",
-        "en": "And the interest?",
+        "t": "Adesso sì.",
+        "en": "There is now.",
         "do": [
-         "cam rosa close",
+         "cam wide",
+         "mood rosa smug",
          "look rosa marco",
-         "mood rosa neutral",
-         "gest rosa hips"
+         "look boris rosa"
         ],
         "after": [
-         "cam wide",
-         "hold marco none",
-         "prop e1=egg@C*.5 drop",
-         "prop e2=egg@CL*.5 drop",
-         "sfx coin",
-         "mood marco sad",
+         "cam marco close",
          "look marco cam",
-         "mood rosa smug"
+         "mood marco sad"
         ]
        }
       ]
@@ -3054,8 +3060,8 @@
      },
      "more": [
       [
-       "Non sto scherzando riguardo a questo.",
-       "I'm not joking about this."
+       "Riguardo all'uovo… l'ho mangiato io.",
+       "About the egg… I ate it."
       ],
       [
        "Grazie. E riguardo al conto?",
@@ -3114,8 +3120,8 @@
      },
      "more": [
       [
-       "Qualunque cosa è possibile adesso.",
-       "Anything is possible now."
+       "Con Rosa può succedere qualunque cosa.",
+       "With Rosa, anything can happen."
       ],
       [
        "Va bene un caffè qualunque.",
@@ -3136,9 +3142,9 @@
     "set": "stairwell",
     "time": "night",
     "cast": {
-     "giulia": "CR",
-     "rosa": "OFFL",
-     "marco": "OFFL"
+     "giulia": "CL",
+     "rosa": "OFFR",
+     "marco": "OFFR"
     },
     "props": [],
     "say": [
@@ -3150,7 +3156,7 @@
       "do": [
        "cam wide",
        "mood giulia thinking",
-       "look giulia left",
+       "look giulia right",
        "sfx music"
       ]
      },
@@ -3159,7 +3165,7 @@
        "cam wide",
        "move giulia C",
        "sfx steps",
-       "look giulia left",
+       "look giulia right",
        "mood giulia neutral"
       ],
       "wait": 0.9
@@ -3179,7 +3185,7 @@
       "en": "It's the radio.",
       "do": [
        "cam wide",
-       "enter rosa L pop",
+       "enter rosa R pop",
        "sfx door",
        "mood rosa neutral",
        "look rosa giulia",
@@ -3306,9 +3312,9 @@
       ],
       "after": [
        "cam wide",
-       "exit rosa left",
+       "exit rosa right",
        "sfx door",
-       "look giulia left"
+       "look giulia right"
       ]
      },
      {
@@ -3318,7 +3324,7 @@
       "off": true,
       "do": [
        "cam wide",
-       "look giulia left",
+       "look giulia right",
        "mood giulia surprised",
        "sfx boing"
       ]
@@ -3329,7 +3335,7 @@
       "en": "…That's all right.",
       "do": [
        "cam giulia close",
-       "look giulia left",
+       "look giulia right",
        "mood giulia happy"
       ],
       "after": [
@@ -3409,7 +3415,7 @@
      },
      "more": [
       [
-       "Ho letto un articolo sui capelli falsi.",
+       "Ho letto un articolo sui capelli finti.",
        "I read an article about fake hair."
       ],
       [
@@ -4009,12 +4015,12 @@
        "I don't want to miss the flight."
       ],
       [
-       "Com'è stato il tuo volo?",
+       "Com'è andato il volo?",
        "How was your flight?"
       ],
       [
-       "Prenderò il prossimo volo.",
-       "I'll take the next flight."
+       "Prendo il prossimo volo.",
+       "I'm taking the next flight."
       ]
      ]
     },
@@ -4348,8 +4354,8 @@
      },
      {
       "who": "dima",
-      "t": "Eccomi. Scusi. Dov'eravamo?",
-      "en": "Here I am. Sorry. Where were we?",
+      "t": "Eccomi, scusi. Dove eravamo rimasti?",
+      "en": "Sorry, I'm back. Where were we?",
       "do": [
        "cam dima mid",
        "hold dima laptop",
@@ -4369,7 +4375,7 @@
      {
       "do": [
        "cam wide",
-       "prop fe=feather@CR*.6 drop",
+       "prop fe=greenfeather@CR*.6 drop",
        "look dima down"
       ],
       "wait": 1.0

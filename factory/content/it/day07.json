@@ -427,8 +427,8 @@
      },
      {
       "who": "rosa",
-      "t": "Si dice niente. Poi si porta.",
-      "en": "That's what people say. Then they bring something.",
+      "t": "Eh, si dice. Poi però si porta.",
+      "en": "Well, that's what you say. But then you bring something.",
       "do": [
        "cam rosa close",
        "mood rosa smug",
@@ -497,20 +497,20 @@
      }
     ],
     "ask": {
-     "q": "Cosa dice Rosa? Domenica si porta…",
-     "en": "What does Rosa say? On Sunday, bring…",
+     "q": "Quante cose portano Giulia e Marco?",
+     "en": "How many things do Giulia and Marco bring?",
      "a": [
-      "Niente",
-      "Nothing"
+      "Una, in due",
+      "One, between the two of them"
      ],
      "no": [
       [
-       "Il vino",
-       "The wine"
+       "Due",
+       "Two"
       ],
       [
-       "Il pane",
-       "The bread"
+       "Dieci",
+       "Ten"
       ]
      ]
     }
@@ -1071,8 +1071,8 @@
        "That's all, thanks."
       ],
       [
-       "Metà mi basta, davvero.",
-       "Half is enough for me, really."
+       "Me ne basta la metà.",
+       "Half of it is enough for me."
       ]
      ]
     },
@@ -1128,8 +1128,8 @@
        "You try, I can't."
       ],
       [
-       "Posso provare il vestito rosso?",
-       "Can I try on the red dress?"
+       "Dai, prova ancora.",
+       "Go on, try again."
       ]
      ]
     },
@@ -1305,8 +1305,8 @@
        "Please, you first."
       ],
       [
-       "Prego, la sedia è tua.",
-       "Go ahead, the chair is yours."
+       "Prego, il tavolo è lì.",
+       "Go ahead, the table's over there."
       ]
      ]
     }
@@ -1792,8 +1792,8 @@
       "say": [
        {
         "who": "giulia",
-        "t": "Quante volte devo dirlo?",
-        "en": "How many times do I have to say it?",
+        "t": "Quante volte te lo devo dire?",
+        "en": "How many times do I have to tell you?",
         "do": [
          "mood giulia angry",
          "gest giulia hips",
@@ -2064,8 +2064,8 @@
        "I don't have a husband."
       ],
       [
-       "Mio marito non mi ascolta.",
-       "My husband doesn't listen to me."
+       "E il marito cosa dice?",
+       "And what does the husband say?"
       ]
      ]
     },
@@ -2128,8 +2128,8 @@
        "I'm dead tired."
       ],
       [
-       "Il telefono è morto.",
-       "The phone's dead."
+       "Lo voglio qui, vivo o morto.",
+       "I want him here, dead or alive."
       ]
      ]
     },
@@ -3069,8 +3069,8 @@
        "I'm not telling him anything any more."
       ],
       [
-       "Le piacciono i fiori.",
-       "She likes flowers."
+       "Gli piace troppo il vino.",
+       "He likes his wine too much."
       ]
      ]
     },
@@ -3272,8 +3272,8 @@
      },
      {
       "who": "rosa",
-      "t": "È l'ultimo pezzo. Prendilo tu, Enzo.",
-      "en": "It's the last piece. You have it, Enzo.",
+      "t": "È l'ultimo. Prendilo tu, Enzo.",
+      "en": "It's the last one. You have it, Enzo.",
       "do": [
        "cam wide",
        "mood rosa neutral",
@@ -3476,11 +3476,11 @@
      }
     ],
     "ask": {
-     "q": "Chi ha preso l'ultimo pezzo?",
-     "en": "Who took the last piece?",
+     "q": "Chi ha preso l'ultimo dolce?",
+     "en": "Who took the last cake?",
      "a": [
-      "Nessuno dei tre",
-      "None of the three"
+      "Un vecchio",
+      "An old man"
      ],
      "no": [
       [
@@ -3669,38 +3669,50 @@
       "set": "shop",
       "time": "day",
       "cast": {
-       "giulia": "L",
-       "marco": "R"
+       "rosa": "L",
+       "pietro": "R"
       },
       "props": [
-       "d2=dress@C*1.3"
+       "ta=table@C*1.2",
+       "g1=icecream@C*.75 on:ta",
+       "g2=cake@CR*.7 on:ta"
       ],
       "say": [
        {
-        "who": "giulia",
-        "t": "Quale ti piace?",
-        "en": "Which one do you like?",
+        "who": "rosa",
+        "t": "Allora? Quale vuoi?",
+        "en": "So? Which one do you want?",
         "do": [
-         "mood giulia happy",
-         "hold giulia dress",
-         "look giulia marco",
-         "mood marco scared",
-         "look marco d2"
+         "mood rosa neutral",
+         "gest rosa point",
+         "look rosa pietro",
+         "mood pietro thinking",
+         "look pietro g1"
         ]
        },
        {
-        "who": "marco",
-        "t": "Mm… quello rosso.",
-        "en": "Mm… the red one.",
         "do": [
-         "cam marco mid",
-         "mood marco scared",
-         "fx sweat marco"
+         "cam wide",
+         "gest rosa rest",
+         "look pietro g2"
+        ],
+        "wait": 0.6
+       },
+       {
+        "who": "pietro",
+        "t": "Prima questo. Poi quello.",
+        "en": "This one first. Then that one.",
+        "do": [
+         "cam pietro mid",
+         "mood pietro neutral",
+         "look pietro rosa"
         ],
         "after": [
          "cam wide",
-         "look giulia d2",
-         "mood giulia confused"
+         "mood rosa surprised",
+         "unprop g1",
+         "hold pietro icecream",
+         "sfx pop"
         ]
        }
       ]
@@ -3849,8 +3861,8 @@
      },
      {
       "who": "rosa",
-      "t": "Tu hai un segreto. E io ne ho un altro.",
-      "en": "You've got a secret. And I've got one too.",
+      "t": "Tu hai il tuo segreto. Io ho il mio.",
+      "en": "You've got your secret. I've got mine.",
       "do": [
        "cam wide",
        "mood rosa thinking",
@@ -3933,8 +3945,8 @@
      }
     ],
     "ask": {
-     "q": "Cosa hanno Marco e Rosa tutti e due?",
-     "en": "What do Marco and Rosa both have?",
+     "q": "Cosa hanno tutti e due, Marco e Rosa?",
+     "en": "What have Marco and Rosa both got?",
      "a": [
       "Un segreto",
       "A secret"
@@ -3945,8 +3957,8 @@
        "A cat"
       ],
       [
-       "Un marito",
-       "A husband"
+       "Dieci euro",
+       "Ten euros"
       ]
      ]
     }

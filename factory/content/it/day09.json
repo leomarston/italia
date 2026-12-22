@@ -198,8 +198,8 @@
       "set": "stairwell",
       "time": "day",
       "cast": {
-       "enzo": "CL",
-       "rosa": "OFFR"
+       "enzo": "RR",
+       "rosa": "OFFL"
       },
       "props": [
        "st=stairs@C*2.4"
@@ -221,7 +221,7 @@
         "en": "Well, are you coming up?",
         "do": [
          "cam wide",
-         "prop su=arrowup@L*.8 pop"
+         "prop su=arrowup@CR*2.2 pop"
         ],
         "off": true
        },
@@ -266,8 +266,8 @@
       "say": [
        {
         "who": "pietro",
-        "t": "Due e due?",
-        "en": "Two and two?",
+        "t": "Due più due?",
+        "en": "Two plus two?",
         "do": [
          "mood pietro neutral",
          "gest pietro point",
@@ -413,7 +413,7 @@
      },
      {
       "who": "giulia",
-      "t": "Certo che salgo. Tu vai a casa.",
+      "t": "Certo che salgo. Vai a casa, tu.",
       "en": "Of course I'm getting on. You go home.",
       "do": [
        "cam giulia mid",
@@ -575,8 +575,8 @@
       "say": [
        {
         "who": "rosa",
-        "t": "Sei molto gentile.",
-        "en": "You are very kind.",
+        "t": "Sei proprio gentile.",
+        "en": "You're so kind.",
         "do": [
          "hold marco shoppingbag",
          "mood marco scared",
@@ -1177,12 +1177,12 @@
        "My school is a long way away."
       ],
       [
-       "Da lontano sembri più giovane.",
-       "From far away you look younger."
+       "È ancora lontano?",
+       "Is it still far?"
       ],
       [
-       "Stai lontano dalla mia macchina.",
-       "Stay away from my car."
+       "Stai lontano dal mio gelato.",
+       "Keep away from my ice cream."
       ]
      ]
     },
@@ -1357,8 +1357,8 @@
        "It's a city for young people."
       ],
       [
-       "Ho trovato lavoro in città.",
-       "I found a job in the city."
+       "Troppa gente, in città.",
+       "Too many people in the city."
       ]
      ]
     }
@@ -1490,7 +1490,8 @@
        "weather": "rain",
        "cast": {
         "giulia": "L",
-        "marco": "R"
+        "marco": "R",
+        "gosha": "OFFL"
        },
        "props": []
       }
@@ -1620,7 +1621,7 @@
        "It's still light outside."
       ],
       [
-       "Non dormo con la luce.",
+       "Non riesco a dormire con la luce.",
        "I can't sleep with the light on."
       ],
       [
@@ -2009,8 +2010,8 @@
      },
      {
       "who": "rosa",
-      "t": "Permesso. È aperto.",
-      "en": "May I? It's open.",
+      "t": "Permesso. Ho trovato aperto.",
+      "en": "May I? The door was open.",
       "do": [
        "cam rosa mid",
        "mood rosa neutral",
@@ -3450,8 +3451,8 @@
      },
      {
       "who": "giulia",
-      "t": "Oh! Sta piovendo!",
-      "en": "Oh! It's raining!",
+      "t": "Oh! Sta piovendo di nuovo!",
+      "en": "Oh! It's raining again!",
       "do": [
        "cam wide",
        "mood giulia happy",
@@ -3900,7 +3901,8 @@
       "do": [
        "cam gosha close",
        "mood gosha sad",
-       "look gosha right"
+       "look gosha right",
+       "think gosha raincloud"
       ]
      },
      {

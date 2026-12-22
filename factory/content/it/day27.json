@@ -105,8 +105,8 @@
      },
      {
       "who": "rosa",
-      "t": "Tu, in cinquant'anni, hai mai chiesto?",
-      "en": "And in fifty years, did you ever ask?",
+      "t": "E tu, in cinquant'anni, me l'hai mai chiesto?",
+      "en": "And in fifty years, did you ever ask me?",
       "do": [
        "cam rosa mid",
        "look boris rosa",
@@ -221,7 +221,7 @@
        "weather": "none",
        "cast": {
         "ded": "C",
-        "boris": "OFFL"
+        "boris": "OFFR"
        },
        "props": []
       }
@@ -234,8 +234,8 @@
        "cam wide",
        "hold ded clock:9:05",
        "mood ded confused",
-       "look ded left",
-       "enter rosa L pop",
+       "look ded right",
+       "enter rosa R pop",
        "sfx door",
        "hold rosa boots",
        "mood rosa angry",
@@ -246,8 +246,8 @@
       "do": [
        "cam wide",
        "hold rosa none",
-       "prop s=boots@CR*.7 drop",
-       "prop v=suitcase@R*.8 drop",
+       "prop s=boots@CL*.7 drop",
+       "prop v=suitcase@L*.8 drop",
        "sfx click",
        "look ded s",
        "look rosa s"
@@ -278,9 +278,9 @@
      {
       "do": [
        "cam wide",
-       "exit rosa left",
+       "exit rosa right",
        "sfx door",
-       "look ded left",
+       "look ded right",
        "mood ded sad"
       ],
       "wait": 1.2
@@ -292,7 +292,7 @@
       "off": true,
       "do": [
        "cam ded close",
-       "look ded left",
+       "look ded right",
        "look ded cam",
        "mood ded angry"
       ]
@@ -338,7 +338,7 @@
        "cam wide",
        "hold ded suitcase",
        "mood ded neutral",
-       "look ded right",
+       "look ded left",
        "sfx ring"
       ],
       "wait": 1.3
@@ -349,7 +349,7 @@
       "en": "Good morning. I'm looking for a room.",
       "do": [
        "cam wide",
-       "enter giulia R pop",
+       "enter giulia L pop",
        "sfx door",
        "mood giulia sleepy",
        "look giulia ded",
@@ -419,7 +419,7 @@
      },
      {
       "who": "ded",
-      "t": "Insomma, Giulia! …Rosa mi ha messo fuori.",
+      "t": "Insomma, Giulia! …Rosa mi ha buttato fuori.",
       "en": "Oh, come on, Giulia! …Rosa threw me out.",
       "do": [
        "cam ded mid",
@@ -483,15 +483,15 @@
       "en": "There. Hi, Uncle.",
       "do": [
        "cam wide",
-       "move giulia CR",
+       "move giulia CL",
        "mood giulia love",
        "look giulia ded",
        "mood ded surprised",
        "sfx whoosh"
       ],
       "after": [
-       "exit giulia right",
-       "exit ded right"
+       "exit giulia left",
+       "exit ded left"
       ]
      },
      {
@@ -702,8 +702,8 @@
      },
      {
       "who": "ded",
-      "t": "Io quando entro?",
-      "en": "When do I go in?",
+      "t": "E io quando entro?",
+      "en": "And when do I go in?",
       "do": [
        "cam ded close",
        "look ded giulia",
@@ -842,8 +842,8 @@
      },
      {
       "who": "ded",
-      "t": "Primo punto: la casa è mia.",
-      "en": "Item one: the flat is mine.",
+      "t": "Regola uno: la casa è mia.",
+      "en": "Rule one: the flat is mine.",
       "off": true,
       "do": [
        "cam wide",
@@ -1076,7 +1076,7 @@
      },
      {
       "who": "rosa",
-      "t": "…Pure lui.",
+      "t": "…Anche lui.",
       "en": "…He did too.",
       "do": [
        "cam rosa close",
@@ -1404,9 +1404,9 @@
      {
       "do": [
        "cam wide",
-       "look ded left",
+       "look ded right",
        "mood ded thinking",
-       "look dima left"
+       "look dima right"
       ],
       "wait": 2.0
      },
@@ -1416,7 +1416,7 @@
       "en": "You can't hear a thing from over there.",
       "do": [
        "cam ded close",
-       "look ded left",
+       "look ded right",
        "mood ded sad"
       ]
      },
@@ -1426,7 +1426,7 @@
       "en": "Excellent walls, yes.",
       "do": [
        "cam dima mid",
-       "look dima left",
+       "look dima right",
        "mood dima smug"
       ]
      },
@@ -1476,8 +1476,8 @@
      },
      {
       "who": "ded",
-      "t": "È casa mia. Ne ho il diritto.",
-      "en": "It's my flat. I have the right.",
+      "t": "È casa mia. Ne ho tutto il diritto.",
+      "en": "It's my flat. I have every right.",
       "do": [
        "cam ded close",
        "look ded down",
@@ -1598,7 +1598,7 @@
      },
      {
       "who": "pietro",
-      "t": "Non dormo da quattro notti. Riporto tutto.",
+      "t": "Non dormo da quattro notti. Do indietro tutto.",
       "en": "I haven't slept for four nights. I'm giving it all back.",
       "do": [
        "cam pietro close",
@@ -1904,7 +1904,7 @@
      },
      {
       "who": "marco",
-      "t": "Quindi chi parla?",
+      "t": "E quindi chi sta parlando?",
       "en": "So who's talking?",
       "do": [
        "cam marco close",
@@ -2072,8 +2072,8 @@
      },
      {
       "who": "enzo",
-      "t": "Allora, cosa desiderate? Offro io.",
-      "en": "So, what can I get you? It's on me.",
+      "t": "Allora, che prendete? Offro io.",
+      "en": "So, what are you having? It's on me.",
       "do": [
        "cam wide",
        "mood enzo happy",
@@ -2307,8 +2307,8 @@
      },
      {
       "who": "ded",
-      "t": "Poche. Meno di dieci.",
-      "en": "Not many. Fewer than ten.",
+      "t": "Poche. L'ultima è gentile.",
+      "en": "Not many. The last one's polite.",
       "do": [
        "cam ded close",
        "look ded down",

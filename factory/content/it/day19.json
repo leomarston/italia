@@ -43,7 +43,7 @@
        },
        {
         "who": "marco",
-        "t": "Sì, scusa. Adesso finiamo.",
+        "t": "Sì, scusa. Adesso smettiamo.",
         "en": "Yes, sorry. We'll stop now.",
         "do": [
          "cam marco mid",
@@ -686,8 +686,8 @@
        "That's very useful information."
       ],
       [
-       "Domani fai qualcosa di utile.",
-       "Do something useful tomorrow."
+       "Oggi hai fatto qualcosa di utile?",
+       "Did you do anything useful today?"
       ],
       [
        "Come posso rendermi utile?",
@@ -701,8 +701,8 @@
       "set": "stairwell",
       "time": "night",
       "cast": {
-       "marco": "CR",
-       "giulia": "OFFL"
+       "marco": "L",
+       "giulia": "OFFR"
       },
       "props": [],
       "say": [
@@ -713,7 +713,7 @@
         "do": [
          "cam wide",
          "mood marco angry",
-         "look marco right",
+         "look marco left",
          "shake marco",
          "sfx knock",
          "jump marco"
@@ -725,7 +725,7 @@
         "en": "It's no use. I've got the key.",
         "do": [
          "cam wide",
-         "enter giulia L",
+         "enter giulia R",
          "hold giulia key",
          "mood giulia smug",
          "look giulia marco",
@@ -797,8 +797,8 @@
        "I can't see the picture very well."
       ],
       [
-       "È l'immagine di un vecchio re.",
-       "It's a picture of an old king."
+       "Mi piacciono i libri con molte immagini.",
+       "I like books with lots of pictures."
       ],
       [
        "Mandami l'immagine, per favore.",
@@ -1323,7 +1323,7 @@
        "I'm feeling a bit down today."
       ],
       [
-       "Sarò giù tra un minuto.",
+       "Tra un minuto sono giù.",
        "I'll be down in a minute."
       ]
      ]
@@ -1463,8 +1463,8 @@
     "set": "stairwell",
     "time": "evening",
     "cast": {
-     "pietro": "R",
-     "dima": "OFFL"
+     "pietro": "L",
+     "dima": "OFFR"
     },
     "props": [],
     "say": [
@@ -1476,7 +1476,7 @@
        "cam wide",
        "sfx music",
        "fx notes pietro",
-       "enter dima L",
+       "enter dima R",
        "hold dima gift",
        "mood dima happy",
        "look dima pietro",
@@ -1486,8 +1486,8 @@
      },
      {
       "who": "dima",
-      "t": "Grazie, piccolo. La festa è qui?",
-      "en": "Thanks, little man. Is the party here?",
+      "t": "Grazie, campione. La festa è qui?",
+      "en": "Thanks, champ. Is the party here?",
       "do": [
        "cam dima mid",
        "mood dima happy",
@@ -1499,7 +1499,7 @@
        "cam pietro mid",
        "sfx music",
        "fx notes pietro",
-       "look pietro right"
+       "look pietro left"
       ],
       "wait": 1.0
      },
@@ -1530,7 +1530,7 @@
      },
      {
       "who": "pietro",
-      "t": "Allora è sopra! Oltre la porta verde!",
+      "t": "Allora è di sopra! Oltre la porta verde!",
       "en": "Then it's upstairs! Past the green door!",
       "do": [
        "cam pietro mid",
@@ -1541,7 +1541,7 @@
      {
       "do": [
        "cam wide",
-       "enter dima CL hop",
+       "enter dima CR hop",
        "fx sweat dima",
        "mood dima sleepy",
        "look dima up",
@@ -1584,7 +1584,7 @@
       "en": "I've been… all round the building. The music's coming from here.",
       "do": [
        "cam wide",
-       "enter dima L",
+       "enter dima R",
        "fx sweat dima",
        "mood dima sleepy",
        "look dima pietro",
@@ -1634,12 +1634,12 @@
       "en": "It's this door.",
       "do": [
        "cam wide",
-       "move pietro CR",
+       "move pietro CL",
        "look pietro dima",
        "mood pietro neutral"
       ],
       "after": [
-       "exit dima right",
+       "exit dima left",
        "mood dima happy",
        "sfx door",
        "hold pietro notebook"
@@ -2069,8 +2069,8 @@
      },
      {
       "who": "marco",
-      "t": "Come al solito. Ha un cuore così.",
-      "en": "As usual. He's got a heart this big.",
+      "t": "Fa sempre così. Ha il cuore grande.",
+      "en": "He's always like this. He's got a big heart.",
       "do": [
        "cam wide",
        "gest giulia rest",
@@ -2609,7 +2609,7 @@
      },
      {
       "who": "marco",
-      "t": "Ho detto che era breve.",
+      "t": "L'ho detto che era breve.",
       "en": "I did say it was short.",
       "do": [
        "cam marco mid",
@@ -2654,7 +2654,7 @@
      },
      {
       "who": "giulia",
-      "t": "Guarda che stelle. …La sentirei ancora.",
+      "t": "Guarda che stelle. …La sentirei un'altra volta.",
       "en": "Look at those stars. …I'd listen to it again.",
       "do": [
        "cam wide",
@@ -3013,20 +3013,20 @@
     "time": "night",
     "cast": {
      "ded": "C",
-     "rosa": "L",
-     "pietro": "OFFR"
+     "rosa": "R",
+     "pietro": "OFFL"
     },
     "props": [],
     "say": [
      {
       "who": "ded",
-      "t": "Lo senti, Rosa? Dolce.",
-      "en": "Smell that, Rosa? Cake.",
+      "t": "Lo senti, Rosa? Il dolce.",
+      "en": "Smell that, Rosa? The cake.",
       "do": [
        "cam wide",
        "sfx music",
        "mood ded love",
-       "look ded right",
+       "look ded left",
        "mood rosa neutral",
        "look rosa ded"
       ]
@@ -3048,12 +3048,12 @@
       "do": [
        "cam ded mid",
        "mood ded sad",
-       "look ded right"
+       "look ded left"
       ]
      },
      {
       "who": "rosa",
-      "t": "Tu sei lontano. L'hai scritto.",
+      "t": "Tu sei lontano. L'hai scritto tu.",
       "en": "You're far away. You wrote it yourself.",
       "do": [
        "cam rosa close",
@@ -3078,7 +3078,7 @@
       "en": "Two euros.",
       "do": [
        "cam wide",
-       "enter pietro R",
+       "enter pietro L",
        "sfx door",
        "hold pietro cake",
        "mood pietro neutral",
@@ -3160,9 +3160,9 @@
      {
       "do": [
        "cam wide",
-       "exit pietro right",
+       "exit pietro left",
        "sfx music",
-       "look ded right",
+       "look ded left",
        "mood ded love",
        "look rosa ded"
       ],
@@ -3201,7 +3201,7 @@
       "after": [
        "cam ded close",
        "mood ded sad",
-       "look ded right"
+       "look ded left"
       ]
      }
     ],
@@ -3555,8 +3555,8 @@
        "Like father, like son."
       ],
       [
-       "Hai mai sentito una tale storia?",
-       "Have you ever heard such a story?"
+       "Ho avuto una tale paura!",
+       "I was so scared!"
       ]
      ]
     }
@@ -3832,8 +3832,8 @@
        "You don't say wishes out loud."
       ],
       [
-       "Il mio unico desiderio è partire.",
-       "My only wish is to go away."
+       "Ogni tuo desiderio è un ordine.",
+       "Your wish is my command."
       ]
      ]
     },
@@ -3930,8 +3930,8 @@
        },
        {
         "who": "ded",
-        "t": "È il passato, Rosa.",
-        "en": "That's in the past, Rosa.",
+        "t": "Quello è il passato, Rosa.",
+        "en": "That's the past, Rosa.",
         "do": [
          "cam ded mid",
          "mood ded smug",
@@ -4022,7 +4022,7 @@
        "Everybody knows by now."
       ],
       [
-       "Siamo qui, ormai entriamo.",
+       "Ormai siamo qui, entriamo.",
        "We're here now, let's go in."
       ]
      ]
@@ -4061,6 +4061,34 @@
         ]
        },
        {
+        "cut": {
+         "set": "street",
+         "time": "day",
+         "cast": {},
+         "props": [
+          "tl=trafficlight@C*1.8"
+         ]
+        }
+       },
+       {
+        "do": [
+         "cam wide",
+         "sfx buzz"
+        ],
+        "wait": 0.8
+       },
+       {
+        "cut": {
+         "set": "carinside",
+         "time": "day",
+         "cast": {
+          "giulia": "R",
+          "enzo": "L"
+         },
+         "props": []
+        }
+       },
+       {
         "who": "enzo",
         "t": "Va bene. …È verde.",
         "en": "All right. …It's green.",
@@ -4068,7 +4096,8 @@
          "cam wide",
          "look enzo cam",
          "mood enzo neutral",
-         "sfx buzz"
+         "mood giulia angry",
+         "look giulia cam"
         ],
         "after": [
          "sfx buzz",

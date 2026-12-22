@@ -66,8 +66,8 @@
        "Don't think about the future. Eat."
       ],
       [
-       "In futuro voglio solo un po' di pace.",
-       "In future I just want a bit of peace."
+       "Per il futuro voglio solo un po' di pace.",
+       "For the future, all I want is a bit of peace."
       ],
       [
        "In futuro mangeremo meno pasta.",
@@ -199,8 +199,8 @@
      },
      "more": [
       [
-       "La prossima volta pagherai tu.",
-       "Next time you'll pay."
+       "La prossima volta andrà meglio.",
+       "Next time it will go better."
       ],
       [
        "Ci vediamo la settimana prossima.",
@@ -353,7 +353,7 @@
      "en": "The future"
     },
     "set": "kitchen",
-    "time": "evening",
+    "time": "day",
     "cast": {
      "rosa": "L",
      "marco": "C",
@@ -379,7 +379,7 @@
      {
       "cut": {
        "set": "paper",
-       "time": "evening",
+       "time": "day",
        "weather": "none",
        "cast": {
         "rosa": "OFFL"
@@ -402,7 +402,7 @@
      {
       "cut": {
        "set": "kitchen",
-       "time": "evening",
+       "time": "day",
        "weather": "none",
        "cast": {
         "rosa": "L",
@@ -557,7 +557,7 @@
      {
       "cut": {
        "set": "paper",
-       "time": "evening",
+       "time": "day",
        "weather": "none",
        "cast": {},
        "props": [
@@ -576,7 +576,7 @@
      {
       "cut": {
        "set": "kitchen",
-       "time": "evening",
+       "time": "day",
        "weather": "none",
        "cast": {
         "rosa": "L",
@@ -1466,8 +1466,8 @@
        "Stop it with these questions!"
       ],
       [
-       "Da domani smetterò. Giuro.",
-       "I'll quit tomorrow. I swear."
+       "Prima o poi smetterò, giuro.",
+       "I'll stop sooner or later, I swear."
       ]
      ]
     },
@@ -1599,8 +1599,8 @@
      },
      {
       "who": "marco",
-      "t": "Comincio di nuovo. «Sono un altro Marco.»",
-      "en": "Start again. “I am another Marco.”",
+      "t": "Allora… comincio così. «Sono un altro Marco.»",
+      "en": "Right… I'll start like this. “I am another Marco.”",
       "do": [
        "cam marco mid",
        "look marco down",
@@ -1719,8 +1719,8 @@
      },
      {
       "who": "giulia",
-      "t": "«Cara Giulia, non c'è latte. Marco.»",
-      "en": "“Dear Giulia, we have no milk. Marco.”",
+      "t": "«Cara Giulia, non c'è più latte. Marco.»",
+      "en": "“Dear Giulia, we're out of milk. Marco.”",
       "do": [
        "cam giulia mid",
        "unprop no",
@@ -1754,8 +1754,8 @@
      "q": "Alla fine, cosa scrive Marco?",
      "en": "What does Marco write in the end?",
      "a": [
-      "Non c'è latte.",
-      "There's no milk."
+      "Non c'è più latte.",
+      "We're out of milk."
      ],
      "no": [
       [
@@ -1908,8 +1908,8 @@
       "set": "livingroom",
       "time": "day",
       "cast": {
-       "giulia": "R",
-       "marco": "L"
+       "giulia": "L",
+       "marco": "R"
       },
       "props": [
        "li=tapeline@C*1.4"
@@ -2197,8 +2197,8 @@
      },
      {
       "who": "giulia",
-      "t": "Un po' più di un caffè. E niente cellulare al bar.",
-      "en": "A bit more than a coffee. And no phones at the bar.",
+      "t": "Un po' più di un caffè. E qui niente cellulare.",
+      "en": "A bit more than a coffee. And no phones in here.",
       "do": [
        "cam giulia mid",
        "mood giulia angry",
@@ -2630,8 +2630,8 @@
      },
      "more": [
       [
-       "Ti chiedo soltanto mezzo minuto.",
-       "All I ask is half a minute."
+       "Ti chiedo soltanto un minuto.",
+       "All I ask is one minute."
       ],
       [
        "Bevo soltanto acqua, giuro.",
@@ -2770,8 +2770,8 @@
      },
      {
       "who": "enzo",
-      "t": "Niente. Una gamba. Soltanto una gamba.",
-      "en": "Nothing. A leg. Just a leg.",
+      "t": "Niente, niente. Soltanto la gamba.",
+      "en": "Nothing, nothing. Just my leg.",
       "do": [
        "cam enzo close",
        "mood enzo scared",
@@ -3238,7 +3238,7 @@
     "time": "day",
     "cast": {
      "dima": "C",
-     "rosa": "OFFL"
+     "rosa": "OFFR"
     },
     "props": [],
     "say": [
@@ -3246,7 +3246,7 @@
       "do": [
        "cam wide",
        "hold dima phone",
-       "look dima up",
+       "look dima right",
        "mood dima happy",
        "sfx knock"
       ],
@@ -3258,7 +3258,7 @@
       "en": "I'm not buying anything.",
       "do": [
        "cam wide",
-       "enter rosa L pop",
+       "enter rosa R pop",
        "sfx door",
        "hold dima none",
        "look dima rosa",
@@ -3313,9 +3313,11 @@
       "en": "But it says on the door…",
       "do": [
        "cam wide",
+       "hold dima none",
+       "move dima CL",
        "gest dima point",
-       "look dima right",
-       "look rosa right"
+       "look dima left",
+       "look rosa left"
       ]
      },
      {
@@ -3349,8 +3351,8 @@
        "weather": "none",
        "cast": {
         "dima": "C",
-        "rosa": "R",
-        "ded": "OFFL"
+        "rosa": "L",
+        "ded": "OFFR"
        },
        "props": []
       }
@@ -3374,7 +3376,7 @@
       "en": "But… it was there a second ago!",
       "do": [
        "cam dima close",
-       "look dima right",
+       "look dima left",
        "mood dima scared"
       ]
      },
@@ -3389,7 +3391,7 @@
       ],
       "after": [
        "cam wide",
-       "exit dima left",
+       "exit dima right",
        "mood dima confused",
        "look rosa dima",
        "sfx steps"
@@ -3401,7 +3403,7 @@
       "en": "Rosa, who was that?",
       "do": [
        "cam wide",
-       "enter ded L pop",
+       "enter ded R pop",
        "sfx door",
        "look ded rosa",
        "mood ded neutral",
@@ -3822,8 +3824,8 @@
     "say": [
      {
       "who": "marco",
-      "t": "Ma non doveva arrivare domani?",
-      "en": "But wasn't he supposed to come tomorrow?",
+      "t": "Ma doveva arrivare la lettera, non lui!",
+      "en": "But it was the letter that was coming, not him!",
       "do": [
        "cam wide",
        "mood marco scared",
@@ -3836,8 +3838,8 @@
      },
      {
       "who": "pietro",
-      "t": "Entro domani.",
-      "en": "By tomorrow.",
+      "t": "Sono arrivati insieme.",
+      "en": "They came together.",
       "do": [
        "cam pietro close",
        "look pietro marco"
@@ -4137,7 +4139,7 @@
        "Go to your room!"
       ],
       [
-       "Vorrei una camera con il bagno.",
+       "Vorrei una camera con bagno.",
        "I'd like a room with a bathroom."
       ]
      ]

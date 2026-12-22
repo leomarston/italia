@@ -151,7 +151,7 @@
       "props": [
        "t=table@C",
        "ga=icecream@CL*.45 on:t",
-       "gb=icecream@CR*1.7 on:t"
+       "gb=icecream@C*1.4 on:t"
       ],
       "say": [
        {
@@ -190,7 +190,7 @@
        "The exam was easy by comparison."
       ],
       [
-       "Dai, non c'è mica confronto!",
+       "Dai, non c'è confronto!",
        "Come on, there's no comparison!"
       ],
       [
@@ -267,8 +267,8 @@
        "After my third coffee I start talking."
       ],
       [
-       "C'è un terzo modo?",
-       "Is there a third way?"
+       "Arrivo sempre terzo.",
+       "I always come third."
       ]
      ]
     },
@@ -333,7 +333,7 @@
        "The previous boss was crazy."
       ],
       [
-       "Lo avevo comprato la settimana precedente.",
+       "L'avevo comprato la settimana precedente.",
        "I'd bought it the week before."
       ]
      ]
@@ -347,7 +347,7 @@
     "set": "stairwell",
     "time": "day",
     "cast": {
-     "dima": "L"
+     "dima": "R"
     },
     "props": [],
     "say": [
@@ -357,7 +357,7 @@
        "sfx ring",
        "hold dima envelope",
        "mood dima happy",
-       "look dima right"
+       "look dima left"
       ],
       "wait": 0.9
      },
@@ -367,7 +367,7 @@
       "en": "Good morning, Paola! Marco Ferri. Got the right door this time.",
       "do": [
        "cam wide",
-       "enter giulia R pop",
+       "enter giulia L pop",
        "sfx door",
        "mood giulia neutral",
        "look giulia dima",
@@ -409,7 +409,7 @@
       "do": [
        "cam wide",
        "move giulia C",
-       "look giulia right",
+       "look giulia left",
        "mood giulia neutral"
       ]
      },
@@ -419,7 +419,7 @@
       "en": "Marco who?",
       "do": [
        "cam wide",
-       "enter marco R pop",
+       "enter marco L pop",
        "sfx door",
        "hold marco milk",
        "mood marco happy",
@@ -428,15 +428,15 @@
       "after": [
        "look marco dima",
        "hold marco none",
-       "prop m=milk@CR*.7 drop",
+       "prop m=milk@CL*.7 drop",
        "sfx crash",
        "mood marco scared"
       ]
      },
      {
       "who": "dima",
-      "t": "Enzo! …Oppure era mio fratello?",
-      "en": "Enzo! …Or was it my brother?",
+      "t": "Enzo! …No, aspetti. Mio fratello?",
+      "en": "Enzo! …No, wait. My brother?",
       "do": [
        "cam wide",
        "hold dima none",
@@ -469,10 +469,10 @@
        "time": "day",
        "weather": "none",
        "cast": {
-        "dima": "L",
+        "dima": "R",
         "marco": "C",
-        "giulia": "R",
-        "gosha": "OFFL"
+        "giulia": "L",
+        "gosha": "OFFR"
        },
        "props": []
       }
@@ -558,9 +558,9 @@
       "en": "Here!",
       "do": [
        "cam wide",
-       "look giulia right",
-       "look dima right",
-       "look marco right",
+       "look giulia left",
+       "look dima left",
+       "look marco left",
        "mood dima confused",
        "gest dima rest"
       ],
@@ -1090,8 +1090,8 @@
      },
      {
       "who": "marco",
-      "t": "…Era già perfetto.",
-      "en": "…It was perfect already.",
+      "t": "…Era già a posto.",
+      "en": "…It was already straight.",
       "do": [
        "cam wide",
        "look marco giulia",
@@ -1187,8 +1187,8 @@
        "I slept for a whole day."
       ],
       [
-       "Hai letto il libro per intero?",
-       "Did you read the whole book?"
+       "L'hai letto per intero?",
+       "Did you read the whole thing?"
       ],
       [
        "Mi ha ripetuto l'intera storia.",
@@ -1427,7 +1427,7 @@
        "I used to play in a band when I was young."
       ],
       [
-       "C'è un gruppo di tedeschi fuori.",
+       "Fuori c'è un gruppo di tedeschi.",
        "There's a group of Germans outside."
       ],
       [
@@ -1529,8 +1529,8 @@
      },
      {
       "who": "giulia",
-      "t": "Tre settimane intere. E nessuno parla.",
-      "en": "Three whole weeks. And nobody says a word.",
+      "t": "Tre settimane intere. E nessuno mi dice niente.",
+      "en": "Three whole weeks. And nobody tells me a thing.",
       "do": [
        "cam giulia mid",
        "look giulia cam",
@@ -2833,8 +2833,8 @@
      },
      {
       "who": "enzo",
-      "t": "Povero Marco. Ha combattuto come un capitano.",
-      "en": "Poor Marco. He fought like a captain.",
+      "t": "Povero Marco. Ha combattuto fino all'ultimo.",
+      "en": "Poor Marco. He fought to the last.",
       "do": [
        "cam wide",
        "hold enzo none",
@@ -2997,7 +2997,7 @@
        "There's not a soul here on Saturdays."
       ],
       [
-       "Quell'uomo non ha un'anima.",
+       "Quell'uomo non ha anima.",
        "That man has no soul."
       ],
       [
@@ -3134,7 +3134,7 @@
        "Excuse me, is this seat taken?"
       ],
       [
-       "Sono occupata, torna domani.",
+       "Sono occupato, torna domani.",
        "I'm busy, come back tomorrow."
       ]
      ]
@@ -3332,8 +3332,8 @@
      },
      {
       "who": "giulia",
-      "t": "Mamma! Benissimo. Ho la casa intera, non c'è un'anima.",
-      "en": "Mum! Great. I've got the whole place, there's not a soul here.",
+      "t": "Mamma! Benissimo. Tutta la casa per me, non c'è un'anima.",
+      "en": "Mum! Great. The whole place to myself, not a soul here.",
       "do": [
        "cam wide",
        "sfx ring",
@@ -3345,8 +3345,8 @@
      },
      {
       "who": "giulia",
-      "t": "No, nessun dolore. Questa è la mia voce.",
-      "en": "No, nothing hurts. This is just my voice.",
+      "t": "No, nessun dolore. È la mia voce normale.",
+      "en": "No, nothing hurts. This is my normal voice.",
       "do": [
        "cam giulia mid",
        "look giulia down",
@@ -3836,10 +3836,10 @@
     "set": "stairwell",
     "time": "evening",
     "cast": {
-     "marco": "R"
+     "marco": "L"
     },
     "props": [
-     "v=suitcase@CR*1"
+     "v=suitcase@CL*1"
     ],
     "say": [
      {
@@ -3891,8 +3891,8 @@
      },
      {
       "who": "marco",
-      "t": "È peggiore della prima. Ho superato me stesso.",
-      "en": "It's worse than the first one. I've outdone myself.",
+      "t": "È la mia canzone peggiore. Ho superato me stesso.",
+      "en": "It's my worst song yet. I've outdone myself.",
       "do": [
        "cam marco mid",
        "look marco down",
@@ -3906,7 +3906,7 @@
       "do": [
        "cam wide",
        "time evening",
-       "enter rosa L pop",
+       "enter rosa R pop",
        "sfx door",
        "mood rosa neutral",
        "look rosa marco",
@@ -3959,7 +3959,7 @@
      {
       "do": [
        "cam wide",
-       "move rosa LL",
+       "move rosa RR",
        "look rosa marco",
        "look marco rosa",
        "mood marco thinking"
@@ -3972,7 +3972,7 @@
       "en": "…What kind of pasta is it?",
       "do": [
        "cam marco close",
-       "look marco left",
+       "look marco right",
        "mood marco neutral"
       ]
      },
@@ -3991,7 +3991,7 @@
        "cam wide",
        "unprop v",
        "hold marco suitcase",
-       "move marco CL",
+       "move marco CR",
        "sfx steps",
        "mood marco love",
        "look marco rosa"
@@ -4028,8 +4028,8 @@
        "mood rosa neutral"
       ],
       "after": [
-       "exit rosa left",
-       "exit marco left",
+       "exit rosa right",
+       "exit marco right",
        "sfx door"
       ]
      },
@@ -4042,17 +4042,17 @@
      {
       "do": [
        "cam wide",
-       "enter giulia R pop",
+       "enter giulia L pop",
        "sfx door",
        "mood giulia neutral",
-       "look giulia left"
+       "look giulia right"
       ],
       "wait": 1.8
      },
      {
       "do": [
        "cam giulia close",
-       "look giulia right",
+       "look giulia left",
        "mood giulia thinking"
       ],
       "wait": 1.7
@@ -4164,10 +4164,7 @@
        "rosa": "L",
        "marco": "R"
       },
-      "props": [
-       "a=chair@CL*.9",
-       "b=chair@CR*.9"
-      ],
+      "props": [],
       "say": [
        {
         "who": "rosa",
@@ -4175,11 +4172,13 @@
         "en": "There. It's a sort of bed.",
         "do": [
          "cam wide",
-         "prop k=towel@C*1.1 pop",
+         "prop a=chair@CL*.65 slide",
+         "prop b=chair@C*.65 slide",
+         "sfx knock",
          "mood rosa smug",
          "look rosa marco",
          "mood marco sleepy",
-         "look marco k"
+         "look marco b"
         ]
        },
        {
@@ -4214,7 +4213,7 @@
        "It was a kind of test."
       ],
       [
-       "Questa è una specie di esame?",
+       "È una specie di esame, questo?",
        "Is this some kind of exam?"
       ]
      ]
@@ -4315,8 +4314,8 @@
        },
        {
         "who": "marco",
-        "t": "Una storia tra un uomo e la sua macchina.",
-        "en": "It's about a man and his car.",
+        "t": "È una storia d'amore. Lui e la sua macchina.",
+        "en": "It's a love story. Him and his car.",
         "do": [
          "cam marco mid",
          "mood marco love",
@@ -4585,7 +4584,7 @@
      },
      {
       "who": "marco",
-      "t": "Rosa! C'è una specie di zio nel bagno!",
+      "t": "Rosa! In bagno c'è una specie di zio!",
       "en": "Rosa! There's some sort of uncle in the bathroom!",
       "do": [
        "cam wide",

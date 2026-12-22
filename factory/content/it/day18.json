@@ -130,8 +130,8 @@
        "It's a very serious illness."
       ],
       [
-       "È morto di quella malattia.",
-       "He died of that illness."
+       "Dice che l'amore è una malattia.",
+       "He says love is an illness."
       ]
      ]
     },
@@ -190,8 +190,8 @@
        "My whole body hurts."
       ],
       [
-       "La testa è una parte del corpo?",
-       "Is the head a part of the body?"
+       "La testa dice sì, il corpo dice no.",
+       "My head says yes, my body says no."
       ]
      ]
     },
@@ -240,8 +240,8 @@
        "To err is human."
       ],
       [
-       "Un gatto non è umano.",
-       "A cat is not human."
+       "Anche lui è umano, sai?",
+       "He's human too, you know."
       ],
       [
        "Il corpo umano è quasi tutto acqua.",
@@ -277,8 +277,8 @@
        },
        {
         "who": "rosa",
-        "t": "Due. E sono stata gentile.",
-        "en": "Two. And that's me being nice.",
+        "t": "Due. E sono gentile.",
+        "en": "Two. And I'm being nice.",
         "do": [
          "cam rosa close",
          "mood rosa neutral",
@@ -1311,19 +1311,21 @@
         ]
        },
        {
-        "who": "boris",
-        "t": "Mio.",
-        "en": "Mine.",
+        "who": "pietro",
+        "t": "…C'è un pesce.",
+        "en": "…There's a fish in there.",
         "do": [
-         "cam boris close",
-         "mood boris smug",
-         "look boris cam",
-         "hold boris fish"
+         "cam pietro close",
+         "mood pietro neutral",
+         "look pietro rosa"
         ],
         "after": [
          "cam wide",
-         "nod pietro",
-         "mood rosa happy"
+         "think boris fish",
+         "mood boris smug",
+         "look boris cam",
+         "mood rosa angry",
+         "look rosa boris"
         ]
        }
       ]
@@ -1408,8 +1410,8 @@
        "It's a very serious problem."
       ],
       [
-       "Non è niente di grave, solo qualche grado.",
-       "It's nothing serious, just a slight temperature."
+       "Signora, non è niente di grave.",
+       "It's nothing serious, madam."
       ]
      ]
     }
@@ -2290,8 +2292,8 @@
        },
        {
         "who": "giulia",
-        "t": "Dimmi.",
-        "en": "Go on, then.",
+        "t": "Ah, sì? E che giorno è?",
+        "en": "Oh, yes? And what day is it?",
         "do": [
          "cam giulia close",
          "mood giulia smug",
@@ -2532,11 +2534,11 @@
     "time": "day",
     "weather": "none",
     "cast": {
-     "pietro": "R",
-     "enzo": "OFFL"
+     "pietro": "L",
+     "enzo": "OFFR"
     },
     "props": [
-     "t=table@R*.7"
+     "t=table@L*.7"
     ],
     "say": [
      {
@@ -2545,7 +2547,7 @@
       "en": "So, how is he? Can I go in?",
       "do": [
        "cam wide",
-       "enter enzo L",
+       "enter enzo R",
        "hold enzo flowers",
        "mood enzo happy",
        "look enzo pietro",
@@ -2614,8 +2616,8 @@
      },
      {
       "who": "pietro",
-      "t": "Il limite è di due persone.",
-      "en": "The limit is two people.",
+      "t": "C'è un limite: due persone alla volta.",
+      "en": "There's a limit: two people at a time.",
       "do": [
        "cam wide",
        "hold enzo ticket",
@@ -2632,7 +2634,7 @@
        "enter rosa C",
        "hold rosa pot",
        "mood rosa neutral",
-       "look rosa right",
+       "look rosa left",
        "hold pietro none",
        "gest pietro raise",
        "look pietro rosa",
@@ -2650,7 +2652,7 @@
       ],
       "after": [
        "cam wide",
-       "exit rosa right",
+       "exit rosa left",
        "sfx door",
        "gest pietro rest"
       ]
@@ -2695,7 +2697,7 @@
       ],
       "after": [
        "cam wide",
-       "exit enzo right",
+       "exit enzo left",
        "mood enzo angry",
        "sfx door"
       ]
@@ -2829,8 +2831,8 @@
       "say": [
        {
         "who": "enzo",
-        "t": "Il fuoco è un'arte. Ci vuole tempo.",
-        "en": "Fire is an art. It takes time.",
+        "t": "Con il fuoco ci vuole tempo, Rosa…",
+        "en": "With fire you have to take your time, Rosa…",
         "do": [
          "cam wide",
          "hold enzo leaf",
@@ -2900,7 +2902,7 @@
         "en": "“Beware of the cat.” The cat?",
         "do": [
          "cam wide",
-         "hold marco sandwich",
+         "hold marco icecream",
          "mood marco happy",
          "look marco d"
         ],
@@ -2908,7 +2910,10 @@
          "enter boris R",
          "sfx steps",
          "look boris marco",
-         "mood boris angry"
+         "mood boris angry",
+         "look marco boris",
+         "mood marco scared",
+         "jump marco"
         ]
        },
        {
@@ -2922,10 +2927,10 @@
         ],
         "after": [
          "cam wide",
-         "hold marco none",
-         "hold boris sandwich",
-         "mood marco scared",
-         "mood boris smug"
+         "exit marco left",
+         "sfx whoosh",
+         "mood boris smug",
+         "look boris cam"
         ]
        }
       ]
@@ -3154,8 +3159,8 @@
      },
      {
       "who": "giulia",
-      "t": "So tagliare anche da… Ahi!",
-      "en": "I'm perfectly capable of cutt… Ow!",
+      "t": "So tagliare benissimo. …Ahi!",
+      "en": "I'm very good at cutting. …Ow!",
       "do": [
        "cam giulia mid",
        "look giulia right"
@@ -3749,7 +3754,7 @@
      },
      {
       "who": "marco",
-      "t": "Ah. Quindi sto parlando con me. Oppure ho perso la memoria.",
+      "t": "Ah. Quindi sto parlando da solo. Oppure ho perso la memoria.",
       "en": "Oh. Then I'm talking to myself. Or I've lost my memory.",
       "do": [
        "cam marco mid",
@@ -4334,7 +4339,7 @@
      },
      {
       "who": "giulia",
-      "t": "Mi rendi la mano? Ne ho bisogno.",
+      "t": "Mi rendi la mano? Mi serve.",
       "en": "Can I have my hand back? I need it.",
       "do": [
        "cam giulia close",

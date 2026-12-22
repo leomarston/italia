@@ -201,19 +201,19 @@
         "t": "E il motivo della visita?",
         "en": "And the reason for your visit?",
         "do": [
+         "cam wide",
          "mood giulia neutral",
          "hold giulia notebook",
          "look giulia rosa",
          "mood rosa neutral",
          "look rosa up",
-         "hold rosa umbrella",
-         "fx splash rosa"
+         "hold rosa bag"
         ]
        },
        {
         "who": "rosa",
-        "t": "Fuori piove.",
-        "en": "It's raining outside.",
+        "t": "Passavo di qui.",
+        "en": "I was just passing by.",
         "do": [
          "cam rosa close",
          "look rosa giulia",
@@ -1347,8 +1347,8 @@
        },
        {
         "who": "giulia",
-        "t": "Piccolo quanto?",
-        "en": "How little?",
+        "t": "Dimmi che hai chiuso l'acqua.",
+        "en": "Tell me you've turned the water off.",
         "do": [
          "cam giulia mid",
          "mood giulia thinking",
@@ -2130,7 +2130,7 @@
      },
      {
       "who": "giulia",
-      "t": "Come, no?",
+      "t": "In che senso, no?",
       "en": "What do you mean, no?",
       "do": [
        "cam giulia mid",
@@ -2140,7 +2140,7 @@
      },
      {
       "who": "pietro",
-      "t": "Lui è un amico.",
+      "t": "È un amico.",
       "en": "He's a friend.",
       "do": [
        "cam pietro close",
@@ -2575,7 +2575,7 @@
      },
      {
       "who": "giulia",
-      "t": "Giorno tre: manca un uovo. C'era scritto il mio nome.",
+      "t": "Giorno tre: manca un uovo. C'era scritto sopra il mio nome.",
       "en": "Day three: an egg goes missing. It had my name on it.",
       "do": [
        "cam giulia mid",
@@ -2726,7 +2726,7 @@
       ],
       "after": [
        "cam wide",
-       "exit giulia right",
+       "exit giulia left",
        "sfx door",
        "look marco cam",
        "cam marco close",
@@ -3076,7 +3076,7 @@
     "time": "day",
     "cast": {
      "marco": "C",
-     "pietro": "R"
+     "pietro": "L"
     },
     "props": [],
     "say": [
@@ -3088,7 +3088,7 @@
        "cam wide",
        "hold pietro icecream",
        "mood pietro neutral",
-       "look pietro left",
+       "look pietro right",
        "mood marco sad",
        "look marco down"
       ]
@@ -3099,7 +3099,7 @@
       "en": "I swear to tell the truth. On my hair.",
       "do": [
        "cam wide",
-       "enter enzo L",
+       "enter enzo R",
        "sfx ding",
        "gest enzo raise",
        "mood enzo smug",
@@ -3190,7 +3190,7 @@
      {
       "do": [
        "cam wide",
-       "exit pietro right",
+       "exit pietro left",
        "sfx steps",
        "look marco enzo",
        "look enzo marco"
@@ -3203,7 +3203,7 @@
       "en": "Good morning. Police.",
       "do": [
        "cam wide",
-       "enter pietro R",
+       "enter pietro L",
        "hold pietro policecap",
        "mood pietro neutral",
        "look pietro marco",
@@ -3243,8 +3243,8 @@
        "cam wide",
        "fall marco",
        "sfx whoosh",
-       "look pietro left",
-       "enter rosa L pop",
+       "look pietro right",
+       "enter rosa R pop",
        "sfx door"
       ],
       "wait": 0.7
@@ -3660,8 +3660,8 @@
     "say": [
      {
       "who": "ded",
-      "t": "Un dolce per me? Rosa, cosa hai fatto?",
-      "en": "A cake for me? Rosa, what have you done?",
+      "t": "Un dolce per me? Chi è morto?",
+      "en": "A cake for me? Who died?",
       "do": [
        "cam wide",
        "mood ded thinking",
@@ -3749,8 +3749,8 @@
      },
      {
       "who": "ded",
-      "t": "…E di là chi ci vive?",
-      "en": "…So who's living over there?",
+      "t": "…E di là chi c'è?",
+      "en": "…Then who's over there?",
       "do": [
        "cam ded close",
        "mood ded scared",
@@ -3769,8 +3769,8 @@
      },
      {
       "who": "ded",
-      "t": "Ho dato la casa a uno qualsiasi? A causa di chi?",
-      "en": "I've given my flat to just anybody? Because of who?",
+      "t": "Ho dato la casa a uno qualsiasi? E chi è la causa di tutto questo?",
+      "en": "I've given my flat to just anybody? And who's the cause of all this?",
       "do": [
        "cam wide",
        "hold ded none",
@@ -3783,7 +3783,7 @@
      },
      {
       "who": "rosa",
-      "t": "Di Pietro, soprattutto.",
+      "t": "Pietro, soprattutto.",
       "en": "Pietro, mainly.",
       "do": [
        "cam rosa close",
@@ -3932,12 +3932,12 @@
        "I still have a chance."
       ],
       [
-       "C'è la possibilità di vedere il mare?",
-       "Is there any chance of a sea view?"
+       "C'è una possibilità su mille.",
+       "There's a one in a thousand chance."
       ],
       [
-       "Hai molte possibilità.",
-       "You've got a lot of options."
+       "Non ci sono altre possibilità.",
+       "There's no other option."
       ]
      ]
     },
@@ -4268,8 +4268,8 @@
      },
      {
       "who": "giulia",
-      "t": "Adesso… boh. Hai in mente qualcosa da dirmi?",
-      "en": "Now… I don't know. Is there something on your mind you want to tell me?",
+      "t": "Adesso… boh. Non ti viene in mente niente da dirmi?",
+      "en": "Now… I don't know. Nothing comes to mind that you'd like to tell me?",
       "do": [
        "cam giulia mid",
        "look giulia marco",

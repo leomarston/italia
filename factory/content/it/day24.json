@@ -32,8 +32,8 @@
        },
        {
         "who": "pietro",
-        "t": "A venderlo.",
-        "en": "For selling.",
+        "t": "A fare soldi.",
+        "en": "Making money.",
         "do": [
          "cam pietro close",
          "look pietro giulia",
@@ -49,12 +49,12 @@
      },
      "more": [
       [
-       "Comprerò tutti questi oggetti.",
-       "I'll buy all these items."
+       "Quanti oggetti inutili in questa casa!",
+       "So many useless things in this flat!"
       ],
       [
-       "Ho ricevuto un oggetto che non ho ordinato.",
-       "I received an item I didn't order."
+       "Ho un oggetto che ti piacerà.",
+       "I've got an item you're going to like."
       ],
       [
        "È un oggetto antico. Purtroppo non funziona.",
@@ -123,8 +123,8 @@
        "Her car is similar to mine."
       ],
       [
-       "Ho avuto un'esperienza simile una volta.",
-       "I had a similar experience once."
+       "Una volta ho avuto un'esperienza simile.",
+       "I once had a similar experience."
       ],
       [
        "Non avevo mai visto niente di simile.",
@@ -222,7 +222,7 @@
        },
        {
         "who": "pietro",
-        "t": "Sono ricco. La carta è mia.",
+        "t": "Io sono ricco. La carta è mia.",
         "en": "I'm rich. The map is mine.",
         "do": [
          "cam pietro close",
@@ -642,8 +642,8 @@
        },
        {
         "who": "pietro",
-        "t": "Infatti è un cavolo.",
-        "en": "That's because it's a cabbage.",
+        "t": "Non è una palla.",
+        "en": "That's not a ball.",
         "do": [
          "cam pietro close",
          "look pietro enzo",
@@ -783,12 +783,12 @@
      },
      "more": [
       [
-       "Lui pensa di essere divertente?",
-       "Does he think he's funny?"
+       "Pensi di essere divertente?",
+       "Do you think you're funny?"
       ],
       [
-       "Parlare in francese è divertente.",
-       "It's fun to speak French."
+       "La vita con lui è più divertente.",
+       "Life is more fun with him."
       ],
       [
        "Non lo trovo per niente divertente.",
@@ -1054,11 +1054,11 @@
      }
     ],
     "ask": {
-     "q": "Che cosa vuole dire Marco a Giulia?",
-     "en": "What does Marco want to tell Giulia?",
+     "q": "Che cosa dice davvero Marco?",
+     "en": "What does Marco really say?",
      "a": [
-      "Che gli manca",
-      "That he misses her"
+      "Che Giulia gli manca",
+      "That he misses Giulia"
      ],
      "no": [
       [
@@ -1066,8 +1066,8 @@
        "To turn right"
       ],
       [
-       "Che è cattiva",
-       "That she's mean"
+       "Che Giulia è cattiva",
+       "That Giulia's mean"
       ]
      ]
     }
@@ -1122,12 +1122,12 @@
        "My brother lives in the north."
       ],
       [
-       "Si è diretto a nord.",
-       "He headed north."
+       "Siamo diretti a nord. Credo.",
+       "We're heading north. I think."
       ],
       [
-       "Al nord probabilmente fa più freddo.",
-       "It's probably colder in the north."
+       "Al nord fa più freddo.",
+       "It's colder in the north."
       ]
      ]
     },
@@ -1750,8 +1750,8 @@
       "set": "stairwell",
       "time": "evening",
       "cast": {
-       "marco": "R",
-       "dima": "OFFL"
+       "marco": "L",
+       "dima": "OFFR"
       },
       "props": [
        "d=danger@C*.8"
@@ -1763,12 +1763,12 @@
         "en": "Excuse me, what's the danger?",
         "do": [
          "cam wide",
-         "enter dima L",
+         "enter dima R",
          "sfx steps",
          "mood dima confused",
          "look dima d",
          "mood marco scared",
-         "look marco right"
+         "look marco left"
         ]
        },
        {
@@ -1786,7 +1786,7 @@
          "fx poof marco",
          "jump dima",
          "mood dima scared",
-         "exit dima left"
+         "exit dima right"
         ]
        }
       ]
@@ -1863,8 +1863,8 @@
      },
      "more": [
       [
-       "Vuoi distruggere il nostro matrimonio?",
-       "Do you want to destroy our marriage?"
+       "Io non ho distrutto niente!",
+       "I didn't destroy anything!"
       ],
       [
        "Ha distrutto tutte le prove.",
@@ -1896,7 +1896,7 @@
       "en": "Baffo! Dinner's ready. …Baffo?",
       "do": [
        "cam wide",
-       "hold boris feather",
+       "hold boris greenfeather",
        "look boris right",
        "mood boris neutral",
        "enter rosa L",
@@ -1928,7 +1928,7 @@
       "do": [
        "cam wide",
        "hold boris none",
-       "hold rosa feather",
+       "hold rosa greenfeather",
        "sfx whoosh",
        "look rosa down",
        "look boris rosa"
@@ -2033,7 +2033,7 @@
       "en": "So where is he?",
       "do": [
        "cam wide",
-       "prop p=feather@C*.6 pop",
+       "prop p=greenfeather@C*.6 pop",
        "look rosa boris",
        "look boris p",
        "mood rosa confused"
@@ -2043,7 +2043,7 @@
       "do": [
        "cam wide",
        "unprop p",
-       "prop p2=feather@CL*.6 slide",
+       "prop p2=greenfeather@CL*.6 slide",
        "sfx whoosh",
        "look boris rosa",
        "look rosa p2"
@@ -2082,27 +2082,27 @@
       "after": [
        "cam rosa close",
        "unprop p2",
-       "hold rosa feather",
+       "hold rosa greenfeather",
        "look rosa down",
        "mood rosa love"
       ]
      }
     ],
     "ask": {
-     "q": "Com'è il peso di Baffo?",
-     "en": "How's Baffo's weight?",
+     "q": "Il peso di Baffo è cambiato?",
+     "en": "Has Baffo's weight changed?",
      "a": [
-      "Come ieri",
-      "Same as yesterday"
+      "No, è come ieri",
+      "No, it's the same as yesterday"
      ],
      "no": [
       [
-       "Più di ieri",
-       "More than yesterday"
+       "Sì, un po' di più",
+       "Yes, a bit more"
       ],
       [
-       "Meno di ieri",
-       "Less than yesterday"
+       "Sì, un po' di meno",
+       "Yes, a bit less"
       ]
      ]
     }
@@ -2895,8 +2895,8 @@
        "Coffee gives you energy!"
       ],
       [
-       "Non ho più l'energia per parlare.",
-       "I haven't the energy to talk any more."
+       "Non ho l'energia per discutere.",
+       "I haven't got the energy to argue."
       ],
       [
        "A Natale serve molta energia.",
@@ -2931,8 +2931,8 @@
        },
        {
         "who": "rosa",
-        "t": "Infatti è la mia.",
-        "en": "Well, it is mine.",
+        "t": "Lo so. È la mia.",
+        "en": "I know. It's mine.",
         "do": [
          "cam rosa close",
          "look rosa enzo",
@@ -3005,7 +3005,7 @@
      },
      {
       "who": "marco",
-      "t": "Se mi alzo di più, cado.",
+      "t": "Se salgo ancora, cado.",
       "en": "If I go any higher, I'll fall.",
       "do": [
        "cam marco mid",
@@ -3513,8 +3513,8 @@
     "set": "stairwell",
     "time": "evening",
     "cast": {
-     "marco": "CL",
-     "giulia": "OFFR"
+     "marco": "CR",
+     "giulia": "OFFL"
     },
     "props": [],
     "say": [
@@ -3524,7 +3524,7 @@
       "en": "Giulia! I have to tell you something. …Actually, no.",
       "do": [
        "cam wide",
-       "enter giulia R",
+       "enter giulia L",
        "hold giulia key",
        "mood giulia neutral",
        "look giulia down",
@@ -3637,8 +3637,8 @@
      },
      {
       "who": "giulia",
-      "t": "Ma capitano tutte a me?",
-      "en": "Why does it always happen to me?",
+      "t": "Ma devono capitare tutte a me?",
+      "en": "Why does everything have to happen to me?",
       "do": [
        "cam giulia mid",
        "look giulia up",
@@ -3657,9 +3657,9 @@
       ],
       "after": [
        "cam wide",
-       "exit giulia right",
+       "exit giulia left",
        "sfx crash",
-       "look marco right",
+       "look marco left",
        "mood marco sad"
       ]
      },
@@ -3669,8 +3669,8 @@
       "en": "But it was the truth!",
       "do": [
        "cam wide",
-       "move marco CR",
-       "look marco right",
+       "move marco CL",
+       "look marco left",
        "mood marco sad"
       ]
      },
@@ -3681,7 +3681,7 @@
       "off": true,
       "do": [
        "cam wide",
-       "look marco right"
+       "look marco left"
       ],
       "after": [
        "cam marco close",
@@ -4042,8 +4042,8 @@
      },
      {
       "who": "giulia",
-      "t": "«Cose trovate: un altro Marco, con computer.»",
-      "en": "“Things found: another Marco, with computer.”",
+      "t": "«Cose trovate: un altro Marco, con computer. Livello superiore.»",
+      "en": "“Things found: another Marco, with computer. Superior level.”",
       "do": [
        "cam giulia mid",
        "look giulia down",
@@ -4121,8 +4121,8 @@
      },
      {
       "who": "giulia",
-      "t": "…Viene dal piano superiore.",
-      "en": "…It's coming from the floor above.",
+      "t": "…Viene da sopra.",
+      "en": "…It's coming from upstairs.",
       "do": [
        "cam giulia close",
        "look giulia up",
@@ -4142,8 +4142,8 @@
      },
      {
       "who": "giulia",
-      "t": "Non viene dal piano superiore.",
-      "en": "It's not coming from the floor above.",
+      "t": "Non viene da sopra.",
+      "en": "It's not coming from upstairs.",
       "do": [
        "cam giulia close",
        "look giulia right",

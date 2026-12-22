@@ -3631,7 +3631,8 @@
       "after": [
        "sfx click"
       ],
-      "off": true
+      "off": true,
+      "anon": true
      },
      {
       "who": "giulia",
