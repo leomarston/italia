@@ -1,26 +1,8 @@
 [
  {
-  "at": "e2/answer",
-  "want": "Otello.",
-  "heard": "Hotello.",
-  "err": 0.17
- },
- {
-  "at": "e5/9",
-  "want": "Ferri.",
-  "heard": "Ferry.",
-  "err": 0.2
- },
- {
-  "at": "e5/15",
-  "want": "Bevi.",
-  "heard": "Baby",
-  "err": 0.75
- },
- {
-  "at": "e5/19",
-  "want": "Bugia.",
-  "heard": "Bougia.",
-  "err": 0.2
+  "at": "x27/3",
+  "want": "Mio.",
+  "heard": "Meo.",
+  "err": 0.33
  }
 ]

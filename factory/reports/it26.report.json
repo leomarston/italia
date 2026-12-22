@@ -1,26 +1,14 @@
 [
  {
-  "at": "e2/3",
-  "want": "Sua.",
-  "heard": "Swa.",
-  "err": 0.33
- },
- {
-  "at": "e3/16",
-  "want": "Mangi?",
-  "heard": "Mongi",
-  "err": 0.2
- },
- {
-  "at": "e6/9",
+  "at": "x03/2",
   "want": "Mio.",
-  "heard": "Meu.",
+  "heard": "Mew",
   "err": 0.67
  },
  {
-  "at": "e6/10",
-  "want": "…Baffo?",
-  "heard": "Bafo.",
-  "err": 0.2
+  "at": "x12/3",
+  "want": "…Tre.",
+  "heard": "Tree.",
+  "err": 0.33
  }
 ]
