@@ -1,0 +1,134 @@
+[
+ {
+  "at": "w02/more3",
+  "want": "Costa cinque euro.",
+  "heard": "Costa 5 euro.",
+  "err": 0.4
+ },
+ {
+  "at": "w03/word",
+  "want": "ora.",
+  "heard": "Hora.",
+  "err": 0.33
+ },
+ {
+  "at": "w05/1",
+  "want": "Già?",
+  "heard": "Ja.",
+  "err": 0.67
+ },
+ {
+  "at": "w05/word",
+  "want": "già.",
+  "heard": "Ja.",
+  "err": 0.67
+ },
+ {
+  "at": "e1/ask",
+  "want": "Chi dorme alle cinque?",
+  "heard": "Chi dorme alle 5?",
+  "err": 0.33
+ },
+ {
+  "at": "e2/3",
+  "want": "Anch'io, anch'io.",
+  "heard": "An kyo, an k'yo.",
+  "err": 0.5
+ },
+ {
+  "at": "w11/2",
+  "want": "Ma io…",
+  "heard": "Maior",
+  "err": 0.25
+ },
+ {
+  "at": "w11/3",
+  "want": "Zitto.",
+  "heard": "Zito.",
+  "err": 0.2
+ },
+ {
+  "at": "w12/2",
+  "want": "Ma è mia!",
+  "heard": "May Mia",
+  "err": 0.17
+ },
+ {
+  "at": "w13/1",
+  "want": "Un caffè costa dieci euro?",
+  "heard": "Un caffè costa 10 euro.",
+  "err": 0.24
+ },
+ {
+  "at": "w16/word",
+  "want": "mi.",
+  "heard": "Me.",
+  "err": 0.5
+ },
+ {
+  "at": "w17/word",
+  "want": "ti.",
+  "heard": "",
+  "err": 1.0
+ },
+ {
+  "at": "w18/3",
+  "want": "Enzo.",
+  "heard": "And so.",
+  "err": 0.75
+ },
+ {
+  "at": "e4/7",
+  "want": "Shh. Ti sente.",
+  "heard": "Ciò ti sente.",
+  "err": 0.3
+ },
+ {
+  "at": "w22/1",
+  "want": "Mi dai due euro?",
+  "heard": "Mi dai 2 euro.",
+  "err": 0.25
+ },
+ {
+  "at": "w22/2",
+  "want": "Ti do due euro, mi dai tre euro.",
+  "heard": "Ti do 2 euro, mi dai 3 euro.",
+  "err": 0.26
+ },
+ {
+  "at": "w26/2",
+  "want": "Belle, eh?",
+  "heard": "Ballet?",
+  "err": 0.43
+ },
+ {
+  "at": "w27/2",
+  "want": "Lì. No… lì.",
+  "heard": "Liino, li.",
+  "err": 0.17
+ },
+ {
+  "at": "e6/5",
+  "want": "Otello.",
+  "heard": "Hotello.",
+  "err": 0.17
+ },
+ {
+  "at": "w37/2",
+  "want": "Io?",
+  "heard": "Yo.",
+  "err": 0.5
+ },
+ {
+  "at": "w38/word",
+  "want": "poi.",
+  "heard": "Boy.",
+  "err": 0.67
+ },
+ {
+  "at": "w40/word",
+  "want": "te.",
+  "heard": "Day.",
+  "err": 1.5
+ }
+]

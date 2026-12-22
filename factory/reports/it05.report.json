@@ -1,0 +1,74 @@
+[
+ {
+  "at": "w07/2",
+  "want": "Trenta euro.",
+  "heard": "30 euro.",
+  "err": 0.6
+ },
+ {
+  "at": "w11/word",
+  "want": "se.",
+  "heard": "C.",
+  "err": 0.5
+ },
+ {
+  "at": "e3/answer",
+  "want": "Baffo.",
+  "heard": "Buffo.",
+  "err": 0.2
+ },
+ {
+  "at": "w20/2",
+  "want": "Quattro. Perché?",
+  "heard": "4. Perché?",
+  "err": 0.54
+ },
+ {
+  "at": "e4/4",
+  "want": "Mio.",
+  "heard": "Meo.",
+  "err": 0.33
+ },
+ {
+  "at": "w26/2",
+  "want": "Sì. Ciao, ciao.",
+  "heard": "Sí, chao chao.",
+  "err": 0.2
+ },
+ {
+  "at": "w28/more1",
+  "want": "Vorrei un tavolo per quattro.",
+  "heard": "Vorrei un tavolo per 4.",
+  "err": 0.29
+ },
+ {
+  "at": "w29/2",
+  "want": "No, tua.",
+  "heard": "Notła.",
+  "err": 0.2
+ },
+ {
+  "at": "w30/more2",
+  "want": "Qui è tutto rotto.",
+  "heard": "Che è tutto rotto.",
+  "err": 0.21
+ },
+ {
+  "at": "w35/1",
+  "want": "Shh! Silenzio!",
+  "heard": "Sò silenzio.",
+  "err": 0.18
+ },
+ {
+  "at": "e7/answer",
+  "want": "Otello.",
+  "heard": "Hotello.",
+  "err": 0.17
+ },
+ {
+  "at": "w38/3",
+  "want": "Pasta!",
+  "heard": "Basta.",
+  "err": 0.2
+ }
+]
