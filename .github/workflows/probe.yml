@@ -1,0 +1,8 @@
+name: probe
+on: { workflow_dispatch: {}, push: { branches: [main], paths: ['.github/workflows/probe.yml'] } }
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: nproc; free -g; grep -m1 'model name' /proc/cpuinfo; grep -o -m1 -E 'avx512_vnni|avx_vnni|avx2' /proc/cpuinfo | sort -u
