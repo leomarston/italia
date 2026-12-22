@@ -146,7 +146,7 @@ for bi, b in enumerate(D['blocks']):
     B['extra'] = []
     for x in [x for x in EXTRA if x['block'] == bi + 1]:
         xk += 1; tag = f'x{xk:02d}'; f = f'a/d{N:02d}/{tag}.mp3'
-        if skip(tag): B['extra'] = (old['blocks'][bi].get('extra') or []); continue
+        if skip(tag): B['extra'] += [y for y in old['blocks'][bi].get('extra') or [] if y['a'] == f]; continue
         m, ev, ls, T = scene(x['clip'], tag, False); total += m.save(f'{a.out}/{f}', T); B['extra'].append({'id': x['id'], 'a': f, 'ev': ev, 'lines': ls, 'end': T})
     res['blocks'].append(B); print(f'{L} day {N} block {bi+1} done, {total:.0f} s of audio in {time.time()-t0:.0f} s', flush=True)
 try: LT = load(L, 'letters.json').get(str(N))
