@@ -310,8 +310,8 @@
     "say": [
      {
       "who": "giulia",
-      "t": "Dobbiamo trovare un pezzo grande così. Ogni stanza, ogni sedia.",
-      "en": "We have to find a piece this big. Every room, every chair.",
+      "t": "Dobbiamo trovare un pezzo grande così. Cerchiamo in ogni stanza.",
+      "en": "We have to find a piece this big. We're searching every room.",
       "do": [
        "cam wide",
        "hold giulia list",
@@ -323,7 +323,7 @@
      },
      {
       "who": "marco",
-      "t": "Dobbiamo? E tu cosa fai?",
+      "t": "Cerchiamo? E tu cosa fai?",
       "en": "“We”? And what are you going to do?",
       "do": [
        "cam marco mid",
@@ -332,8 +332,8 @@
      },
      {
       "who": "giulia",
-      "t": "Io ti dico dove cercare.",
-      "en": "I'm telling you where to look.",
+      "t": "Io ti dico dove.",
+      "en": "I'm telling you where.",
       "do": [
        "cam giulia mid",
        "mood giulia happy",
@@ -417,8 +417,8 @@
      },
      {
       "who": "marco",
-      "t": "Aspetta. Devo vedere dentro.",
-      "en": "Wait. I have to look inside.",
+      "t": "Aspetta. Devo vedere cosa c'è dentro.",
+      "en": "Wait. I have to see what's inside.",
       "do": [
        "cam wide",
        "hold marco sweets",
@@ -437,8 +437,8 @@
      },
      {
       "who": "marco",
-      "t": "No, qui non c'è. Molto buoni.",
-      "en": "No, it's not in here. Very good, these.",
+      "t": "No, qui non c'è. Molto buoni, eh.",
+      "en": "No, it's not in here. Very good, though.",
       "do": [
        "cam marco close",
        "mood marco love"
@@ -456,8 +456,8 @@
      },
      {
       "who": "marco",
-      "t": "E qui… no.",
-      "en": "And in this one… no.",
+      "t": "E qui… no. Un altro.",
+      "en": "And in this one… no. Next.",
       "do": [
        "cam marco close",
        "mood marco thinking"
@@ -665,12 +665,12 @@
      },
      "more": [
       [
-       "Ripeti, per favore.",
-       "Say that again, please."
+       "Puoi ripetere, per favore?",
+       "Can you say that again, please?"
       ],
       [
-       "Puoi ripetere il tuo nome?",
-       "Can you repeat your name?"
+       "Io non ripeto niente.",
+       "I'm not repeating anything."
       ],
       [
        "Non mi ascolta, devo sempre ripetere.",
@@ -763,8 +763,8 @@
        },
        {
         "who": "rosa",
-        "t": "Mai. Due euro, grazie.",
-        "en": "Never. Two euros, please.",
+        "t": "Mai. I soldi, grazie.",
+        "en": "Never. The money, please.",
         "do": [
          "cam wide",
          "mood rosa smug",
@@ -1175,7 +1175,7 @@
       "say": [
        {
         "who": "pietro",
-        "t": "Enzo, perché non hai una moglie?",
+        "t": "Enzo, perché non hai moglie?",
         "en": "Enzo, why don't you have a wife?",
         "do": [
          "mood pietro neutral",
@@ -2070,8 +2070,8 @@
        "My cat is white."
       ],
       [
-       "Enzo è bianco dalla paura.",
-       "Enzo is white with fear."
+       "Perché sei così bianco? Hai paura?",
+       "Why are you so white? Are you scared?"
       ]
      ]
     },
@@ -2126,8 +2126,8 @@
        "Your eyes are red."
       ],
       [
-       "Un vino rosso, per favore.",
-       "A red wine, please."
+       "Un rosso, per favore.",
+       "A glass of red, please."
       ],
       [
        "Il vino rosso è finito.",
@@ -2185,8 +2185,8 @@
        "Pink doesn't suit me."
       ],
       [
-       "Chi è la donna vestita di rosa?",
-       "Who's the woman dressed in pink?"
+       "Chi è quella donna in rosa?",
+       "Who's that woman in pink?"
       ]
      ]
     },
@@ -2471,20 +2471,18 @@
        },
        {
         "who": "rosa",
-        "t": "Per te c'è questa.",
-        "en": "For you there's this.",
+        "t": "Tu puoi guardare.",
+        "en": "You can watch.",
         "do": [
          "cam wide",
          "look rosa marco",
          "gest marco rest",
-         "hold marco broom",
-         "sfx pop",
          "mood rosa smug",
-         "mood marco surprised",
-         "look marco down"
+         "mood marco surprised"
         ],
         "after": [
          "mood marco sad",
+         "look marco pietro",
          "eat pietro"
         ]
        }
@@ -2613,16 +2611,16 @@
      },
      "more": [
       [
-       "Voglio delle informazioni.",
-       "I want some information."
+       "Vorrei un'informazione.",
+       "I'd like some information."
       ],
       [
        "Grazie per l'informazione.",
        "Thanks for the information."
       ],
       [
-       "Chi cerca informazioni? Io so tutto.",
-       "Who needs information? I know everything."
+       "Le informazioni costano.",
+       "Information costs money."
       ]
      ]
     },
@@ -2868,7 +2866,7 @@
      },
      {
       "who": "marco",
-      "t": "I soldi sono finiti.",
+      "t": "Sono finiti i soldi.",
       "en": "I'm out of money.",
       "do": [
        "cam marco mid",
@@ -3029,8 +3027,8 @@
       "say": [
        {
         "who": "enzo",
-        "t": "Hai un momento? Ti do un consiglio.",
-        "en": "Got a moment? Let me give you some advice.",
+        "t": "Solo un momento. Ti do un consiglio.",
+        "en": "Just a moment. Let me give you some advice.",
         "do": [
          "hold giulia boxclosed",
          "mood giulia scared",
@@ -3228,7 +3226,7 @@
          "hold giulia book",
          "mood giulia happy",
          "look giulia down",
-         "enter enzo CL",
+         "enter enzo C",
          "hold enzo umbrella",
          "mood enzo smug"
         ],

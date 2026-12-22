@@ -1,0 +1,2433 @@
+{
+ "n": 27,
+ "blocks": [
+  {
+   "words": [],
+   "ep": {
+    "title": {
+     "t": "Chi te l'ha detto?",
+     "en": "Who told you?"
+    },
+    "set": "kitchen",
+    "time": "morning",
+    "weather": "none",
+    "cast": {
+     "rosa": "L",
+     "boris": "C"
+    },
+    "props": [],
+    "say": [
+     {
+      "do": [
+       "cam wide",
+       "hold rosa moka",
+       "mood rosa neutral",
+       "look rosa down",
+       "mood boris sleepy",
+       "look boris cam",
+       "sfx door",
+       "enter ded R",
+       "hold ded clock:9:05",
+       "mood ded angry",
+       "look ded rosa"
+      ],
+      "wait": 1.2
+     },
+     {
+      "who": "rosa",
+      "t": "Le nove e cinque? È rotto. Sono appena le sette.",
+      "en": "Five past nine? It's broken. It's only seven.",
+      "do": [
+       "cam rosa mid",
+       "look rosa ded",
+       "mood rosa neutral"
+      ]
+     },
+     {
+      "do": [
+       "cam ded close",
+       "look ded rosa",
+       "mood ded angry"
+      ],
+      "wait": 1.6
+     },
+     {
+      "do": [
+       "cam rosa close",
+       "hold rosa none",
+       "sfx crash",
+       "mood rosa scared",
+       "look rosa ded"
+      ],
+      "wait": 1.2
+     },
+     {
+      "who": "rosa",
+      "t": "…Chi te l'ha detto?",
+      "en": "…Who told you?",
+      "do": [
+       "cam rosa close",
+       "look rosa ded",
+       "mood rosa scared"
+      ]
+     },
+     {
+      "who": "ded",
+      "t": "Perché non me l'hai detto tu?",
+      "en": "Why didn't you tell me?",
+      "do": [
+       "cam ded mid",
+       "look ded rosa",
+       "mood ded sad"
+      ]
+     },
+     {
+      "who": "rosa",
+      "t": "Prima rispondi. Chi è stato?",
+      "en": "Answer me first. Who was it?",
+      "do": [
+       "cam wide",
+       "gest rosa hips",
+       "mood rosa angry",
+       "look rosa ded",
+       "look boris rosa"
+      ]
+     },
+     {
+      "who": "ded",
+      "t": "Cinquant'anni di silenzio, Rosa!",
+      "en": "Fifty years of silence, Rosa!",
+      "do": [
+       "cam ded mid",
+       "mood ded angry",
+       "look boris ded"
+      ]
+     },
+     {
+      "who": "rosa",
+      "t": "Tu, in cinquant'anni, hai mai chiesto?",
+      "en": "And in fifty years, did you ever ask?",
+      "do": [
+       "cam rosa mid",
+       "look boris rosa",
+       "mood rosa angry"
+      ]
+     },
+     {
+      "who": "ded",
+      "t": "Potevi almeno chiamare.",
+      "en": "You could at least have called.",
+      "do": [
+       "cam ded close",
+       "look ded rosa"
+      ]
+     },
+     {
+      "who": "rosa",
+      "t": "Non avevi il telefono.",
+      "en": "You didn't have a telephone.",
+      "do": [
+       "cam rosa close",
+       "look rosa ded",
+       "mood rosa neutral"
+      ]
+     },
+     {
+      "who": "ded",
+      "t": "Arrivi sempre tardi. Anche in chiesa!",
+      "en": "You're always late. Even for church!",
+      "do": [
+       "cam wide",
+       "gest ded raise",
+       "mood ded angry",
+       "look boris ded"
+      ]
+     },
+     {
+      "who": "rosa",
+      "t": "Tu invece hai sempre fretta. Sei nato di sette mesi.",
+      "en": "And you're always in a hurry. You were born two months early.",
+      "do": [
+       "cam rosa mid",
+       "look rosa cam",
+       "mood rosa neutral",
+       "look boris rosa"
+      ]
+     },
+     {
+      "who": "ded",
+      "t": "Io c'ero, Rosa!",
+      "en": "I was there, Rosa!",
+      "do": [
+       "cam ded close",
+       "gest ded rest",
+       "look ded rosa",
+       "mood ded angry"
+      ]
+     },
+     {
+      "who": "rosa",
+      "t": "Anch'io c'ero!",
+      "en": "So was I!",
+      "do": [
+       "cam rosa close",
+       "look rosa ded",
+       "mood rosa angry"
+      ]
+     },
+     {
+      "do": [
+       "cam boris close",
+       "look boris left",
+       "look boris right",
+       "mood boris neutral"
+      ],
+      "wait": 1.7
+     },
+     {
+      "who": "ded",
+      "t": "Non vuoi sapere dov'ero io, alle nove e cinque?",
+      "en": "Don't you want to know where I was, at five past nine?",
+      "do": [
+       "cam ded mid",
+       "look ded rosa",
+       "mood ded sad"
+      ]
+     },
+     {
+      "who": "rosa",
+      "t": "Fuori.",
+      "en": "Outside.",
+      "do": [
+       "cam rosa close",
+       "look rosa ded",
+       "mood rosa angry"
+      ]
+     },
+     {
+      "who": "ded",
+      "t": "…E tu come lo sai?",
+      "en": "…How do you know?",
+      "do": [
+       "cam ded close",
+       "look ded rosa",
+       "mood ded surprised"
+      ]
+     },
+     {
+      "cut": {
+       "set": "stairwell",
+       "time": "morning",
+       "weather": "none",
+       "cast": {
+        "ded": "C",
+        "boris": "OFFL"
+       },
+       "props": []
+      }
+     },
+     {
+      "who": "rosa",
+      "t": "Fuori, vecchio pazzo.",
+      "en": "Out, you old fool.",
+      "do": [
+       "cam wide",
+       "hold ded clock:9:05",
+       "mood ded confused",
+       "look ded left",
+       "enter rosa L pop",
+       "sfx door",
+       "hold rosa boots",
+       "mood rosa angry",
+       "look rosa ded"
+      ]
+     },
+     {
+      "do": [
+       "cam wide",
+       "hold rosa none",
+       "prop s=boots@CR*.7 drop",
+       "prop v=suitcase@R*.8 drop",
+       "sfx click",
+       "look ded s",
+       "look rosa s"
+      ],
+      "wait": 1.6
+     },
+     {
+      "who": "ded",
+      "t": "E il mio caffè?",
+      "en": "What about my coffee?",
+      "do": [
+       "cam ded close",
+       "look ded rosa",
+       "mood ded sad"
+      ]
+     },
+     {
+      "do": [
+       "cam wide",
+       "hold ded none",
+       "hold rosa clock:9:05",
+       "sfx whoosh",
+       "look rosa cam",
+       "look ded down"
+      ],
+      "wait": 1.3
+     },
+     {
+      "do": [
+       "cam wide",
+       "exit rosa left",
+       "sfx door",
+       "look ded left",
+       "mood ded sad"
+      ],
+      "wait": 1.2
+     },
+     {
+      "who": "boris",
+      "t": "Mio.",
+      "en": "Mine.",
+      "off": true,
+      "do": [
+       "cam ded close",
+       "look ded left",
+       "look ded cam",
+       "mood ded angry"
+      ]
+     }
+    ],
+    "ask": {
+     "q": "Che cosa fa Rosa con le scarpe di Aldo?",
+     "en": "What does Rosa do with Aldo's boots?",
+     "a": [
+      "Le mette fuori",
+      "She puts them outside"
+     ],
+     "no": [
+      [
+       "Le dà a Marco",
+       "She gives them to Marco"
+      ],
+      [
+       "Le compra nuove",
+       "She buys new ones"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "words": [],
+   "ep": {
+    "title": {
+     "t": "Cerco una stanza",
+     "en": "I'm looking for a room"
+    },
+    "set": "stairwell",
+    "time": "morning",
+    "weather": "none",
+    "cast": {
+     "ded": "C"
+    },
+    "props": [],
+    "say": [
+     {
+      "do": [
+       "cam wide",
+       "hold ded suitcase",
+       "mood ded neutral",
+       "look ded right",
+       "sfx ring"
+      ],
+      "wait": 1.3
+     },
+     {
+      "who": "ded",
+      "t": "Buongiorno. Cerco una stanza.",
+      "en": "Good morning. I'm looking for a room.",
+      "do": [
+       "cam wide",
+       "enter giulia R pop",
+       "sfx door",
+       "mood giulia sleepy",
+       "look giulia ded",
+       "look ded giulia"
+      ]
+     },
+     {
+      "who": "giulia",
+      "t": "E Lei chi è?",
+      "en": "And who are you?",
+      "do": [
+       "cam giulia mid",
+       "look giulia ded",
+       "mood giulia thinking"
+      ]
+     },
+     {
+      "who": "ded",
+      "t": "Giulia. Sono Aldo. Quello della foto.",
+      "en": "Giulia. It's Aldo. The one in the photo.",
+      "do": [
+       "cam ded mid",
+       "look ded giulia",
+       "mood ded sad"
+      ]
+     },
+     {
+      "do": [
+       "cam giulia close",
+       "look giulia up",
+       "look giulia down",
+       "mood giulia thinking"
+      ],
+      "wait": 1.4
+     },
+     {
+      "who": "giulia",
+      "t": "Aldo? Lei? …Mm. No.",
+      "en": "Aldo? You? …Mm. No.",
+      "do": [
+       "cam giulia close",
+       "look giulia ded",
+       "mood giulia neutral",
+       "no giulia"
+      ]
+     },
+     {
+      "who": "ded",
+      "t": "Come, no?",
+      "en": "What do you mean, no?",
+      "do": [
+       "cam ded close",
+       "look ded giulia",
+       "mood ded surprised"
+      ]
+     },
+     {
+      "who": "giulia",
+      "t": "Mio zio è un uomo serio. È in viaggio, molto lontano.",
+      "en": "My uncle is a serious man. He's travelling, very far away.",
+      "do": [
+       "cam giulia mid",
+       "look giulia ded",
+       "mood giulia smug",
+       "gest giulia hips"
+      ]
+     },
+     {
+      "who": "ded",
+      "t": "Insomma, Giulia! …Rosa mi ha messo fuori.",
+      "en": "Oh, come on, Giulia! …Rosa threw me out.",
+      "do": [
+       "cam ded mid",
+       "look ded giulia",
+       "look ded down",
+       "mood ded sad"
+      ]
+     },
+     {
+      "do": [
+       "cam giulia close",
+       "gest giulia rest",
+       "look giulia ded",
+       "mood giulia sad"
+      ],
+      "wait": 1.3
+     },
+     {
+      "who": "giulia",
+      "t": "Aspetti ancora un minuto.",
+      "en": "Wait one more minute.",
+      "do": [
+       "cam giulia close",
+       "look giulia ded",
+       "mood giulia neutral"
+      ]
+     },
+     {
+      "who": "ded",
+      "t": "Perché?",
+      "en": "Why?",
+      "do": [
+       "cam ded close",
+       "look ded giulia",
+       "mood ded confused"
+      ]
+     },
+     {
+      "who": "giulia",
+      "t": "Perché sì.",
+      "en": "Because.",
+      "do": [
+       "cam giulia close",
+       "look giulia cam",
+       "mood giulia smug"
+      ]
+     },
+     {
+      "do": [
+       "cam wide",
+       "look ded down",
+       "look giulia ded",
+       "mood ded sad",
+       "sfx click"
+      ],
+      "wait": 2.0
+     },
+     {
+      "who": "giulia",
+      "t": "Ecco. Ciao, zio.",
+      "en": "There. Hi, Uncle.",
+      "do": [
+       "cam wide",
+       "move giulia CR",
+       "mood giulia love",
+       "look giulia ded",
+       "mood ded surprised",
+       "sfx whoosh"
+      ],
+      "after": [
+       "exit giulia right",
+       "exit ded right"
+      ]
+     },
+     {
+      "cut": {
+       "set": "bedroom",
+       "time": "morning",
+       "weather": "none",
+       "cast": {
+        "giulia": "CR"
+       },
+       "props": [
+        "l=bed@L*1.5"
+       ]
+      }
+     },
+     {
+      "who": "ded",
+      "t": "Oh, finalmente. Il mio letto.",
+      "en": "Oh, at last. My bed.",
+      "do": [
+       "cam wide",
+       "enter ded RR",
+       "hold ded suitcase",
+       "mood ded love",
+       "look ded l",
+       "mood giulia neutral",
+       "look giulia ded"
+      ]
+     },
+     {
+      "who": "giulia",
+      "t": "Mio. Regola due.",
+      "en": "Mine. Rule two.",
+      "do": [
+       "cam giulia mid",
+       "look giulia ded",
+       "mood giulia neutral"
+      ]
+     },
+     {
+      "who": "ded",
+      "t": "E il mio?",
+      "en": "So where's mine?",
+      "do": [
+       "cam ded close",
+       "hold ded none",
+       "look ded giulia",
+       "mood ded confused"
+      ]
+     },
+     {
+      "do": [
+       "cam giulia close",
+       "look giulia up",
+       "mood giulia thinking"
+      ],
+      "wait": 0.8
+     },
+     {
+      "do": [
+       "cam giulia close",
+       "look giulia right"
+      ],
+      "wait": 0.7
+     },
+     {
+      "who": "giulia",
+      "t": "Qui. Attento, è vecchia.",
+      "en": "Here. Careful, it's old.",
+      "do": [
+       "cam wide",
+       "prop s=chair@C*.5 pop",
+       "sfx pop",
+       "gest giulia point",
+       "look giulia s",
+       "look ded s",
+       "mood giulia smug"
+      ]
+     },
+     {
+      "who": "ded",
+      "t": "Qui? Io?",
+      "en": "Here? Me?",
+      "do": [
+       "cam ded close",
+       "look ded s",
+       "mood ded scared"
+      ]
+     },
+     {
+      "who": "giulia",
+      "t": "Marco ci ha dormito tre settimane.",
+      "en": "Marco slept on it for three weeks.",
+      "do": [
+       "cam giulia mid",
+       "gest giulia rest",
+       "look giulia s",
+       "mood giulia neutral"
+      ]
+     },
+     {
+      "who": "ded",
+      "t": "Che diceva, la mattina?",
+      "en": "And what did he say in the mornings?",
+      "do": [
+       "cam ded mid",
+       "look ded giulia",
+       "mood ded thinking"
+      ]
+     },
+     {
+      "do": [
+       "cam giulia close",
+       "look giulia s",
+       "mood giulia sad"
+      ],
+      "wait": 1.2
+     },
+     {
+      "who": "giulia",
+      "t": "…«Buongiorno».",
+      "en": "…“Good morning.”",
+      "do": [
+       "cam giulia close",
+       "look giulia down",
+       "mood giulia sad"
+      ],
+      "after": [
+       "cam s close"
+      ]
+     }
+    ],
+    "ask": {
+     "q": "Dove deve dormire Aldo?",
+     "en": "Where does Aldo have to sleep?",
+     "a": [
+      "Su una sedia",
+      "On a chair"
+     ],
+     "no": [
+      [
+       "Nel suo letto",
+       "In his bed"
+      ],
+      [
+       "Da Rosa",
+       "At Rosa's"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "words": [],
+   "ep": {
+    "title": {
+     "t": "Chi c'è in bagno?",
+     "en": "Who's in the bathroom?"
+    },
+    "set": "livingroom",
+    "time": "morning",
+    "weather": "none",
+    "cast": {
+     "giulia": "L",
+     "ded": "C",
+     "gosha": "OFFR"
+    },
+    "props": [
+     "d=door@LL*1.1",
+     "w=wardrobe@RR*1.7"
+    ],
+    "say": [
+     {
+      "who": "gosha",
+      "t": "Un minuto!",
+      "en": "One minute!",
+      "off": true,
+      "do": [
+       "cam wide",
+       "hold ded towel",
+       "mood ded angry",
+       "look ded d",
+       "hold giulia list",
+       "mood giulia neutral",
+       "look giulia d",
+       "sfx knock"
+      ]
+     },
+     {
+      "who": "ded",
+      "t": "È mezz'ora che è un minuto.",
+      "en": "It's been one minute for half an hour.",
+      "do": [
+       "cam ded mid",
+       "look ded giulia",
+       "mood ded angry"
+      ]
+     },
+     {
+      "who": "giulia",
+      "t": "Sul programma c'è scritto: alle otto in punto, Giulia.",
+      "en": "It says on the schedule: eight o'clock sharp, Giulia.",
+      "do": [
+       "cam giulia close",
+       "look giulia down",
+       "mood giulia smug"
+      ]
+     },
+     {
+      "who": "ded",
+      "t": "Io quando entro?",
+      "en": "When do I go in?",
+      "do": [
+       "cam ded close",
+       "look ded giulia",
+       "mood ded confused"
+      ]
+     },
+     {
+      "who": "giulia",
+      "t": "Martedì.",
+      "en": "Tuesday.",
+      "do": [
+       "cam giulia close",
+       "look giulia ded",
+       "mood giulia neutral"
+      ]
+     },
+     {
+      "who": "dima",
+      "t": "Buongiorno! Piccola, ma perfetta.",
+      "en": "Good morning! Small, but perfect.",
+      "do": [
+       "cam wide",
+       "sfx door",
+       "enter dima R pop",
+       "mood dima sleepy",
+       "look dima cam",
+       "jump ded",
+       "look ded dima",
+       "look giulia dima",
+       "mood ded scared"
+      ]
+     },
+     {
+      "who": "ded",
+      "t": "Ma da dove esce?",
+      "en": "Where did he come from?",
+      "do": [
+       "cam ded mid",
+       "look ded giulia",
+       "mood ded surprised"
+      ]
+     },
+     {
+      "who": "giulia",
+      "t": "Camera sette.",
+      "en": "Bedroom seven.",
+      "do": [
+       "cam giulia close",
+       "look giulia cam",
+       "mood giulia neutral"
+      ],
+      "after": [
+       "cam dima close",
+       "look dima cam"
+      ]
+     },
+     {
+      "who": "dima",
+      "t": "Mi fate passare? Il cliente russo mi chiama tra cinque minuti.",
+      "en": "Can you let me through? The Russian client's calling in five minutes.",
+      "do": [
+       "cam dima close",
+       "hold dima laptop",
+       "look dima giulia",
+       "mood dima happy"
+      ]
+     },
+     {
+      "who": "giulia",
+      "t": "C'è un ordine.",
+      "en": "There's an order.",
+      "do": [
+       "cam giulia close",
+       "look giulia dima",
+       "mood giulia angry"
+      ]
+     },
+     {
+      "who": "dima",
+      "t": "Quanto costa un posto?",
+      "en": "How much for a place in it?",
+      "do": [
+       "cam dima close",
+       "look dima ded",
+       "mood dima smug"
+      ]
+     },
+     {
+      "who": "ded",
+      "t": "Dieci euro.",
+      "en": "Ten euros.",
+      "do": [
+       "cam ded close",
+       "look ded dima",
+       "mood ded smug"
+      ]
+     },
+     {
+      "who": "giulia",
+      "t": "Zio!",
+      "en": "Uncle!",
+      "do": [
+       "cam wide",
+       "mood giulia angry",
+       "look giulia ded",
+       "look ded giulia"
+      ]
+     },
+     {
+      "who": "ded",
+      "t": "Tanto bisogna cambiare tutto. Dammi quella.",
+      "en": "It all has to be changed anyway. Give me that.",
+      "do": [
+       "cam wide",
+       "hold ded pencil",
+       "sfx whoosh",
+       "mood ded neutral",
+       "look ded giulia",
+       "mood giulia surprised",
+       "look giulia up"
+      ]
+     },
+     {
+      "cut": {
+       "set": "paper",
+       "time": "morning",
+       "weather": "none",
+       "cast": {
+        "ded": "OFFR"
+       },
+       "props": [
+        "a=word:MIA@C*1.5",
+        "z=word:CASA@C*1.5 on:a"
+       ]
+      }
+     },
+     {
+      "who": "ded",
+      "t": "Primo punto: la casa è mia.",
+      "en": "Item one: the flat is mine.",
+      "off": true,
+      "do": [
+       "cam wide",
+       "sfx click"
+      ]
+     },
+     {
+      "cut": {
+       "set": "livingroom",
+       "time": "morning",
+       "weather": "none",
+       "cast": {
+        "giulia": "L",
+        "ded": "C",
+        "dima": "R",
+        "gosha": "OFFR"
+       },
+       "props": [
+        "d=door@LL*1.1",
+        "w=wardrobe@RR*1.7"
+       ]
+      }
+     },
+     {
+      "who": "dima",
+      "t": "Scusate, ma quanti siamo?",
+      "en": "Sorry, but how many of us are there?",
+      "do": [
+       "cam wide",
+       "hold dima laptop",
+       "hold ded pencil",
+       "mood ded smug",
+       "look ded giulia",
+       "mood giulia angry",
+       "look giulia ded",
+       "look dima d",
+       "mood dima thinking"
+      ]
+     },
+     {
+      "who": "ded",
+      "t": "Tre.",
+      "en": "Three.",
+      "do": [
+       "cam ded close",
+       "look ded cam",
+       "mood ded neutral"
+      ]
+     },
+     {
+      "who": "dima",
+      "t": "Allora dentro chi c'è?",
+      "en": "So who's in there?",
+      "do": [
+       "cam wide",
+       "look dima d",
+       "look ded d",
+       "look giulia d",
+       "mood ded confused",
+       "mood dima confused",
+       "mood giulia thinking"
+      ]
+     },
+     {
+      "who": "giulia",
+      "t": "…Otello, esci.",
+      "en": "…Otello, come out.",
+      "do": [
+       "cam giulia close",
+       "look giulia d",
+       "mood giulia angry",
+       "sfx knock"
+      ]
+     },
+     {
+      "cut": {
+       "set": "bathroom",
+       "time": "morning",
+       "weather": "none",
+       "cast": {
+        "gosha": "C"
+       },
+       "props": [
+        "v=bathtub@C*1.2"
+       ]
+      }
+     },
+     {
+      "who": "gosha",
+      "t": "Regola tre: il bagno è mio!",
+      "en": "Rule three: the bathroom is mine!",
+      "do": [
+       "cam gosha mid",
+       "mood gosha happy",
+       "fx splash gosha",
+       "sfx splash"
+      ]
+     }
+    ],
+    "ask": {
+     "q": "Dove ha dormito Ferri?",
+     "en": "Where did Ferri sleep?",
+     "a": [
+      "In mezzo ai vestiti di Giulia",
+      "Among Giulia's clothes"
+     ],
+     "no": [
+      [
+       "Nel letto di Giulia",
+       "In Giulia's bed"
+      ],
+      [
+       "In bagno",
+       "In the bathroom"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "words": [],
+   "ep": {
+    "title": {
+     "t": "Per sei",
+     "en": "For six"
+    },
+    "set": "kitchen",
+    "time": "day",
+    "weather": "none",
+    "cast": {
+     "rosa": "L",
+     "marco": "R"
+    },
+    "props": [
+     "t=table@C*1.3",
+     "n=pot@CR*.7 on:t"
+    ],
+    "say": [
+     {
+      "do": [
+       "cam wide",
+       "hold marco pasta",
+       "mood marco neutral",
+       "look marco rosa",
+       "mood rosa neutral",
+       "look rosa n"
+      ],
+      "wait": 1.2
+     },
+     {
+      "who": "rosa",
+      "t": "Ho fatto la pasta per sei. Di meno non mi riesce.",
+      "en": "I made pasta for six. I can't manage less.",
+      "do": [
+       "cam rosa mid",
+       "look rosa n",
+       "mood rosa neutral"
+      ]
+     },
+     {
+      "do": [
+       "cam wide",
+       "prop p=plate@CL*.7 on:t pop",
+       "sfx click",
+       "look rosa p",
+       "look marco p"
+      ],
+      "wait": 1.3
+     },
+     {
+      "who": "rosa",
+      "t": "…No, questo no.",
+      "en": "…No, not this one.",
+      "do": [
+       "cam rosa close",
+       "look rosa p",
+       "mood rosa angry"
+      ],
+      "after": [
+       "cam wide",
+       "unprop p",
+       "sfx whoosh"
+      ]
+     },
+     {
+      "who": "rosa",
+      "t": "Un posto in meno. Che differenza fa.",
+      "en": "One place fewer. What difference does it make.",
+      "do": [
+       "cam rosa mid",
+       "look rosa cam",
+       "mood rosa neutral"
+      ]
+     },
+     {
+      "do": [
+       "cam marco mid",
+       "eat marco",
+       "look marco rosa"
+      ],
+      "wait": 1.5
+     },
+     {
+      "who": "rosa",
+      "t": "Il giornale me lo leggeva ad alta voce. Fino alla fine. Anche i prezzi.",
+      "en": "He used to read me the paper out loud. Right to the end. Even the prices.",
+      "do": [
+       "cam rosa mid",
+       "look rosa up",
+       "mood rosa thinking"
+      ]
+     },
+     {
+      "who": "rosa",
+      "t": "E a carte rubava.",
+      "en": "And he cheated at cards.",
+      "do": [
+       "cam rosa close",
+       "look rosa marco",
+       "mood rosa angry"
+      ]
+     },
+     {
+      "do": [
+       "cam marco close",
+       "look marco rosa",
+       "mood marco thinking"
+      ],
+      "wait": 1.3
+     },
+     {
+      "who": "rosa",
+      "t": "…Pure lui.",
+      "en": "…He did too.",
+      "do": [
+       "cam rosa close",
+       "look rosa left",
+       "mood rosa neutral"
+      ]
+     },
+     {
+      "do": [
+       "cam wide",
+       "prop p2=plate@CL*.7 on:t pop",
+       "sfx click",
+       "enter boris C",
+       "mood boris neutral",
+       "look boris p2",
+       "look marco p2"
+      ],
+      "wait": 1.3
+     },
+     {
+      "who": "rosa",
+      "t": "È per il gatto.",
+      "en": "It's for the cat.",
+      "do": [
+       "cam rosa mid",
+       "look rosa marco",
+       "mood rosa smug",
+       "look boris p2"
+      ]
+     },
+     {
+      "do": [
+       "cam wide",
+       "look boris p2",
+       "look boris cam",
+       "exit boris left",
+       "sfx steps",
+       "look rosa boris",
+       "mood rosa surprised"
+      ],
+      "wait": 1.6
+     },
+     {
+      "who": "rosa",
+      "t": "Neanche tu?",
+      "en": "Not you either?",
+      "do": [
+       "cam rosa close",
+       "look rosa left",
+       "mood rosa sad"
+      ]
+     },
+     {
+      "who": "rosa",
+      "t": "Cantava spesso, purtroppo. Di notte, con la finestra aperta.",
+      "en": "He sang a lot, unfortunately. At night, with the window open.",
+      "do": [
+       "cam rosa mid",
+       "look rosa up",
+       "mood rosa love"
+      ]
+     },
+     {
+      "who": "rosa",
+      "t": "Non guardarmi così. Non mi manca mica.",
+      "en": "Don't look at me like that. I don't miss him one bit.",
+      "do": [
+       "cam rosa close",
+       "look rosa marco",
+       "mood rosa angry"
+      ]
+     },
+     {
+      "do": [
+       "cam wide",
+       "hold marco none",
+       "look marco rosa",
+       "no marco",
+       "hold marco cleanplate",
+       "gest marco rest"
+      ],
+      "wait": 1.5
+     },
+     {
+      "who": "rosa",
+      "t": "Ancora? È già la terza.",
+      "en": "More? That's your third already.",
+      "do": [
+       "cam rosa mid",
+       "look rosa marco",
+       "mood rosa surprised"
+      ]
+     },
+     {
+      "do": [
+       "cam wide",
+       "hold marco pasta",
+       "sfx pop",
+       "look marco down",
+       "mood marco scared",
+       "eat marco"
+      ],
+      "wait": 2.0
+     },
+     {
+      "who": "rosa",
+      "t": "…Basta, figlio mio. Ti fa male.",
+      "en": "…That's enough, my boy. You'll make yourself ill.",
+      "do": [
+       "cam rosa close",
+       "look rosa marco",
+       "mood rosa sad"
+      ]
+     },
+     {
+      "do": [
+       "cam marco close",
+       "no marco",
+       "hold marco cleanplate",
+       "mood marco sad",
+       "look marco rosa"
+      ],
+      "wait": 1.8
+     },
+     {
+      "do": [
+       "cam wide",
+       "prop q=radio@C*.6 on:t pop",
+       "look rosa q",
+       "look marco q",
+       "mood rosa neutral",
+       "sfx click"
+      ],
+      "wait": 1.3
+     },
+     {
+      "who": "rosa",
+      "t": "Ha dimenticato la radio.",
+      "en": "He's forgotten his radio.",
+      "do": [
+       "cam rosa close",
+       "look rosa down",
+       "mood rosa sad"
+      ],
+      "after": [
+       "cam q close",
+       "sfx music"
+      ]
+     }
+    ],
+    "ask": {
+     "q": "Per chi è quel posto, davvero?",
+     "en": "Who is that place really for?",
+     "a": [
+      "Per Aldo",
+      "For Aldo"
+     ],
+     "no": [
+      [
+       "Per il gatto",
+       "For the cat"
+      ],
+      [
+       "Per Giulia",
+       "For Giulia"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "words": [],
+   "ep": {
+    "title": {
+     "t": "Un milione",
+     "en": "A million"
+    },
+    "set": "livingroom",
+    "time": "evening",
+    "weather": "none",
+    "cast": {
+     "dima": "L",
+     "ded": "R"
+    },
+    "props": [
+     "l=tapeline@C",
+     "t=table@R*1.1"
+    ],
+    "say": [
+     {
+      "do": [
+       "cam wide",
+       "mood ded sad",
+       "look ded down",
+       "hold dima laptop",
+       "mood dima happy",
+       "look dima ded"
+      ],
+      "wait": 1.2
+     },
+     {
+      "who": "dima",
+      "t": "Che faccia triste, Otello.",
+      "en": "Why the sad face, Otello?",
+      "do": [
+       "cam dima mid",
+       "look dima ded",
+       "mood dima happy"
+      ]
+     },
+     {
+      "who": "ded",
+      "t": "Aldo.",
+      "en": "Aldo.",
+      "do": [
+       "cam ded close",
+       "look ded cam",
+       "mood ded neutral"
+      ]
+     },
+     {
+      "who": "dima",
+      "t": "Aldo, certo. Le mostro un'offerta. Guardi e basta.",
+      "en": "Aldo, of course. Let me show you an offer. Just look.",
+      "do": [
+       "cam wide",
+       "look dima ded",
+       "mood dima smug",
+       "look ded dima"
+      ]
+     },
+     {
+      "cut": {
+       "set": "paper",
+       "time": "day",
+       "weather": "none",
+       "cast": {
+        "dima": "OFFL",
+        "ded": "OFFR"
+       },
+       "props": [
+        "h=ithouse@CL*1.3",
+        "m=sea@CR*1.2"
+       ]
+      }
+     },
+     {
+      "who": "dima",
+      "t": "Una casa sul mare. Sole, pace, niente vicini.",
+      "en": "A house by the sea. Sun, peace, no neighbours.",
+      "off": true,
+      "do": [
+       "cam wide",
+       "sfx music"
+      ]
+     },
+     {
+      "who": "ded",
+      "t": "E il caffè?",
+      "en": "And the coffee?",
+      "off": true,
+      "do": [
+       "cam wide"
+      ]
+     },
+     {
+      "who": "dima",
+      "t": "Nessun problema: lo fa il computer.",
+      "en": "No problem: the computer makes it.",
+      "off": true,
+      "do": [
+       "cam wide",
+       "prop o=machine@C*.7 pop",
+       "sfx ding"
+      ]
+     },
+     {
+      "cut": {
+       "set": "livingroom",
+       "time": "evening",
+       "weather": "none",
+       "cast": {
+        "dima": "L",
+        "ded": "R"
+       },
+       "props": [
+        "l=tapeline@C",
+        "t=table@R*1.1"
+       ]
+      }
+     },
+     {
+      "who": "dima",
+      "t": "Più un milione in banca.",
+      "en": "Plus a million in the bank.",
+      "do": [
+       "cam dima close",
+       "hold dima laptop",
+       "look dima ded",
+       "mood dima happy",
+       "mood ded sad",
+       "look ded dima"
+      ]
+     },
+     {
+      "who": "ded",
+      "t": "Da solo?",
+      "en": "On my own?",
+      "do": [
+       "cam ded close",
+       "look ded dima",
+       "mood ded thinking"
+      ]
+     },
+     {
+      "who": "dima",
+      "t": "Ma no! Con un milione.",
+      "en": "Of course not! With a million.",
+      "do": [
+       "cam dima mid",
+       "look dima ded",
+       "mood dima happy"
+      ]
+     },
+     {
+      "do": [
+       "cam wide",
+       "look ded left",
+       "mood ded thinking",
+       "look dima left"
+      ],
+      "wait": 2.0
+     },
+     {
+      "who": "ded",
+      "t": "Di là non si sente niente.",
+      "en": "You can't hear a thing from over there.",
+      "do": [
+       "cam ded close",
+       "look ded left",
+       "mood ded sad"
+      ]
+     },
+     {
+      "who": "dima",
+      "t": "Ottimi muri, infatti.",
+      "en": "Excellent walls, yes.",
+      "do": [
+       "cam dima mid",
+       "look dima left",
+       "mood dima smug"
+      ]
+     },
+     {
+      "who": "ded",
+      "t": "Insomma, qui non mi tiene più nessuno.",
+      "en": "So there's nobody keeping me here any more.",
+      "do": [
+       "cam ded mid",
+       "look ded down",
+       "mood ded sad"
+      ]
+     },
+     {
+      "who": "dima",
+      "t": "Esattamente!",
+      "en": "Exactly!",
+      "do": [
+       "cam dima close",
+       "look dima ded",
+       "mood dima love"
+      ]
+     },
+     {
+      "who": "ded",
+      "t": "Allora. Dove devo firmare?",
+      "en": "Right. Where do I sign?",
+      "do": [
+       "cam ded close",
+       "look ded dima",
+       "mood ded neutral"
+      ]
+     },
+     {
+      "who": "giulia",
+      "t": "…Zio?",
+      "en": "…Uncle?",
+      "do": [
+       "cam wide",
+       "enter giulia C",
+       "hold giulia espresso",
+       "mood giulia surprised",
+       "look giulia ded",
+       "look ded giulia",
+       "look dima giulia"
+      ]
+     },
+     {
+      "who": "ded",
+      "t": "È casa mia. Ne ho il diritto.",
+      "en": "It's my flat. I have the right.",
+      "do": [
+       "cam ded close",
+       "look ded down",
+       "mood ded angry"
+      ]
+     },
+     {
+      "who": "giulia",
+      "t": "C'è una regola. Un attimo. C'è di sicuro…",
+      "en": "There's a rule. Hang on. There must be…",
+      "do": [
+       "cam giulia mid",
+       "hold giulia notebook",
+       "look giulia down",
+       "mood giulia scared",
+       "sfx whoosh"
+      ]
+     },
+     {
+      "who": "dima",
+      "t": "Domani alle dieci porto il contratto.",
+      "en": "Tomorrow at ten I'll bring the contract.",
+      "do": [
+       "cam dima mid",
+       "look dima ded",
+       "mood dima happy"
+      ],
+      "after": [
+       "cam wide",
+       "exit dima left",
+       "sfx door"
+      ]
+     },
+     {
+      "do": [
+       "cam wide",
+       "look giulia down",
+       "look ded giulia",
+       "mood ded sad",
+       "sfx whoosh"
+      ],
+      "wait": 1.3
+     },
+     {
+      "who": "giulia",
+      "t": "…Non c'è.",
+      "en": "…There isn't.",
+      "do": [
+       "cam giulia close",
+       "look giulia cam",
+       "mood giulia sad"
+      ]
+     }
+    ],
+    "ask": {
+     "q": "Perché Aldo vuole vendere la casa?",
+     "en": "Why does Aldo want to sell the flat?",
+     "a": [
+      "Si sente solo",
+      "He feels alone"
+     ],
+     "no": [
+      [
+       "Non ha soldi",
+       "He has no money"
+      ],
+      [
+       "La casa è vecchia",
+       "The flat is old"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "words": [],
+   "ep": {
+    "title": {
+     "t": "I conti di Pietro",
+     "en": "Pietro's accounts"
+    },
+    "set": "piazza",
+    "time": "evening",
+    "weather": "none",
+    "cast": {
+     "rosa": "L",
+     "pietro": "C",
+     "enzo": "R"
+    },
+    "props": [
+     "s=sack@CL*.6"
+    ],
+    "say": [
+     {
+      "who": "pietro",
+      "t": "Cittadini! Cari vicini! Da oggi chiudo.",
+      "en": "Citizens! Dear neighbours! As of today I'm closed.",
+      "do": [
+       "cam wide",
+       "hold pietro notebook",
+       "mood pietro neutral",
+       "look pietro cam",
+       "mood enzo happy",
+       "look enzo pietro",
+       "mood rosa neutral",
+       "look rosa pietro"
+      ]
+     },
+     {
+      "who": "enzo",
+      "t": "Chiudi cosa? Hai dieci anni.",
+      "en": "Closing what? You're ten.",
+      "do": [
+       "cam enzo mid",
+       "look enzo pietro",
+       "mood enzo happy"
+      ]
+     },
+     {
+      "who": "pietro",
+      "t": "Non dormo da quattro notti. Riporto tutto.",
+      "en": "I haven't slept for four nights. I'm giving it all back.",
+      "do": [
+       "cam pietro close",
+       "look pietro cam",
+       "mood pietro sad"
+      ]
+     },
+     {
+      "who": "pietro",
+      "t": "Dunque. «Enzo: dieci gelati. Per i capelli.»",
+      "en": "Right. “Enzo: ten ice creams. For the hair.”",
+      "do": [
+       "cam pietro mid",
+       "look pietro down",
+       "mood pietro neutral"
+      ]
+     },
+     {
+      "who": "enzo",
+      "t": "Shh! Quali capelli?",
+      "en": "Shh! What hair?",
+      "do": [
+       "cam enzo close",
+       "gest enzo cover",
+       "mood enzo scared",
+       "look enzo left"
+      ]
+     },
+     {
+      "who": "pietro",
+      "t": "Quelli finti.",
+      "en": "The fake hair.",
+      "do": [
+       "cam pietro close",
+       "look pietro enzo",
+       "mood pietro neutral"
+      ],
+      "after": [
+       "cam wide",
+       "sfx gasp",
+       "look enzo cam",
+       "jump enzo"
+      ]
+     },
+     {
+      "who": "enzo",
+      "t": "Parla piano!",
+      "en": "Keep your voice down!",
+      "do": [
+       "cam enzo mid",
+       "gest enzo raise",
+       "look enzo pietro",
+       "mood enzo scared"
+      ]
+     },
+     {
+      "who": "pietro",
+      "t": "«Rosa: due euro. Per il signore nel bagno.»",
+      "en": "“Rosa: two euros. For the gentleman in the bathroom.”",
+      "do": [
+       "cam wide",
+       "gest enzo rest",
+       "look pietro cam",
+       "mood pietro neutral",
+       "look rosa pietro",
+       "mood rosa surprised",
+       "sfx door"
+      ]
+     },
+     {
+      "who": "rosa",
+      "t": "Era lì per l'acqua.",
+      "en": "He was there about the water.",
+      "do": [
+       "cam rosa close",
+       "look rosa cam",
+       "mood rosa neutral"
+      ]
+     },
+     {
+      "who": "pietro",
+      "t": "«Signor Neri: un gelato. Il martedì non lavora. Va al mare.»",
+      "en": "“Mr Neri: one ice cream. On Tuesdays he doesn't work. He goes to the seaside.”",
+      "do": [
+       "cam pietro mid",
+       "look pietro down",
+       "mood pietro neutral"
+      ]
+     },
+     {
+      "who": "pietro",
+      "t": "«Signora Rossi: un gelato. Il martedì…»",
+      "en": "“Mrs Rossi: one ice cream. On Tuesdays…”",
+      "do": [
+       "cam pietro close",
+       "look pietro down"
+      ]
+     },
+     {
+      "do": [
+       "cam pietro close",
+       "look pietro up",
+       "mood pietro thinking"
+      ],
+      "wait": 1.3
+     },
+     {
+      "who": "pietro",
+      "t": "«…va al mare.»",
+      "en": "“…she goes to the seaside.”",
+      "do": [
+       "cam pietro close",
+       "look pietro cam",
+       "mood pietro neutral"
+      ],
+      "after": [
+       "cam wide",
+       "sfx gasp",
+       "mood enzo surprised",
+       "mood rosa surprised",
+       "look enzo rosa",
+       "look rosa enzo"
+      ]
+     },
+     {
+      "who": "rosa",
+      "t": "Insieme?",
+      "en": "Together?",
+      "do": [
+       "cam rosa mid",
+       "look rosa pietro",
+       "mood rosa happy"
+      ]
+     },
+     {
+      "who": "pietro",
+      "t": "Quella era un'altra informazione.",
+      "en": "That was a separate piece of information.",
+      "do": [
+       "cam pietro close",
+       "look pietro rosa",
+       "mood pietro neutral"
+      ]
+     },
+     {
+      "who": "enzo",
+      "t": "Pietro, ti prego. Quante pagine sono?",
+      "en": "Pietro, I'm begging you. How many pages are there?",
+      "do": [
+       "cam enzo mid",
+       "look enzo pietro",
+       "mood enzo scared"
+      ]
+     },
+     {
+      "who": "pietro",
+      "t": "Siamo al giorno nove.",
+      "en": "We're on day nine.",
+      "do": [
+       "cam pietro mid",
+       "look pietro down",
+       "mood pietro neutral"
+      ]
+     },
+     {
+      "who": "rosa",
+      "t": "Vai, vai. Continua.",
+      "en": "Go on, go on. Keep going.",
+      "do": [
+       "cam rosa close",
+       "look rosa pietro",
+       "mood rosa smug"
+      ]
+     },
+     {
+      "cut": {
+       "set": "piazza",
+       "time": "night",
+       "weather": "none",
+       "cast": {
+        "rosa": "L",
+        "pietro": "C",
+        "enzo": "R"
+       },
+       "props": []
+      }
+     },
+     {
+      "do": [
+       "cam wide",
+       "mood enzo sad",
+       "look enzo down",
+       "mood rosa surprised",
+       "look rosa cam",
+       "mood pietro neutral",
+       "look pietro down",
+       "hold pietro notebook",
+       "sfx crash"
+      ],
+      "wait": 1.4
+     },
+     {
+      "who": "pietro",
+      "t": "Ecco. Fatto. Sto molto meglio.",
+      "en": "There. Done. I feel much better.",
+      "do": [
+       "cam pietro close",
+       "hold pietro none",
+       "look pietro cam",
+       "mood pietro happy"
+      ]
+     },
+     {
+      "do": [
+       "cam wide",
+       "exit enzo right",
+       "sfx door",
+       "look rosa left",
+       "look pietro enzo"
+      ],
+      "wait": 1.6
+     },
+     {
+      "who": "rosa",
+      "t": "Noi no.",
+      "en": "We don't.",
+      "do": [
+       "cam rosa close",
+       "look rosa pietro",
+       "mood rosa neutral"
+      ]
+     }
+    ],
+    "ask": {
+     "q": "Perché Pietro legge i suoi conti a tutti?",
+     "en": "Why does Pietro read his accounts to everybody?",
+     "a": [
+      "Di notte non dorme",
+      "He can't sleep at night"
+     ],
+     "no": [
+      [
+       "Vuole altri gelati",
+       "He wants more ice cream"
+      ],
+      [
+       "È un compito di scuola",
+       "It's his homework"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "words": [],
+   "ep": {
+    "title": {
+     "t": "Lo sapevamo",
+     "en": "We knew"
+    },
+    "set": "barcaffe",
+    "time": "night",
+    "weather": "none",
+    "cast": {
+     "marco": "L",
+     "pietro": "C",
+     "enzo": "OFFR"
+    },
+    "props": [
+     "d=door@R*1.25"
+    ],
+    "say": [
+     {
+      "do": [
+       "cam wide",
+       "sfx knock",
+       "look marco d",
+       "mood marco thinking",
+       "look pietro d",
+       "mood pietro sad"
+      ],
+      "wait": 1.1
+     },
+     {
+      "who": "marco",
+      "t": "Enzo? Esci, dai. È sabato sera.",
+      "en": "Enzo? Come out. It's Saturday night.",
+      "do": [
+       "cam marco mid",
+       "look marco d",
+       "mood marco neutral"
+      ]
+     },
+     {
+      "who": "enzo",
+      "t": "Il bar è chiuso. Enzo non c'è.",
+      "en": "The bar's closed. Enzo isn't here.",
+      "off": true,
+      "do": [
+       "cam d close",
+       "fx exclaim d"
+      ]
+     },
+     {
+      "who": "marco",
+      "t": "Quindi chi parla?",
+      "en": "So who's talking?",
+      "do": [
+       "cam marco close",
+       "look marco d",
+       "mood marco confused"
+      ]
+     },
+     {
+      "who": "enzo",
+      "t": "…La radio.",
+      "en": "…The radio.",
+      "off": true,
+      "do": [
+       "cam d close"
+      ]
+     },
+     {
+      "who": "pietro",
+      "t": "È colpa mia. Volevo solo dormire.",
+      "en": "It's my fault. I only wanted to sleep.",
+      "do": [
+       "cam pietro close",
+       "look pietro down",
+       "mood pietro sad"
+      ]
+     },
+     {
+      "who": "enzo",
+      "t": "Adesso tutti sanno dei capelli! Io qui non posso più vivere.",
+      "en": "Now everybody knows about the hair! I can't live here any more.",
+      "off": true,
+      "do": [
+       "cam wide",
+       "shake marco",
+       "look marco d",
+       "look pietro d"
+      ]
+     },
+     {
+      "who": "marco",
+      "t": "Enzo. Lo sapevamo.",
+      "en": "Enzo. We knew.",
+      "do": [
+       "cam marco close",
+       "look marco d",
+       "mood marco neutral"
+      ]
+     },
+     {
+      "do": [
+       "cam d close"
+      ],
+      "wait": 1.5
+     },
+     {
+      "who": "enzo",
+      "t": "…Da quando?",
+      "en": "…Since when?",
+      "off": true,
+      "do": [
+       "cam d close"
+      ]
+     },
+     {
+      "who": "pietro",
+      "t": "Da tre anni. Quel nero in natura non esiste.",
+      "en": "Three years. That black doesn't exist in nature.",
+      "do": [
+       "cam pietro mid",
+       "look pietro d",
+       "mood pietro neutral"
+      ]
+     },
+     {
+      "who": "marco",
+      "t": "Io dal primo caffè.",
+      "en": "Me, since my first coffee.",
+      "do": [
+       "cam marco mid",
+       "look marco d",
+       "mood marco happy"
+      ]
+     },
+     {
+      "who": "pietro",
+      "t": "Quando dormi, Rosa te li mette a posto.",
+      "en": "When you nod off, Rosa straightens it for you.",
+      "do": [
+       "cam pietro close",
+       "look pietro cam",
+       "mood pietro neutral"
+      ]
+     },
+     {
+      "who": "enzo",
+      "t": "Nessuno mi ha detto niente! Io mi fidavo di voi!",
+      "en": "Nobody told me anything! I trusted you!",
+      "off": true,
+      "do": [
+       "cam wide",
+       "look marco d",
+       "look pietro d",
+       "mood marco sad"
+      ]
+     },
+     {
+      "who": "marco",
+      "t": "Nemmeno tu a me.",
+      "en": "You didn't tell me either.",
+      "do": [
+       "cam marco mid",
+       "look marco d",
+       "mood marco neutral"
+      ]
+     },
+     {
+      "who": "enzo",
+      "t": "Di cosa?",
+      "en": "Tell you what?",
+      "off": true,
+      "do": [
+       "cam d close"
+      ]
+     },
+     {
+      "who": "marco",
+      "t": "Della canzone.",
+      "en": "About the song.",
+      "do": [
+       "cam marco close",
+       "look marco d",
+       "mood marco sad"
+      ]
+     },
+     {
+      "do": [
+       "cam wide",
+       "look marco pietro",
+       "look pietro down"
+      ],
+      "wait": 1.9
+     },
+     {
+      "who": "enzo",
+      "t": "…Aspettavo il momento giusto.",
+      "en": "…I was waiting for the right moment.",
+      "do": [
+       "cam wide",
+       "sfx door",
+       "unprop d",
+       "enter enzo R pop",
+       "mood enzo sad",
+       "look enzo marco",
+       "look marco enzo",
+       "look pietro enzo"
+      ]
+     },
+     {
+      "do": [
+       "cam enzo close",
+       "look enzo cam",
+       "mood enzo sad"
+      ],
+      "wait": 1.4
+     },
+     {
+      "who": "enzo",
+      "t": "Allora, cosa desiderate? Offro io.",
+      "en": "So, what can I get you? It's on me.",
+      "do": [
+       "cam wide",
+       "mood enzo happy",
+       "look enzo marco",
+       "mood marco happy",
+       "mood pietro surprised"
+      ]
+     },
+     {
+      "who": "marco",
+      "t": "Enzo. Un po' a sinistra.",
+      "en": "Enzo. A bit to the left.",
+      "do": [
+       "cam marco mid",
+       "look marco enzo",
+       "mood marco neutral"
+      ]
+     },
+     {
+      "do": [
+       "cam enzo mid",
+       "gest enzo raise",
+       "look enzo up",
+       "mood enzo thinking"
+      ],
+      "wait": 1.3
+     },
+     {
+      "who": "pietro",
+      "t": "Perfetti.",
+      "en": "Perfect.",
+      "do": [
+       "cam pietro close",
+       "look pietro enzo",
+       "mood pietro neutral"
+      ],
+      "after": [
+       "cam wide",
+       "gest enzo rest",
+       "mood enzo happy",
+       "look enzo cam"
+      ]
+     }
+    ],
+    "ask": {
+     "q": "Da quando lo sa Marco?",
+     "en": "How long has Marco known?",
+     "a": [
+      "Dal primo caffè",
+      "Since his first coffee"
+     ],
+     "no": [
+      [
+       "Da questa sera",
+       "Since this evening"
+      ],
+      [
+       "Da tre anni",
+       "For three years"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "words": [],
+   "ep": {
+    "title": {
+     "t": "Chiedi al gatto",
+     "en": "Ask the cat"
+    },
+    "set": "bedroom",
+    "time": "night",
+    "weather": "none",
+    "cast": {
+     "giulia": "L",
+     "ded": "R"
+    },
+    "props": [
+     "l=bed@LL*1.4",
+     "s=chair@CR*.5"
+    ],
+    "say": [
+     {
+      "who": "giulia",
+      "t": "Zio, a proposito di quella lettera…",
+      "en": "Uncle, about that letter…",
+      "do": [
+       "cam wide",
+       "hold giulia letter",
+       "mood giulia neutral",
+       "look giulia ded",
+       "hold ded boots",
+       "mood ded neutral",
+       "look ded down"
+      ]
+     },
+     {
+      "who": "ded",
+      "t": "Adesso no. Sono parecchio occupato.",
+      "en": "Not now. I'm rather busy.",
+      "do": [
+       "cam ded mid",
+       "look ded down",
+       "mood ded neutral"
+      ]
+     },
+     {
+      "do": [
+       "cam wide",
+       "look ded cam",
+       "shake ded",
+       "look giulia cam",
+       "mood giulia thinking"
+      ],
+      "wait": 1.3
+     },
+     {
+      "who": "giulia",
+      "t": "«Se restate tutti e due…» E poi?",
+      "en": "“If you both stay…” And then?",
+      "do": [
+       "cam giulia mid",
+       "look giulia down",
+       "mood giulia neutral"
+      ]
+     },
+     {
+      "who": "ded",
+      "t": "E poi cosa?",
+      "en": "And then what?",
+      "do": [
+       "cam ded close",
+       "look ded cam",
+       "mood ded scared"
+      ]
+     },
+     {
+      "who": "giulia",
+      "t": "Come finiva?",
+      "en": "How did it end?",
+      "do": [
+       "cam giulia close",
+       "look giulia ded",
+       "mood giulia thinking"
+      ]
+     },
+     {
+      "who": "ded",
+      "t": "Bene.",
+      "en": "Well.",
+      "do": [
+       "cam ded close",
+       "look ded up",
+       "mood ded smug"
+      ]
+     },
+     {
+      "who": "giulia",
+      "t": "Zio.",
+      "en": "Uncle.",
+      "do": [
+       "cam giulia close",
+       "look giulia ded",
+       "mood giulia angry"
+      ]
+     },
+     {
+      "who": "ded",
+      "t": "Non mi ricordo. Era tardi, ero stanco.",
+      "en": "I don't remember. It was late, I was tired.",
+      "do": [
+       "cam ded mid",
+       "hold ded none",
+       "look ded down",
+       "mood ded sleepy"
+      ]
+     },
+     {
+      "who": "giulia",
+      "t": "Era una condizione? Un premio?",
+      "en": "Was it a condition? A prize?",
+      "do": [
+       "cam giulia mid",
+       "look giulia ded",
+       "mood giulia thinking"
+      ]
+     },
+     {
+      "who": "ded",
+      "t": "Ma no. Questioni varie.",
+      "en": "No, no. This and that.",
+      "do": [
+       "cam ded close",
+       "look ded up",
+       "mood ded thinking"
+      ]
+     },
+     {
+      "who": "giulia",
+      "t": "Per quella lettera ho passato tre settimane con il Marco sbagliato.",
+      "en": "Because of that letter I spent three weeks with the wrong Marco.",
+      "do": [
+       "cam wide",
+       "gest giulia hips",
+       "look giulia ded",
+       "mood giulia angry",
+       "look ded giulia"
+      ]
+     },
+     {
+      "who": "ded",
+      "t": "Però Otello mangiava.",
+      "en": "Still, Otello was eating.",
+      "do": [
+       "cam ded mid",
+       "look ded giulia",
+       "mood ded neutral"
+      ]
+     },
+     {
+      "who": "giulia",
+      "t": "Quante parole erano, almeno?",
+      "en": "How many words was it, at least?",
+      "do": [
+       "cam giulia mid",
+       "gest giulia rest",
+       "look giulia ded",
+       "mood giulia neutral"
+      ]
+     },
+     {
+      "who": "ded",
+      "t": "Poche. Meno di dieci.",
+      "en": "Not many. Fewer than ten.",
+      "do": [
+       "cam ded close",
+       "look ded down",
+       "mood ded sad"
+      ]
+     },
+     {
+      "who": "giulia",
+      "t": "Dove sono?",
+      "en": "Where are they?",
+      "do": [
+       "cam giulia close",
+       "look giulia ded",
+       "mood giulia thinking"
+      ]
+     },
+     {
+      "do": [
+       "cam ded close",
+       "look ded left",
+       "look ded up",
+       "mood ded scared",
+       "fx sweat ded"
+      ],
+      "wait": 1.5
+     },
+     {
+      "who": "ded",
+      "t": "Chiedi al gatto.",
+      "en": "Ask the cat.",
+      "do": [
+       "cam ded close",
+       "look ded left",
+       "mood ded neutral"
+      ]
+     },
+     {
+      "who": "giulia",
+      "t": "Quale gatto?",
+      "en": "What cat?",
+      "do": [
+       "cam giulia close",
+       "look giulia ded",
+       "mood giulia confused"
+      ]
+     },
+     {
+      "cut": {
+       "set": "bedroom",
+       "time": "night",
+       "weather": "none",
+       "cast": {
+        "boris": "L"
+       },
+       "props": [
+        "c=tornpaper@CL*.9"
+       ]
+      }
+     },
+     {
+      "do": [
+       "cam boris mid",
+       "mood boris smug",
+       "look boris cam",
+       "sfx ding"
+      ],
+      "wait": 1.8
+     },
+     {
+      "who": "giulia",
+      "t": "Baffo… bello… dammela.",
+      "en": "Baffo… sweetie… give it to me.",
+      "do": [
+       "cam wide",
+       "enter giulia R",
+       "mood giulia love",
+       "look giulia c",
+       "look boris giulia"
+      ]
+     },
+     {
+      "who": "boris",
+      "t": "Mio.",
+      "en": "Mine.",
+      "do": [
+       "cam boris close",
+       "look boris giulia",
+       "mood boris smug"
+      ],
+      "after": [
+       "cam wide",
+       "jump giulia",
+       "sfx crash",
+       "exit boris left",
+       "unprop c",
+       "mood giulia angry",
+       "look giulia left"
+      ]
+     }
+    ],
+    "ask": {
+     "q": "Chi ha la fine della lettera?",
+     "en": "Who has the end of the letter?",
+     "a": [
+      "Baffo",
+      "Baffo"
+     ],
+     "no": [
+      [
+       "Aldo",
+       "Aldo"
+      ],
+      [
+       "Rosa",
+       "Rosa"
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -325,8 +325,8 @@
      },
      {
       "who": "giulia",
-      "t": "Marco! È mattina! Sono le cinque!",
-      "en": "Marco! It's morning! It's five o'clock!",
+      "t": "Buongiorno, Marco! Sono le cinque di mattina!",
+      "en": "Good morning, Marco! It's five in the morning!",
       "do": [
        "cam wide",
        "mood giulia happy",
@@ -343,8 +343,8 @@
      },
      {
       "who": "marco",
-      "t": "Buongiorno!",
-      "en": "Good morning!",
+      "t": "Buongiorno, Giulia.",
+      "en": "Good morning, Giulia.",
       "off": true
      },
      {
@@ -389,8 +389,8 @@
      },
      {
       "who": "marco",
-      "t": "Le cinque. Io di mattina sto benissimo.",
-      "en": "Five. I'm at my best in the morning.",
+      "t": "Le cinque. Latte?",
+      "en": "Five. Milk?",
       "do": [
        "mood marco happy",
        "gest marco shrug",
@@ -834,8 +834,8 @@
      },
      {
       "who": "marco",
-      "t": "Anch'io. Molto.",
-      "en": "Me too. Very.",
+      "t": "Anch'io, anch'io.",
+      "en": "Me too, me too.",
       "do": [
        "mood marco scared",
        "shake marco"
@@ -852,8 +852,8 @@
      },
      {
       "who": "marco",
-      "t": "Certo. Apri, apri.",
-      "en": "Sure. Go ahead, open it.",
+      "t": "Certo. Apri tutto.",
+      "en": "Sure. Open everything.",
       "do": [
        "mood marco scared",
        "cam marco close"
@@ -914,8 +914,8 @@
      },
      {
       "who": "giulia",
-      "t": "Va bene, chiudi. Solo per Otello.",
-      "en": "Fine, close it. Just for Otello.",
+      "t": "Va bene, chiudo. Ma solo per Otello.",
+      "en": "Fine, I'll close it. But only for Otello.",
       "do": [
        "mood giulia neutral",
        "cam giulia mid"
@@ -1169,8 +1169,8 @@
        },
        {
         "who": "rosa",
-        "t": "È la pasta.",
-        "en": "It's the pasta.",
+        "t": "Tu non sai niente.",
+        "en": "You know nothing.",
         "do": [
          "unprop s",
          "sfx click",
@@ -1254,8 +1254,8 @@
        "You sleep too much."
       ],
       [
-       "Dieci euro? È troppo.",
-       "Ten euros? That's too much."
+       "Eh no, questo è troppo!",
+       "Oh no, this is too much!"
       ],
       [
        "Questo caffè è troppo caldo.",
@@ -1380,8 +1380,8 @@
      },
      {
       "who": "rosa",
-      "t": "Oggi compro io.",
-      "en": "I'm buying today.",
+      "t": "Dieci uova. Oggi compro io.",
+      "en": "Ten eggs. I'm buying today.",
       "do": [
        "cam wide",
        "mood rosa neutral",
@@ -1400,8 +1400,8 @@
      },
      {
       "who": "rosa",
-      "t": "Dieci euro per un uovo? È troppo!",
-      "en": "Ten euros for an egg? That's too much!",
+      "t": "Dieci euro? Ma è troppo!",
+      "en": "Ten euros? That's too much!",
       "do": [
        "hold rosa groceries",
        "mood rosa angry",
@@ -1430,8 +1430,8 @@
     ],
     "weather": "snow",
     "ask": {
-     "q": "Chi compra l'uovo?",
-     "en": "Who buys the egg?",
+     "q": "Chi compra le uova?",
+     "en": "Who buys the eggs?",
      "a": [
       "Rosa",
       "Rosa"
@@ -1557,8 +1557,8 @@
        "I'll wait for you here."
       ],
       [
-       "Ti do un consiglio.",
-       "Let me give you some advice."
+       "Ti piace il mio bar?",
+       "Do you like my bar?"
       ]
      ]
     },
@@ -1726,8 +1726,8 @@
        "Your friend is ugly."
       ],
       [
-       "Queste scarpe sono brutte.",
-       "These shoes are ugly."
+       "Oggi fa brutto, resto a casa.",
+       "The weather's bad today, I'm staying in."
       ]
      ]
     }
@@ -2194,8 +2194,8 @@
        },
        {
         "who": "rosa",
-        "t": "Il mio.",
-        "en": "Mine.",
+        "t": "Lo so. È il mio.",
+        "en": "I know. It's mine.",
         "do": [
          "look rosa v",
          "mood rosa angry"
@@ -2294,8 +2294,8 @@
      },
      {
       "who": "enzo",
-      "t": "E lei fa tutto. Tutto!",
-      "en": "And she'll do anything. Anything!",
+      "t": "E lei ti dà tutto. Anche il bagno.",
+      "en": "And she'll give you anything. Even the bathroom.",
       "do": [
        "mood enzo smug",
        "cam enzo close"
@@ -2320,8 +2320,8 @@
      },
      {
       "who": "giulia",
-      "t": "Un fiore? Ma che… Etciù!",
-      "en": "A flower? What the… Achoo!",
+      "t": "Un fiore? Ma che fai… Etciù!",
+      "en": "A flower? What are you… Achoo!",
       "do": [
        "mood giulia surprised"
       ],
@@ -3383,8 +3383,8 @@
        "No, not that song!"
       ],
       [
-       "Questa canzone è per te.",
-       "This song is for you."
+       "È una canzone di Napoli, vero?",
+       "It's a song from Naples, isn't it?"
       ]
      ]
     },
@@ -3533,8 +3533,8 @@
        },
        {
         "who": "enzo",
-        "t": "Senza tutto.",
-        "en": "Without everything.",
+        "t": "Senza niente.",
+        "en": "Without anything.",
         "do": [
          "look enzo cam"
         ],
@@ -3614,8 +3614,8 @@
        "There's a letter for you."
       ],
       [
-       "Io sto bene, e te?",
-       "I'm fine, and you?"
+       "Io non parlo più con te.",
+       "I'm not talking to you any more."
       ]
      ]
     }

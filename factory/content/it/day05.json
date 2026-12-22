@@ -16,8 +16,8 @@
       "say": [
        {
         "who": "enzo",
-        "t": "Un'altra foto. In questa sono brutto.",
-        "en": "Another photo. I look ugly in this one.",
+        "t": "Un'altra. In questa foto sono brutto.",
+        "en": "Another one. I look ugly in this photo.",
         "do": [
          "hold pietro camera",
          "hold enzo photo",
@@ -275,7 +275,7 @@
        "This is an old song."
       ],
       [
-       "Con lui siamo vecchi amici.",
+       "Io e lui siamo vecchi amici.",
        "He and I are old friends."
       ]
      ]
@@ -606,8 +606,8 @@
        "This room is too small."
       ],
       [
-       "Ti do un piccolo consiglio.",
-       "Let me give you a little piece of advice."
+       "È piccolo, ma mangia molto.",
+       "He's small, but he eats a lot."
       ],
       [
        "Non è un piccolo problema.",
@@ -628,8 +628,8 @@
       "say": [
        {
         "who": "marco",
-        "t": "È grande… Che cos'è?",
-        "en": "It's big… What is it?",
+        "t": "Com'è grande! Che cos'è?",
+        "en": "It's so big! What is it?",
         "do": [
          "prop r=lawbook@C*2.2 drop",
          "sfx crash",
@@ -666,8 +666,8 @@
        "I want a bigger bed."
       ],
       [
-       "Come sto? Alla grande!",
-       "How am I? Doing great!"
+       "Da grande voglio fare il capo.",
+       "When I grow up I want to be the boss."
       ]
      ]
     },
@@ -826,8 +826,8 @@
      },
      {
       "who": "rosa",
-      "t": "Gli occhi sono sempre quelli. Così.",
-      "en": "The eyes don't change. Like this.",
+      "t": "Gli occhi sono sempre quelli. Grandi così.",
+      "en": "The eyes don't change. This big.",
       "do": [
        "cam rosa close",
        "mood rosa surprised",
@@ -1089,7 +1089,7 @@
       ],
       [
        "Non mi manca nessuno. Nessuno!",
-       "I don't miss anyone. Anyone!"
+       "I don't miss anybody. Nobody!"
       ],
       [
        "Mancano quattro sedie.",
@@ -1246,8 +1246,8 @@
      },
      {
       "who": "marco",
-      "t": "E poi? Leggi, leggi.",
-      "en": "And then? Go on, read.",
+      "t": "Tutti e due… cosa? Leggi, leggi.",
+      "en": "We both… what? Go on, read.",
       "do": [
        "cam marco mid",
        "mood marco surprised"
@@ -1255,8 +1255,8 @@
      },
      {
       "who": "giulia",
-      "t": "E poi niente. Manca un pezzo.",
-      "en": "And then nothing. There's a piece missing.",
+      "t": "Non c'è altro. Manca un pezzo.",
+      "en": "That's it. There's a piece missing.",
       "do": [
        "cam giulia close",
        "mood giulia sad"
@@ -1285,8 +1285,8 @@
      },
      {
       "who": "marco",
-      "t": "Le uova, sì. Le lettere no.",
-      "en": "Eggs, yes. Letters, no.",
+      "t": "Il pane, sì. Le lettere no.",
+      "en": "Bread, yes. Letters, no.",
       "do": [
        "cam marco close",
        "mood marco scared",
@@ -1350,8 +1350,8 @@
      }
     ],
     "ask": {
-     "q": "Chi ha il pezzo di lettera?",
-     "en": "Who has the piece of the letter?",
+     "q": "Chi ha il pezzo che manca?",
+     "en": "Who has the missing piece?",
      "a": [
       "Baffo",
       "Baffo"
@@ -1890,8 +1890,8 @@
        "Are you coming with us?"
       ],
       [
-       "Noi chiamiamo, voi rispondete.",
-       "We call, you answer."
+       "E noi cosa mangiamo?",
+       "And what are we going to eat?"
       ]
      ]
     },
@@ -2097,7 +2097,7 @@
        {
         "who": "marco",
         "t": "Ciao, amore…",
-        "en": "Ciao, amore…",
+        "en": "Bye, my love…",
         "do": [
          "cam wide",
          "enter marco R",
@@ -2177,7 +2177,7 @@
      },
      {
       "who": "marco",
-      "t": "No, no! Noi viviamo insieme.",
+      "t": "No, no! Viviamo insieme.",
       "en": "No, no! We live together.",
       "do": [
        "cam marco mid",
@@ -2276,8 +2276,8 @@
      },
      {
       "who": "giulia",
-      "t": "Zitto.",
-      "en": "Quiet.",
+      "t": "Zitto e mangia.",
+      "en": "Shut up and eat.",
       "do": [
        "cam giulia close",
        "look giulia left",
@@ -2390,8 +2390,8 @@
        },
        {
         "who": "rosa",
-        "t": "Due euro.",
-        "en": "Two euros.",
+        "t": "No. Aspetto un uomo.",
+        "en": "No. I'm waiting for a man.",
         "do": [
          "cam rosa close",
          "mood rosa smug"
@@ -2832,8 +2832,8 @@
        "Come on Friday, at five."
       ],
       [
-       "Chiamo venerdì, va bene?",
-       "I'll call on Friday, all right?"
+       "Ti chiamo venerdì, va bene?",
+       "I'll call you on Friday, all right?"
       ]
      ]
     },
@@ -2945,8 +2945,8 @@
        "I can't this week."
       ],
       [
-       "Una settimana senza di te!",
-       "A week without you!"
+       "Una settimana senza caffè? No, grazie.",
+       "A week without coffee? No, thanks."
       ],
       [
        "Perdo un telefono a settimana.",
@@ -3062,8 +3062,8 @@
        "Why all this silence?"
       ],
       [
-       "Al telefono, solo silenzio.",
-       "On the phone, nothing but silence."
+       "C'è troppo silenzio, qui.",
+       "It's too quiet in here."
       ]
      ]
     }
@@ -3181,7 +3181,7 @@
      {
       "who": "gosha",
       "t": "Buongiorno! Un minuto! Ciao, amore!",
-      "en": "Good morning! One minute! Ciao, amore!",
+      "en": "Good morning! One minute! Bye, my love!",
       "do": [
        "cam wide",
        "enter gosha C hop",
@@ -3284,8 +3284,8 @@
        "Whose phone is this?"
       ],
       [
-       "Parla sempre al telefono.",
-       "She's always on the phone."
+       "Sei sempre al telefono!",
+       "You're always on the phone!"
       ],
       [
        "Senza telefono non so che ore sono.",
