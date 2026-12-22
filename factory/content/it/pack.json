@@ -1,0 +1,109 @@
+{
+ "name": "Italiano",
+ "title": "Italiano: scroll to learn",
+ "hello": "A thousand words of Italian, one cartoon at a time. Turn the sound on and scroll.",
+ "other": "<a href=\"https://leomarston.github.io/espa-a/\" style=\"color:inherit\">Español</a> · <a href=\"https://leomarston.github.io/kotik-russian/\" style=\"color:inherit\">Русский</a>",
+ "colors": {
+  "panel": "#1C5138",
+  "panel2": "#133A28",
+  "hot": "#E8492F",
+  "soft": "#B5DFC4"
+ },
+ "trim": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='18'%3E%3Crect width='36' height='18' fill='%23FBF0D9'/%3E%3Cpath d='M0 18a9 9 0 0 1 18 0Z' fill='%232F7D4F'/%3E%3Cpath d='M18 18a9 9 0 0 1 18 0Z' fill='%23D8432C'/%3E%3Cpath d='M4.5 18a4.5 4.5 0 0 1 9 0ZM22.5 18a4.5 4.5 0 0 1 9 0Z' fill='%23FBF0D9'/%3E%3C/svg%3E",
+ "sets": {
+  "street": "street_it",
+  "market": "market_it",
+  "livingroom": "livingroom_it",
+  "kitchen": "kitchen_it"
+ },
+ "signs": {
+  "ШОКОЛАД": "CIOCCOLATO",
+  "МЁД": "MIELE",
+  "САХАР": "ZUCCHERO",
+  "СОЛЬ": "SALE",
+  "МОЛОКО": "LATTE",
+  "КЕФИР": "YOGURT",
+  "МЕНЮ": "MENÙ",
+  "СЧЁТ": "IL CONTO",
+  "540 р.": "12,40 €",
+  "ТЕТРАДЬ": "QUADERNO",
+  "НОВОСТИ": "NOTIZIE",
+  "СОЧИ": "PISA",
+  "БИЛЕТ": "BIGLIETTO",
+  "ПАСПОРТ": "PASSAPORTO",
+  "МЫЛО": "SAPONE",
+  "МАГАЗИН": "NEGOZIO",
+  "ШКОЛА": "SCUOLA",
+  "БОЛЬНИЦА": "OSPEDALE",
+  "АВТОБУС": "AUTOBUS",
+  "А": "B",
+  "МЕТРО": "METRO",
+  "ТАКСИ": "TAXI",
+  "НЕ ПЕТЬ!": "NON CANTARE!",
+  "чай": "tè",
+  "кофе": "caffè",
+  "блины": "torta",
+  "борщ": "zuppa",
+  "Кота не кормить!": "Non date da mangiare al gatto!",
+  "ЧАЙ": "TÈ",
+  "КОФЕ": "CAFFÈ",
+  "ГРЕЧКА": "PASTA",
+  "РИС": "RISO",
+  "Рыбы": "Pesce",
+  "нет!": "finito!",
+  "А Б В Г Д": "A B C D E",
+  "кот": "gatto",
+  "рыба": "pesce",
+  "ПН": "LU",
+  "Ш Б": "E F",
+  "М Н К": "T O Z",
+  "Ы М Б Ш": "L P E D",
+  "Б Ы Н К М": "P E C F D",
+  "к о т и к": "m i c i o",
+  "р ы б а": "p e s c e",
+  "РЫБНАЯ": "PESCE",
+  "ВЫХОД": "USCITA",
+  "КИОСК": "EDICOLA",
+  "КОТ?": "GATTO?",
+  "ОСТАНОВКА": "FERMATA",
+  "ВОКЗАЛ": "STAZIONE",
+  "КАССА": "BIGLIETTI",
+  "ПУТЬ": "BINARIO",
+  "ОВОЩИ": "VERDURA",
+  "ФРУКТЫ": "FRUTTA",
+  "РЫНОК": "MERCATO",
+  "хр": "z",
+  "ОТКРЫТО": "APERTO",
+  "ЗАКРЫТО": "CHIUSO",
+  "90 ": "1,20",
+  "150 ": "1,50",
+  "200 ": "4,50",
+  "250 ": "5,00",
+  "₽": "€"
+ },
+ "about": "<p>The cartoons, stories and voices were made with AI: the drawings are code, the words were written by Claude with help from real sentences by people on <a href=\"https://tatoeba.org\" target=\"_blank\" rel=\"noopener\">Tatoeba</a> (CC BY 2.0), and the voices are synthetic (<a href=\"https://huggingface.co/Supertone/supertonic-3\" target=\"_blank\" rel=\"noopener\">Supertonic</a>). Word order by frequency in film subtitles (OpenSubtitles, via FrequencyWords, CC BY-SA 4.0).</p><p style=\"margin-top:8px\">Progress is kept only on this phone.</p>",
+ "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 512 512\"><rect width=\"512\" height=\"512\" fill=\"#1C5138\"/><rect x=\"66\" y=\"126\" width=\"380\" height=\"250\" rx=\"46\" fill=\"#FBF0D9\" stroke=\"#1B2138\" stroke-width=\"22\" transform=\"rotate(-5 256 251)\"/><path d=\"M190 366v78l72-74z\" fill=\"#FBF0D9\" stroke=\"#1B2138\" stroke-width=\"22\" stroke-linejoin=\"round\"/><path d=\"M188 352h84v24h-84z\" fill=\"#FBF0D9\" transform=\"rotate(-5 256 251)\"/><g transform=\"rotate(-5 256 251)\" fill=\"#2F7D4F\"><path d=\"M170 176h42v154h-42zM240 176h110v36h-34v118h-42V212h-34z\"/></g></svg>",
+ "translit": false,
+ "cover": {
+  "set": "piazza",
+  "time": "day",
+  "cast": {
+   "giulia": "L",
+   "marco": "R"
+  },
+  "props": [],
+  "say": [
+   {
+    "do": [
+     "mood giulia smug",
+     "mood marco happy",
+     "gest marco wave"
+    ],
+    "wait": 1
+   }
+  ]
+ },
+ "props": {
+  "coin": "onecoin"
+ }
+}

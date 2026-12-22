@@ -1,0 +1,3795 @@
+{
+ "n": 4,
+ "blocks": [
+  {
+   "words": [
+    {
+     "id": "mattina",
+     "clip": {
+      "set": "balcony",
+      "time": "morning",
+      "cast": {
+       "marco": "R"
+      },
+      "props": [],
+      "say": [
+       {
+        "do": [
+         "hold marco guitar",
+         "mood marco happy",
+         "fx notes marco",
+         "sfx music"
+        ],
+        "wait": 1.3
+       },
+       {
+        "who": "giulia",
+        "t": "Marco! Di mattina no!",
+        "en": "Marco! Not in the morning!",
+        "do": [
+         "enter giulia L",
+         "mood giulia angry",
+         "gest giulia hips",
+         "look giulia marco"
+        ]
+       },
+       {
+        "who": "marco",
+        "t": "Di notte no, di mattina no…",
+        "en": "Not at night, not in the morning…",
+        "do": [
+         "mood marco sad",
+         "look marco down"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Non lavoro bene la mattina.",
+       "I don't work well in the mornings."
+      ],
+      [
+       "Pasta, di mattina?",
+       "Pasta, in the morning?"
+      ],
+      [
+       "Questa mattina c'è il mercato.",
+       "The market's on this morning."
+      ]
+     ]
+    },
+    {
+     "id": "cinque",
+     "clip": {
+      "set": "station",
+      "time": "day",
+      "cast": {
+       "giulia": "R",
+       "marco": "L"
+      },
+      "props": [
+       "a=suitcase@CL*.7",
+       "c=suitcase@CR*.7",
+       "m=suitcase@C*.7",
+       "d=suitcase@CL*.6 on:a",
+       "e=suitcase@CR*.6 on:c"
+      ],
+      "say": [
+       {
+        "do": [
+         "mood marco surprised",
+         "mood giulia neutral",
+         "look marco m"
+        ],
+        "wait": 0.9
+       },
+       {
+        "who": "marco",
+        "t": "Cinque? Per un giorno?",
+        "en": "Five? For one day?",
+        "do": [
+         "gest marco point"
+        ]
+       },
+       {
+        "who": "giulia",
+        "t": "Una è di Otello.",
+        "en": "One is Otello's.",
+        "do": [
+         "mood giulia smug",
+         "gest giulia shrug"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Solo cinque minuti!",
+       "Just five minutes!"
+      ],
+      [
+       "Sono già le cinque?",
+       "Is it five already?"
+      ],
+      [
+       "Costa cinque euro.",
+       "It costs five euros."
+      ]
+     ]
+    },
+    {
+     "id": "ora",
+     "clip": {
+      "set": "livingroom",
+      "time": "day",
+      "cast": {
+       "marco": "R",
+       "giulia": "L"
+      },
+      "props": [
+       "sacco=trashbin@CL*.9"
+      ],
+      "say": [
+       {
+        "who": "marco",
+        "t": "Sì, sì. Ora vado.",
+        "en": "Yeah, yeah. I'm going now.",
+        "do": [
+         "hold marco guitar",
+         "mood marco happy",
+         "fx notes marco",
+         "mood giulia angry",
+         "gest giulia point"
+        ]
+       },
+       {
+        "do": [
+         "time night",
+         "mood giulia sleepy",
+         "fx notes marco",
+         "look marco down"
+        ],
+        "wait": 1.2
+       },
+       {
+        "who": "giulia",
+        "t": "Ora!",
+        "en": "Now!",
+        "do": [
+         "mood giulia angry",
+         "jump marco",
+         "mood marco scared"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Che ora è?",
+       "What time is it?"
+      ],
+      [
+       "Posso parlare ora?",
+       "Can I talk now?"
+      ],
+      [
+       "Ora faccio un caffè.",
+       "I'm going to make a coffee now."
+      ]
+     ]
+    },
+    {
+     "id": "presto",
+     "clip": {
+      "set": "barcaffe",
+      "time": "morning",
+      "cast": {
+       "enzo": "L",
+       "rosa": "R"
+      },
+      "props": [
+       "t=table@C",
+       "o=clock:8:00@C on:t"
+      ],
+      "say": [
+       {
+        "do": [
+         "mood enzo sleepy",
+         "hold rosa wine",
+         "mood rosa happy",
+         "drink rosa"
+        ],
+        "wait": 1.0
+       },
+       {
+        "who": "enzo",
+        "t": "Rosa, è presto.",
+        "en": "Rosa, it's early.",
+        "do": [
+         "mood enzo surprised",
+         "look enzo o"
+        ]
+       },
+       {
+        "who": "rosa",
+        "t": "A Roma, sì.",
+        "en": "In Rome, yes.",
+        "do": [
+         "mood rosa smug",
+         "look rosa cam"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "È presto per un gelato.",
+       "It's early for an ice cream."
+      ],
+      [
+       "Vieni presto, per favore.",
+       "Come early, please."
+      ],
+      [
+       "Ciao, mamma. A presto!",
+       "Bye, Mum. See you soon!"
+      ]
+     ]
+    },
+    {
+     "id": "già",
+     "clip": {
+      "set": "park",
+      "time": "day",
+      "cast": {
+       "marco": "L",
+       "pietro": "R"
+      },
+      "props": [
+       "p=bench@C"
+      ],
+      "say": [
+       {
+        "do": [
+         "hold marco icecream",
+         "hold pietro icecream",
+         "mood marco happy",
+         "mood pietro neutral",
+         "look marco pietro",
+         "eat pietro"
+        ],
+        "wait": 1.7
+       },
+       {
+        "who": "marco",
+        "t": "Già?",
+        "en": "Already?",
+        "do": [
+         "mood marco surprised"
+        ]
+       },
+       {
+        "who": "pietro",
+        "t": "E quello?",
+        "en": "What about that one?",
+        "do": [
+         "gest pietro point",
+         "look pietro marco",
+         "mood pietro smug"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Sei già qui?",
+       "You're here already?"
+      ],
+      [
+       "C'è già il pane?",
+       "Is there any bread yet?"
+      ],
+      [
+       "Hai già freddo?",
+       "Are you cold already?"
+      ]
+     ]
+    }
+   ],
+   "ep": {
+    "title": {
+     "t": "Le cinque",
+     "en": "Five o'clock"
+    },
+    "set": "livingroom",
+    "time": "night",
+    "cast": {
+     "giulia": "L",
+     "marco": "OFFR"
+    },
+    "props": [
+     "nastro=tapeline@C",
+     "sv=clock:5:00@RR*1.1"
+    ],
+    "say": [
+     {
+      "do": [
+       "hold giulia pot",
+       "mood giulia smug",
+       "look giulia sv",
+       "sfx ring",
+       "cam sv mid"
+      ],
+      "wait": 1.3
+     },
+     {
+      "who": "giulia",
+      "t": "Marco! È mattina! Sono le cinque!",
+      "en": "Marco! It's morning! It's five o'clock!",
+      "do": [
+       "cam wide",
+       "mood giulia happy",
+       "sfx crash"
+      ]
+     },
+     {
+      "do": [
+       "look giulia right",
+       "mood giulia confused",
+       "fx question giulia"
+      ],
+      "wait": 1.1
+     },
+     {
+      "who": "marco",
+      "t": "Buongiorno!",
+      "en": "Good morning!",
+      "off": true
+     },
+     {
+      "cut": {
+       "set": "kitchen",
+       "time": "night",
+       "cast": {
+        "marco": "R"
+       },
+       "props": [
+        "tv=table@C",
+        "mk=moka@C*.8 on:tv"
+       ]
+      }
+     },
+     {
+      "do": [
+       "hold marco espresso",
+       "mood marco happy",
+       "fx notes marco",
+       "sfx music"
+      ],
+      "wait": 1.1
+     },
+     {
+      "who": "marco",
+      "t": "Già qui? Il caffè è pronto.",
+      "en": "Up already? Coffee's ready.",
+      "do": [
+       "enter giulia L",
+       "mood giulia surprised",
+       "look marco giulia"
+      ]
+     },
+     {
+      "who": "giulia",
+      "t": "Ma sai che ora è?",
+      "en": "Do you know what time it is?",
+      "do": [
+       "mood giulia angry"
+      ]
+     },
+     {
+      "who": "marco",
+      "t": "Le cinque. Io di mattina sto benissimo.",
+      "en": "Five. I'm at my best in the morning.",
+      "do": [
+       "mood marco happy",
+       "gest marco shrug",
+       "hold marco none",
+       "hold giulia espresso"
+      ]
+     },
+     {
+      "do": [
+       "cam giulia close",
+       "mood giulia smug",
+       "look giulia cam"
+      ],
+      "wait": 1.0
+     },
+     {
+      "who": "marco",
+      "t": "Perché? È presto?",
+      "en": "Why? Is it early?",
+      "do": [
+       "cam marco mid",
+       "mood marco smug"
+      ]
+     },
+     {
+      "who": "giulia",
+      "t": "Presto? No, no. Io alle cinque…",
+      "en": "Early? No, no. At five I'm always…",
+      "do": [
+       "cam giulia mid",
+       "mood giulia happy"
+      ],
+      "after": [
+       "mood giulia sleepy",
+       "sleep giulia"
+      ]
+     },
+     {
+      "do": [
+       "fx zzz giulia",
+       "cam wide",
+       "look marco giulia"
+      ],
+      "wait": 1.5
+     },
+     {
+      "who": "marco",
+      "t": "Alle cinque…?",
+      "en": "At five you're…?",
+      "do": [
+       "mood marco confused",
+       "cam marco mid"
+      ]
+     },
+     {
+      "do": [
+       "cam wide",
+       "fx zzz giulia",
+       "move marco CR",
+       "hold giulia none",
+       "hold marco espresso",
+       "drink marco",
+       "mood marco neutral",
+       "look marco cam"
+      ],
+      "wait": 2.0
+     }
+    ],
+    "ask": {
+     "q": "Chi dorme alle cinque?",
+     "en": "Who's asleep at five?",
+     "a": [
+      "Giulia",
+      "Giulia"
+     ],
+     "no": [
+      [
+       "Marco",
+       "Marco"
+      ],
+      [
+       "Nessuno",
+       "Nobody"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "words": [
+    {
+     "id": "freddo",
+     "clip": {
+      "set": "street",
+      "time": "day",
+      "cast": {
+       "rosa": "L",
+       "enzo": "R"
+      },
+      "props": [],
+      "say": [
+       {
+        "do": [
+         "shake enzo",
+         "mood enzo scared",
+         "hold rosa hat",
+         "mood rosa neutral"
+        ],
+        "wait": 1.0
+       },
+       {
+        "who": "rosa",
+        "t": "Hai freddo, Enzo.",
+        "en": "You're cold, Enzo.",
+        "do": [
+         "look rosa enzo"
+        ]
+       },
+       {
+        "who": "enzo",
+        "t": "Quello no.",
+        "en": "Not that thing.",
+        "do": [
+         "shake enzo",
+         "gest enzo phone",
+         "mood enzo angry"
+        ]
+       }
+      ],
+      "weather": "snow"
+     },
+     "more": [
+      [
+       "Il caffè è già freddo.",
+       "The coffee's cold already."
+      ],
+      [
+       "Oggi ho freddo anche a casa.",
+       "Today I'm cold even at home."
+      ],
+      [
+       "Oggi fa molto freddo.",
+       "It's very cold today."
+      ]
+     ]
+    },
+    {
+     "id": "finestra",
+     "clip": {
+      "set": "livingroom",
+      "time": "day",
+      "cast": {
+       "giulia": "L"
+      },
+      "props": [
+       "nastro=tapeline@C"
+      ],
+      "say": [
+       {
+        "do": [
+         "mood giulia surprised",
+         "enter marco C drop",
+         "sfx crash",
+         "mood marco happy",
+         "look giulia marco"
+        ],
+        "wait": 1.0
+       },
+       {
+        "who": "giulia",
+        "t": "Dalla finestra?",
+        "en": "Through the window?",
+        "do": [
+         "gest giulia hips",
+         "mood giulia angry"
+        ]
+       },
+       {
+        "who": "marco",
+        "t": "La porta è tua.",
+        "en": "The door is yours.",
+        "do": [
+         "move marco R",
+         "gest marco shrug",
+         "mood marco smug"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Nel mio ufficio non ci sono finestre.",
+       "There are no windows in my office."
+      ],
+      [
+       "Vedo il gatto dalla finestra.",
+       "I can see the cat from the window."
+      ],
+      [
+       "Metto i fiori alla finestra.",
+       "I'm putting the flowers in the window."
+      ]
+     ]
+    },
+    {
+     "id": "aprire",
+     "clip": {
+      "set": "barcaffe",
+      "time": "day",
+      "cast": {
+       "enzo": "L",
+       "pietro": "R"
+      },
+      "props": [
+       "sc=boxclosed@C*1.2"
+      ],
+      "say": [
+       {
+        "who": "enzo",
+        "t": "Apri, apri. È il caffè.",
+        "en": "Go on, open it. It's the coffee.",
+        "do": [
+         "mood enzo happy",
+         "gest enzo point"
+        ]
+       },
+       {
+        "do": [
+         "swap sc catin",
+         "sfx meow",
+         "look pietro sc",
+         "look enzo sc",
+         "mood enzo surprised"
+        ],
+        "wait": 0.9
+       },
+       {
+        "who": "pietro",
+        "t": "È un gatto.",
+        "en": "It's a cat.",
+        "do": [
+         "mood pietro neutral",
+         "look pietro cam"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Vai tu ad aprire?",
+       "Will you get the door?"
+      ],
+      [
+       "Apri, sono io!",
+       "Open up, it's me!"
+      ],
+      [
+       "Il bar apre alle cinque.",
+       "The bar opens at five."
+      ]
+     ]
+    },
+    {
+     "id": "chiudere",
+     "clip": {
+      "set": "street",
+      "time": "evening",
+      "cast": {
+       "enzo": "R"
+      },
+      "props": [],
+      "say": [
+       {
+        "do": [
+         "hold enzo openshop",
+         "mood enzo sleepy",
+         "enter marco L",
+         "mood marco happy"
+        ],
+        "wait": 0.9
+       },
+       {
+        "who": "marco",
+        "t": "Un caffè!",
+        "en": "A coffee!",
+        "do": [
+         "gest marco wave"
+        ]
+       },
+       {
+        "who": "enzo",
+        "t": "Chiudo.",
+        "en": "I'm closing.",
+        "do": [
+         "hold enzo closedshop",
+         "sfx click",
+         "mood enzo neutral"
+        ]
+       },
+       {
+        "who": "marco",
+        "t": "Un'acqua?",
+        "en": "A water?",
+        "do": [
+         "mood marco scared"
+        ],
+        "after": [
+         "no enzo"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Perché chiudi la porta?",
+       "Why are you closing the door?"
+      ],
+      [
+       "Oggi chiudo alle dieci.",
+       "I'm closing at ten today."
+      ],
+      [
+       "A che ora chiude il mercato?",
+       "What time does the market close?"
+      ]
+     ]
+    },
+    {
+     "id": "caldo",
+     "clip": {
+      "set": "kitchen",
+      "time": "day",
+      "cast": {
+       "rosa": "L",
+       "pietro": "R"
+      },
+      "props": [],
+      "say": [
+       {
+        "do": [
+         "hold pietro soupbowl",
+         "mood rosa happy",
+         "look rosa pietro",
+         "eat pietro"
+        ],
+        "wait": 1.9
+       },
+       {
+        "who": "pietro",
+        "t": "È caldo!",
+        "en": "It's hot!",
+        "do": [
+         "jump pietro",
+         "fx sweat pietro",
+         "mood pietro scared"
+        ]
+       },
+       {
+        "who": "rosa",
+        "t": "È buono.",
+        "en": "It's good.",
+        "do": [
+         "mood rosa angry",
+         "hold rosa soupbowl",
+         "gest rosa hips"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "A scuola ho sempre caldo.",
+       "I'm always hot at school."
+      ],
+      [
+       "Il latte è ancora caldo.",
+       "The milk's still warm."
+      ],
+      [
+       "Qui fa troppo caldo.",
+       "It's too hot in here."
+      ]
+     ]
+    }
+   ],
+   "ep": {
+    "title": {
+     "t": "Ho caldo",
+     "en": "I'm hot"
+    },
+    "set": "livingroom",
+    "time": "day",
+    "cast": {
+     "marco": "R",
+     "giulia": "L"
+    },
+    "props": [
+     "nastro=tapeline@C"
+    ],
+    "say": [
+     {
+      "who": "marco",
+      "t": "Che caldo, eh? Apro la finestra.",
+      "en": "Hot, isn't it? I'm opening the window.",
+      "do": [
+       "mood marco smug",
+       "mood giulia neutral",
+       "hold giulia cup",
+       "look giulia marco"
+      ]
+     },
+     {
+      "do": [
+       "cam wide",
+       "sfx whoosh",
+       "mood giulia surprised",
+       "prop n1=snowflake@CR*.5 drop",
+       "prop n2=snowflake@C*.35 drop",
+       "look giulia n2"
+      ],
+      "wait": 1.4
+     },
+     {
+      "do": [
+       "cam giulia close",
+       "hold giulia none",
+       "shake giulia",
+       "mood giulia thinking",
+       "look giulia marco"
+      ],
+      "wait": 1.2
+     },
+     {
+      "who": "giulia",
+      "t": "Eh sì. Ho un caldo…",
+      "en": "It sure is. I'm so hot…",
+      "do": [
+       "mood giulia smug",
+       "look giulia marco"
+      ]
+     },
+     {
+      "who": "marco",
+      "t": "Anch'io. Molto.",
+      "en": "Me too. Very.",
+      "do": [
+       "mood marco scared",
+       "shake marco"
+      ]
+     },
+     {
+      "who": "giulia",
+      "t": "Apro l'altra finestra?",
+      "en": "Shall I open the other window?",
+      "do": [
+       "mood giulia happy",
+       "cam giulia mid"
+      ]
+     },
+     {
+      "who": "marco",
+      "t": "Certo. Apri, apri.",
+      "en": "Sure. Go ahead, open it.",
+      "do": [
+       "mood marco scared",
+       "cam marco close"
+      ]
+     },
+     {
+      "do": [
+       "cam wide",
+       "sfx whoosh",
+       "prop n3=snowflake@CL*.6 drop",
+       "prop n4=snowflake@LL*.45 drop",
+       "prop n5=snowflake@RR*.6 drop",
+       "shake giulia",
+       "shake marco",
+       "mood giulia scared",
+       "mood marco scared"
+      ],
+      "wait": 1.3
+     },
+     {
+      "who": "marco",
+      "t": "Un gelato?",
+      "en": "Ice cream?",
+      "do": [
+       "hold marco icecream",
+       "mood marco smug",
+       "cam marco mid"
+      ]
+     },
+     {
+      "who": "giulia",
+      "t": "Due.",
+      "en": "Two.",
+      "do": [
+       "mood giulia smug",
+       "shake giulia",
+       "cam giulia close"
+      ]
+     },
+     {
+      "who": "gosha",
+      "t": "Chiudi! Ho freddo!",
+      "en": "Close it! I'm cold!",
+      "do": [
+       "enter gosha C hop",
+       "mood gosha angry",
+       "prop cap=hat@CL*.8 drop",
+       "shake gosha",
+       "cam wide"
+      ]
+     },
+     {
+      "do": [
+       "look giulia marco",
+       "look marco giulia"
+      ],
+      "wait": 1.1
+     },
+     {
+      "who": "giulia",
+      "t": "Va bene, chiudi. Solo per Otello.",
+      "en": "Fine, close it. Just for Otello.",
+      "do": [
+       "mood giulia neutral",
+       "cam giulia mid"
+      ]
+     },
+     {
+      "do": [
+       "cam wide",
+       "exit marco right",
+       "exit giulia left",
+       "sfx steps",
+       "mood gosha smug",
+       "look gosha cam"
+      ],
+      "wait": 1.2
+     }
+    ],
+    "weather": "snow",
+    "ask": {
+     "q": "Cosa vuole Otello?",
+     "en": "What does Otello want?",
+     "a": [
+      "Chiudere la finestra",
+      "To close the window"
+     ],
+     "no": [
+      [
+       "Aprire la finestra",
+       "To open the window"
+      ],
+      [
+       "Un gelato",
+       "An ice cream"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "words": [
+    {
+     "id": "mercato",
+     "clip": {
+      "set": "market",
+      "time": "day",
+      "cast": {
+       "rosa": "L",
+       "marco": "R"
+      },
+      "props": [],
+      "say": [
+       {
+        "who": "rosa",
+        "t": "Al mercato parlo io.",
+        "en": "At the market, I do the talking.",
+        "do": [
+         "hold marco basket",
+         "mood rosa neutral",
+         "gest rosa raise",
+         "mood marco happy"
+        ]
+       },
+       {
+        "who": "marco",
+        "t": "Ma io…",
+        "en": "But I…",
+        "do": [
+         "mood marco confused"
+        ]
+       },
+       {
+        "who": "rosa",
+        "t": "Zitto.",
+        "en": "Quiet.",
+        "do": [
+         "mood rosa angry"
+        ],
+        "after": [
+         "gest marco cover"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Vado al mercato. Vieni?",
+       "I'm off to the market. Coming?"
+      ],
+      [
+       "Oggi non c'è il mercato.",
+       "There's no market today."
+      ],
+      [
+       "Mi piace questo mercato.",
+       "I like this market."
+      ]
+     ]
+    },
+    {
+     "id": "comprare",
+     "clip": {
+      "set": "vicolo",
+      "time": "day",
+      "cast": {
+       "pietro": "L"
+      },
+      "props": [],
+      "say": [
+       {
+        "do": [
+         "hold pietro guitar",
+         "mood pietro neutral",
+         "enter marco R",
+         "mood marco happy",
+         "look marco pietro"
+        ],
+        "wait": 1.0
+       },
+       {
+        "who": "pietro",
+        "t": "Vuoi comprare questa?",
+        "en": "Do you want to buy this?",
+        "do": [
+         "look pietro marco"
+        ]
+       },
+       {
+        "who": "marco",
+        "t": "Ma è mia!",
+        "en": "But it's mine!",
+        "do": [
+         "mood marco surprised",
+         "gest marco chest"
+        ]
+       },
+       {
+        "who": "pietro",
+        "t": "Dieci euro.",
+        "en": "Ten euros.",
+        "do": [
+         "mood pietro neutral",
+         "look pietro cam"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Compri o non compri?",
+       "Are you buying or not?"
+      ],
+      [
+       "Perché compri sempre questo?",
+       "Why do you always buy this one?"
+      ],
+      [
+       "Ti compro un gelato, dai.",
+       "Come on, I'll buy you an ice cream."
+      ]
+     ]
+    },
+    {
+     "id": "costare",
+     "clip": {
+      "set": "piazza",
+      "time": "day",
+      "cast": {
+       "enzo": "L",
+       "marco": "R"
+      },
+      "props": [
+       "t=table@C",
+       "c=espresso@C*.6 on:t"
+      ],
+      "say": [
+       {
+        "who": "marco",
+        "t": "Un caffè costa dieci euro?",
+        "en": "A coffee costs ten euros?",
+        "do": [
+         "hold marco bill",
+         "mood marco surprised"
+        ]
+       },
+       {
+        "do": [
+         "prop r=radio@CL*.6",
+         "fx notes r",
+         "sfx music",
+         "look marco r"
+        ],
+        "wait": 1.0
+       },
+       {
+        "who": "enzo",
+        "t": "C'è la musica.",
+        "en": "There's music.",
+        "do": [
+         "mood enzo smug",
+         "gest enzo shrug"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Scusa, quanto costa?",
+       "Excuse me, how much is it?"
+      ],
+      [
+       "Questa stanza costa molto.",
+       "This room costs a lot."
+      ],
+      [
+       "Quanto costa quel fiore?",
+       "How much is that flower?"
+      ]
+     ]
+    },
+    {
+     "id": "soldo",
+     "clip": {
+      "set": "kitchen",
+      "time": "day",
+      "cast": {
+       "rosa": "L",
+       "marco": "R"
+      },
+      "props": [
+       "t=table@C",
+       "p=pot@C on:t"
+      ],
+      "say": [
+       {
+        "do": [
+         "sfx pop",
+         "prop s=banknotes@C*.9 on:p pop",
+         "look marco s",
+         "mood marco surprised",
+         "mood rosa neutral"
+        ],
+        "wait": 1.1
+       },
+       {
+        "who": "marco",
+        "t": "Rosa… questi sono soldi.",
+        "en": "Rosa… this is money.",
+        "do": [
+         "gest marco point"
+        ]
+       },
+       {
+        "who": "rosa",
+        "t": "È la pasta.",
+        "en": "It's the pasta.",
+        "do": [
+         "unprop s",
+         "sfx click",
+         "mood rosa angry",
+         "look rosa marco"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Senti, hai dei soldi?",
+       "Listen, have you got any money?"
+      ],
+      [
+       "Qui nessuno ha soldi.",
+       "Nobody here has any money."
+      ],
+      [
+       "Dammi i soldi, poi parlo.",
+       "Give me the money, then I'll talk."
+      ]
+     ]
+    },
+    {
+     "id": "troppo",
+     "clip": {
+      "set": "street",
+      "time": "day",
+      "cast": {
+       "rosa": "L",
+       "marco": "R"
+      },
+      "props": [
+       "b1=shoppingbag@CR*.8",
+       "b2=basket@RR*.9"
+      ],
+      "say": [
+       {
+        "who": "rosa",
+        "t": "È troppo?",
+        "en": "Is it too much?",
+        "do": [
+         "hold marco groceries",
+         "mood marco scared",
+         "fx sweat marco",
+         "shake marco",
+         "hold rosa watermelon"
+        ]
+       },
+       {
+        "who": "marco",
+        "t": "No, no…",
+        "en": "No, no…",
+        "do": [
+         "hold rosa none",
+         "hold marco watermelon",
+         "mood marco scared"
+        ],
+        "after": [
+         "fall marco",
+         "sfx crash",
+         "hold marco none",
+         "prop an=watermelon@C*.8 drop"
+        ]
+       },
+       {
+        "who": "rosa",
+        "t": "È troppo.",
+        "en": "It's too much.",
+        "do": [
+         "mood rosa neutral",
+         "look rosa cam"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Tu dormi troppo.",
+       "You sleep too much."
+      ],
+      [
+       "Dieci euro? È troppo.",
+       "Ten euros? That's too much."
+      ],
+      [
+       "Questo caffè è troppo caldo.",
+       "This coffee's too hot."
+      ]
+     ]
+    }
+   ],
+   "ep": {
+    "title": {
+     "t": "Troppo",
+     "en": "Too much"
+    },
+    "set": "market",
+    "time": "day",
+    "cast": {
+     "rosa": "C",
+     "prodavets": "R"
+    },
+    "props": [],
+    "say": [
+     {
+      "who": "rosa",
+      "t": "Due euro? Troppo.",
+      "en": "Two euros? Too much.",
+      "do": [
+       "hold rosa tomato",
+       "mood rosa angry",
+       "look rosa prodavets",
+       "mood prodavets happy"
+      ]
+     },
+     {
+      "do": [
+       "hold rosa cheese",
+       "no rosa",
+       "mood prodavets confused",
+       "cam rosa mid"
+      ],
+      "wait": 1.0
+     },
+     {
+      "who": "rosa",
+      "t": "Al mercato di Ostia costa la metà.",
+      "en": "At the market in Ostia it's half that.",
+      "do": [
+       "cam wide",
+       "gest rosa hips",
+       "look rosa prodavets"
+      ],
+      "after": [
+       "gest prodavets shrug",
+       "mood prodavets confused"
+      ]
+     },
+     {
+      "who": "giulia",
+      "t": "Un uovo, per favore.",
+      "en": "One egg, please.",
+      "do": [
+       "hold rosa none",
+       "enter giulia L",
+       "mood giulia neutral",
+       "look rosa giulia",
+       "think giulia egg"
+      ]
+     },
+     {
+      "who": "rosa",
+      "t": "Solo uno?",
+      "en": "Only one?",
+      "do": [
+       "mood rosa surprised"
+      ]
+     },
+     {
+      "who": "giulia",
+      "t": "Oggi non ho fame.",
+      "en": "I'm not hungry today.",
+      "do": [
+       "mood giulia smug",
+       "look giulia up"
+      ]
+     },
+     {
+      "who": "rosa",
+      "t": "Hai i soldi?",
+      "en": "Have you got the money?",
+      "do": [
+       "mood rosa neutral",
+       "look rosa giulia"
+      ]
+     },
+     {
+      "who": "giulia",
+      "t": "Certo!",
+      "en": "Of course!",
+      "do": [
+       "mood giulia scared"
+      ],
+      "after": [
+       "prop so=onecoin@CL*.45 drop",
+       "sfx coin"
+      ]
+     },
+     {
+      "do": [
+       "cam so close",
+       "look rosa so",
+       "look giulia so",
+       "look prodavets so"
+      ],
+      "wait": 1.5
+     },
+     {
+      "do": [
+       "cam rosa close",
+       "mood rosa sad",
+       "look rosa giulia"
+      ],
+      "wait": 1.2
+     },
+     {
+      "who": "rosa",
+      "t": "Oggi compro io.",
+      "en": "I'm buying today.",
+      "do": [
+       "cam wide",
+       "mood rosa neutral",
+       "hold rosa banknotes",
+       "look rosa prodavets"
+      ]
+     },
+     {
+      "do": [
+       "hold rosa none",
+       "sfx coin",
+       "mood giulia surprised",
+       "mood prodavets happy"
+      ],
+      "wait": 1.0
+     },
+     {
+      "who": "rosa",
+      "t": "Dieci euro per un uovo? È troppo!",
+      "en": "Ten euros for an egg? That's too much!",
+      "do": [
+       "hold rosa groceries",
+       "mood rosa angry",
+       "look rosa prodavets",
+       "cam rosa mid"
+      ]
+     },
+     {
+      "do": [
+       "cam wide",
+       "hold rosa none",
+       "hold giulia groceries",
+       "exit rosa right",
+       "mood prodavets confused"
+      ],
+      "wait": 1.3
+     },
+     {
+      "do": [
+       "cam giulia close",
+       "mood giulia sad",
+       "look giulia right"
+      ],
+      "wait": 1.6
+     }
+    ],
+    "weather": "snow",
+    "ask": {
+     "q": "Chi compra l'uovo?",
+     "en": "Who buys the egg?",
+     "a": [
+      "Rosa",
+      "Rosa"
+     ],
+     "no": [
+      [
+       "Giulia",
+       "Giulia"
+      ],
+      [
+       "Nessuno",
+       "Nobody"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "words": [
+    {
+     "id": "mi",
+     "clip": {
+      "set": "cinema",
+      "time": "day",
+      "cast": {
+       "giulia": "L",
+       "enzo": "R"
+      },
+      "props": [],
+      "say": [
+       {
+        "who": "enzo",
+        "t": "Pronto? Mi senti?",
+        "en": "Hello? Can you hear me?",
+        "do": [
+         "hold enzo phone",
+         "gest enzo phone",
+         "mood enzo happy",
+         "mood giulia neutral"
+        ]
+       },
+       {
+        "who": "giulia",
+        "t": "Ti sento, ti sento.",
+        "en": "I can hear you, I can hear you.",
+        "do": [
+         "mood giulia angry",
+         "look giulia enzo"
+        ],
+        "after": [
+         "mood enzo surprised"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Mi dici la verità?",
+       "Will you tell me the truth?"
+      ],
+      [
+       "Mi senti? Ho fame.",
+       "Can you hear me? I'm hungry."
+      ],
+      [
+       "Mi fai un caffè?",
+       "Will you make me a coffee?"
+      ]
+     ]
+    },
+    {
+     "id": "ti",
+     "clip": {
+      "set": "kitchen",
+      "time": "day",
+      "cast": {
+       "rosa": "L",
+       "pietro": "R"
+      },
+      "props": [
+       "t=table@C",
+       "k=cake@C on:t"
+      ],
+      "say": [
+       {
+        "do": [
+         "look rosa left",
+         "hold rosa spoon",
+         "move pietro CR",
+         "look pietro k",
+         "mood pietro smug",
+         "sfx steps"
+        ],
+        "wait": 1.2
+       },
+       {
+        "who": "rosa",
+        "t": "Ti vedo.",
+        "en": "I can see you.",
+        "do": [
+         "look rosa left",
+         "mood rosa neutral"
+        ]
+       },
+       {
+        "who": "pietro",
+        "t": "Non sono io.",
+        "en": "It's not me.",
+        "do": [
+         "mood pietro neutral",
+         "move pietro R"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Ti capisco.",
+       "I understand you."
+      ],
+      [
+       "Ti aspetto qui.",
+       "I'll wait for you here."
+      ],
+      [
+       "Ti do un consiglio.",
+       "Let me give you some advice."
+      ]
+     ]
+    },
+    {
+     "id": "piacere",
+     "clip": {
+      "set": "bathroom",
+      "time": "day",
+      "cast": {
+       "enzo": "L",
+       "pietro": "R"
+      },
+      "props": [
+       "sp=mirror@C*1.5"
+      ],
+      "say": [
+       {
+        "who": "enzo",
+        "t": "Mm. Mi piace. Mi piace molto.",
+        "en": "Mm. I like it. I like it a lot.",
+        "do": [
+         "look enzo sp",
+         "mood enzo love",
+         "gest enzo phone",
+         "fx sparkle enzo"
+        ]
+       },
+       {
+        "who": "pietro",
+        "t": "Cosa?",
+        "en": "What?",
+        "do": [
+         "mood pietro neutral",
+         "look pietro enzo"
+        ]
+       },
+       {
+        "who": "enzo",
+        "t": "Enzo.",
+        "en": "Enzo.",
+        "do": [
+         "mood enzo smug",
+         "look enzo cam"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "L'altro mi piace di più.",
+       "I like the other one better."
+      ],
+      [
+       "Al gatto non piace nessuno.",
+       "The cat doesn't like anybody."
+      ],
+      [
+       "Ti piacciono i miei fiori?",
+       "Do you like my flowers?"
+      ]
+     ]
+    },
+    {
+     "id": "bello",
+     "clip": {
+      "set": "balcony",
+      "time": "evening",
+      "cast": {
+       "giulia": "L",
+       "marco": "R"
+      },
+      "props": [],
+      "say": [
+       {
+        "who": "giulia",
+        "t": "Mm. Che bello.",
+        "en": "Mm. How beautiful.",
+        "do": [
+         "look giulia up",
+         "mood giulia love",
+         "look marco giulia"
+        ]
+       },
+       {
+        "who": "marco",
+        "t": "Grazie.",
+        "en": "Thank you.",
+        "do": [
+         "mood marco smug",
+         "gest marco chest"
+        ],
+        "after": [
+         "look giulia marco",
+         "mood giulia confused"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Hai una bella voce.",
+       "You have a beautiful voice."
+      ],
+      [
+       "Tua madre è molto bella.",
+       "Your mother is very beautiful."
+      ],
+      [
+       "Che belle scarpe!",
+       "What nice shoes!"
+      ]
+     ]
+    },
+    {
+     "id": "brutto",
+     "clip": {
+      "set": "park",
+      "time": "day",
+      "cast": {
+       "marco": "L",
+       "pietro": "R"
+      },
+      "props": [
+       "ps=snowman@C*1.5"
+      ],
+      "say": [
+       {
+        "do": [
+         "mood pietro smug",
+         "mood marco thinking",
+         "look marco ps"
+        ],
+        "wait": 0.8
+       },
+       {
+        "who": "marco",
+        "t": "È brutto, eh?",
+        "en": "It's ugly, isn't it?",
+        "do": [
+         "mood marco happy"
+        ]
+       },
+       {
+        "who": "pietro",
+        "t": "Sei tu.",
+        "en": "It's you.",
+        "do": [
+         "mood pietro neutral",
+         "look pietro marco"
+        ],
+        "after": [
+         "mood marco surprised"
+        ]
+       }
+      ],
+      "weather": "snow"
+     },
+     "more": [
+      [
+       "Di notte è più brutto.",
+       "It's uglier at night."
+      ],
+      [
+       "Il tuo amico è brutto.",
+       "Your friend is ugly."
+      ],
+      [
+       "Queste scarpe sono brutte.",
+       "These shoes are ugly."
+      ]
+     ]
+    }
+   ],
+   "ep": {
+    "title": {
+     "t": "Ti piace?",
+     "en": "Do you like it?"
+    },
+    "set": "livingroom",
+    "time": "day",
+    "cast": {
+     "marco": "R"
+    },
+    "props": [
+     "nastro=tapeline@C",
+     "t=table@C",
+     "q=picture@C*1.7 on:t",
+     "z=word:AMORE@C*.3 on:t",
+     "fa=face@C*.9 on:z"
+    ],
+    "say": [
+     {
+      "do": [
+       "sfx knock",
+       "mood marco smug",
+       "look marco fa",
+       "cam fa close"
+      ],
+      "wait": 1.6
+     },
+     {
+      "who": "giulia",
+      "t": "Cos'è?",
+      "en": "What's that?",
+      "do": [
+       "cam wide",
+       "enter giulia L",
+       "mood giulia surprised",
+       "look giulia fa",
+       "look marco giulia"
+      ]
+     },
+     {
+      "who": "marco",
+      "t": "È per la tua metà. Ti piace?",
+      "en": "It's for your half. Do you like it?",
+      "do": [
+       "mood marco happy"
+      ]
+     },
+     {
+      "do": [
+       "cam giulia close",
+       "mood giulia thinking",
+       "look giulia fa"
+      ],
+      "wait": 1.5
+     },
+     {
+      "who": "giulia",
+      "t": "Mi piace.",
+      "en": "I like it.",
+      "do": [
+       "cam giulia close",
+       "mood giulia smug",
+       "look giulia marco"
+      ]
+     },
+     {
+      "who": "marco",
+      "t": "Ti piace? Quello?",
+      "en": "You like it? That?",
+      "do": [
+       "mood marco confused",
+       "cam marco mid"
+      ]
+     },
+     {
+      "who": "giulia",
+      "t": "Molto. È bello.",
+      "en": "A lot. It's beautiful.",
+      "do": [
+       "mood giulia love",
+       "look giulia fa",
+       "cam wide"
+      ]
+     },
+     {
+      "who": "marco",
+      "t": "Ma no, dai. È brutto!",
+      "en": "Oh, come on. It's ugly!",
+      "do": [
+       "mood marco angry",
+       "gest marco point",
+       "cam marco mid"
+      ]
+     },
+     {
+      "who": "giulia",
+      "t": "Shh. Ti sente.",
+      "en": "Shh. He can hear you.",
+      "do": [
+       "mood giulia angry",
+       "cam giulia close"
+      ]
+     },
+     {
+      "do": [
+       "cam fa close"
+      ],
+      "wait": 1.0
+     },
+     {
+      "cut": {
+       "set": "livingroom",
+       "time": "evening",
+       "cast": {
+        "giulia": "L",
+        "marco": "R"
+       },
+       "props": [
+        "nastro=tapeline@LL",
+        "div=sofa@C*1.1",
+        "q2=picture@C*1.7 on:div",
+        "z2=word:AMORE@C*.3 on:div",
+        "fb=face@C*.9 on:z2"
+       ]
+      }
+     },
+     {
+      "do": [
+       "sfx knock",
+       "mood giulia smug",
+       "mood marco sad",
+       "look giulia fb",
+       "look marco fb"
+      ],
+      "wait": 0.9
+     },
+     {
+      "who": "giulia",
+      "t": "Qui ti vede bene. Anche di notte.",
+      "en": "He can see you nicely from here. At night too.",
+      "do": [
+       "mood giulia love",
+       "look giulia marco",
+       "cam wide"
+      ]
+     },
+     {
+      "do": [
+       "cam wide",
+       "exit giulia left",
+       "time night",
+       "mood marco scared",
+       "look marco fb"
+      ],
+      "wait": 1.6
+     },
+     {
+      "do": [
+       "cam fb close"
+      ],
+      "wait": 1.5
+     },
+     {
+      "do": [
+       "cam marco close",
+       "look marco cam"
+      ],
+      "wait": 1.0
+     }
+    ],
+    "ask": {
+     "q": "Cosa dice Giulia?",
+     "en": "What does Giulia say?",
+     "a": [
+      "È bello.",
+      "It's beautiful."
+     ],
+     "no": [
+      [
+       "È brutto.",
+       "It's ugly."
+      ],
+      [
+       "Non mi piace.",
+       "I don't like it."
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "words": [
+    {
+     "id": "fare",
+     "clip": {
+      "set": "kitchen",
+      "time": "day",
+      "cast": {
+       "marco": "R"
+      },
+      "props": [
+       "f=fire@C*1.1"
+      ],
+      "say": [
+       {
+        "do": [
+         "mood marco scared",
+         "fx sweat marco",
+         "enter giulia L",
+         "mood giulia surprised",
+         "look giulia f"
+        ],
+        "wait": 1.0
+       },
+       {
+        "who": "giulia",
+        "t": "Che fai?",
+        "en": "What are you doing?",
+        "do": [
+         "mood giulia angry"
+        ]
+       },
+       {
+        "who": "marco",
+        "t": "Un caffè.",
+        "en": "A coffee.",
+        "do": [
+         "mood marco happy",
+         "hold marco cup",
+         "look marco cam"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Che fai oggi?",
+       "What are you doing today?"
+      ],
+      [
+       "Siediti, faccio il caffè.",
+       "Sit down, I'll make the coffee."
+      ],
+      [
+       "Fai come vuoi, amore.",
+       "Do as you like, love."
+      ]
+     ]
+    },
+    {
+     "id": "dare",
+     "clip": {
+      "set": "vicolo",
+      "time": "day",
+      "cast": {
+       "marco": "R",
+       "pietro": "L"
+      },
+      "props": [],
+      "say": [
+       {
+        "who": "marco",
+        "t": "Mi dai due euro?",
+        "en": "Can you give me two euros?",
+        "do": [
+         "mood marco sad",
+         "hold pietro notebook"
+        ]
+       },
+       {
+        "who": "pietro",
+        "t": "Ti do due euro, mi dai tre euro.",
+        "en": "I give you two euros, you give me three.",
+        "do": [
+         "hold pietro eurocoin",
+         "mood pietro neutral",
+         "look pietro marco"
+        ]
+       },
+       {
+        "do": [
+         "hold pietro none",
+         "hold marco eurocoin",
+         "sfx coin",
+         "mood marco confused",
+         "look marco cam"
+        ],
+        "wait": 0.9
+       }
+      ]
+     },
+     "more": [
+      [
+       "Mi dai un minuto?",
+       "Can you give me a minute?"
+      ],
+      [
+       "Non ti do niente.",
+       "I'm not giving you anything."
+      ],
+      [
+       "Dammi le scarpe, per favore.",
+       "Give me the shoes, please."
+      ]
+     ]
+    },
+    {
+     "id": "consiglio",
+     "clip": {
+      "set": "busstopset",
+      "time": "day",
+      "cast": {
+       "enzo": "L",
+       "giulia": "R"
+      },
+      "props": [],
+      "say": [
+       {
+        "who": "enzo",
+        "t": "Vuoi un consiglio?",
+        "en": "Do you want some advice?",
+        "do": [
+         "mood enzo smug",
+         "look enzo giulia"
+        ]
+       },
+       {
+        "who": "giulia",
+        "t": "No.",
+        "en": "No.",
+        "do": [
+         "mood giulia neutral",
+         "look giulia cam"
+        ]
+       },
+       {
+        "who": "enzo",
+        "t": "Il mio consiglio è questo…",
+        "en": "My advice is this…",
+        "do": [
+         "gest enzo raise",
+         "mood enzo happy"
+        ],
+        "after": [
+         "mood giulia sleepy"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Il mio consiglio è sempre quello.",
+       "My advice is always the same."
+      ],
+      [
+       "Grazie per il consiglio.",
+       "Thanks for the advice."
+      ],
+      [
+       "Mamma, mi dai un consiglio?",
+       "Mum, can you give me some advice?"
+      ]
+     ]
+    },
+    {
+     "id": "donna",
+     "clip": {
+      "set": "stairwell",
+      "time": "day",
+      "cast": {
+       "marco": "R"
+      },
+      "props": [],
+      "say": [
+       {
+        "do": [
+         "hold marco letter",
+         "mood marco love",
+         "fx hearts marco",
+         "enter giulia L",
+         "look marco down"
+        ],
+        "wait": 1.0
+       },
+       {
+        "who": "giulia",
+        "t": "È di una donna?",
+        "en": "Is it from a woman?",
+        "do": [
+         "think giulia woman,question",
+         "mood giulia smug"
+        ]
+       },
+       {
+        "who": "marco",
+        "t": "Sì. Mia madre.",
+        "en": "Yes. My mother.",
+        "do": [
+         "mood marco happy",
+         "look marco giulia"
+        ],
+        "after": [
+         "mood giulia neutral"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "C'è una donna alla porta.",
+       "There's a woman at the door."
+      ],
+      [
+       "Conosco una donna di Napoli.",
+       "I know a woman from Naples."
+      ],
+      [
+       "Quella donna è il mio capo.",
+       "That woman is my boss."
+      ]
+     ]
+    },
+    {
+     "id": "fiore",
+     "clip": {
+      "set": "balcony",
+      "time": "day",
+      "cast": {
+       "rosa": "L",
+       "marco": "R"
+      },
+      "props": [
+       "v=vase@C*.9",
+       "fi=flower@C*.8 on:v"
+      ],
+      "say": [
+       {
+        "do": [
+         "look rosa left",
+         "mood marco happy",
+         "look marco fi"
+        ],
+        "wait": 0.9
+       },
+       {
+        "do": [
+         "unprop fi",
+         "hold marco flower",
+         "sfx pop"
+        ],
+        "wait": 0.7
+       },
+       {
+        "who": "marco",
+        "t": "Rosa! Un fiore!",
+        "en": "Rosa! A flower!",
+        "do": [
+         "mood marco love"
+        ]
+       },
+       {
+        "who": "rosa",
+        "t": "Il mio.",
+        "en": "Mine.",
+        "do": [
+         "look rosa v",
+         "mood rosa angry"
+        ],
+        "after": [
+         "mood marco scared"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Che bel fiore!",
+       "What a lovely flower!"
+      ],
+      [
+       "È un fiore vero?",
+       "Is that a real flower?"
+      ],
+      [
+       "Metti i fiori sotto la finestra.",
+       "Put the flowers under the window."
+      ]
+     ]
+    }
+   ],
+   "ep": {
+    "title": {
+     "t": "Un consiglio",
+     "en": "A piece of advice"
+    },
+    "set": "barcaffe",
+    "time": "day",
+    "cast": {
+     "enzo": "L",
+     "marco": "R"
+    },
+    "props": [
+     "t=table@C",
+     "vf=flowers@C*1.1 on:t"
+    ],
+    "say": [
+     {
+      "who": "enzo",
+      "t": "Ti do un consiglio.",
+      "en": "Let me give you some advice.",
+      "do": [
+       "mood enzo smug",
+       "look enzo marco",
+       "mood marco neutral"
+      ]
+     },
+     {
+      "who": "marco",
+      "t": "Un altro?",
+      "en": "Another one?",
+      "do": [
+       "mood marco scared"
+      ]
+     },
+     {
+      "who": "enzo",
+      "t": "Cosa vuoi da Giulia?",
+      "en": "What do you want from Giulia?",
+      "do": [
+       "gest enzo hips"
+      ]
+     },
+     {
+      "who": "marco",
+      "t": "Il bagno.",
+      "en": "The bathroom.",
+      "do": [
+       "mood marco sad",
+       "cam marco close"
+      ]
+     },
+     {
+      "who": "enzo",
+      "t": "Tu dai un fiore a una donna, e…",
+      "en": "You give a woman a flower, and…",
+      "do": [
+       "cam wide",
+       "hold enzo flower",
+       "mood enzo love"
+      ]
+     },
+     {
+      "who": "marco",
+      "t": "E…?",
+      "en": "And…?",
+      "do": [
+       "mood marco thinking",
+       "cam marco mid"
+      ]
+     },
+     {
+      "who": "enzo",
+      "t": "E lei fa tutto. Tutto!",
+      "en": "And she'll do anything. Anything!",
+      "do": [
+       "mood enzo smug",
+       "cam enzo close"
+      ],
+      "after": [
+       "hold enzo none",
+       "hold marco flower",
+       "cam wide",
+       "exit enzo left"
+      ]
+     },
+     {
+      "do": [
+       "cam wide",
+       "sfx ding",
+       "enter giulia L",
+       "mood giulia neutral",
+       "mood marco happy",
+       "look marco giulia"
+      ],
+      "wait": 1.3
+     },
+     {
+      "who": "giulia",
+      "t": "Un fiore? Ma che… Etciù!",
+      "en": "A flower? What the… Achoo!",
+      "do": [
+       "mood giulia surprised"
+      ],
+      "after": [
+       "shake giulia",
+       "fx splash giulia",
+       "sfx crash",
+       "jump marco",
+       "mood marco surprised",
+       "mood giulia angry"
+      ]
+     },
+     {
+      "do": [
+       "exit giulia left",
+       "cam wide",
+       "sfx door"
+      ],
+      "wait": 1.2
+     },
+     {
+      "do": [
+       "cam marco close",
+       "look marco down",
+       "mood marco thinking"
+      ],
+      "wait": 1.3
+     },
+     {
+      "do": [
+       "cam vf mid",
+       "look marco vf"
+      ],
+      "wait": 1.0
+     },
+     {
+      "who": "marco",
+      "t": "Enzo. Mi dai tutti i fiori?",
+      "en": "Enzo. Can I have all the flowers?",
+      "do": [
+       "cam marco close",
+       "mood marco smug",
+       "look marco cam"
+      ]
+     }
+    ],
+    "ask": {
+     "q": "Cosa vuole Marco da Giulia?",
+     "en": "What does Marco want from Giulia?",
+     "a": [
+      "Il bagno",
+      "The bathroom"
+     ],
+     "no": [
+      [
+       "Un consiglio",
+       "Some advice"
+      ],
+      [
+       "Un fiore",
+       "A flower"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "words": [
+    {
+     "id": "scarpa",
+     "clip": {
+      "set": "stairwell",
+      "time": "day",
+      "cast": {
+       "rosa": "L"
+      },
+      "props": [],
+      "say": [
+       {
+        "do": [
+         "hold rosa broom",
+         "mood rosa neutral",
+         "enter enzo R",
+         "prop o1=footprints@C*.7",
+         "sfx steps",
+         "mood enzo happy"
+        ],
+        "wait": 1.2
+       },
+       {
+        "who": "rosa",
+        "t": "Le scarpe!",
+        "en": "The shoes!",
+        "do": [
+         "mood rosa angry",
+         "look rosa o1"
+        ]
+       },
+       {
+        "who": "enzo",
+        "t": "Belle, eh?",
+        "en": "Nice, aren't they?",
+        "do": [
+         "mood enzo smug",
+         "look enzo down"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Aspetta, mi metto le scarpe.",
+       "Wait, I'm putting my shoes on."
+      ],
+      [
+       "Che scarpe strane!",
+       "What strange shoes!"
+      ],
+      [
+       "Vai al bar senza scarpe?",
+       "You're going to the bar with no shoes on?"
+      ]
+     ]
+    },
+    {
+     "id": "mettere",
+     "clip": {
+      "set": "livingroom",
+      "time": "day",
+      "cast": {
+       "marco": "R",
+       "giulia": "L"
+      },
+      "props": [],
+      "say": [
+       {
+        "who": "marco",
+        "t": "Dove metto questo?",
+        "en": "Where do I put this?",
+        "do": [
+         "hold marco box",
+         "mood marco scared",
+         "fx sweat marco",
+         "shake marco"
+        ]
+       },
+       {
+        "who": "giulia",
+        "t": "Lì. No… lì.",
+        "en": "There. No… there.",
+        "do": [
+         "gest giulia point",
+         "mood giulia thinking"
+        ]
+       },
+       {
+        "do": [
+         "move marco CR",
+         "shake marco",
+         "fall marco",
+         "sfx crash",
+         "mood giulia surprised"
+        ],
+        "wait": 1.3
+       }
+      ]
+     },
+     "more": [
+      [
+       "Dove metto i fiori?",
+       "Where do I put the flowers?"
+      ],
+      [
+       "Metti tutto in bagno.",
+       "Put everything in the bathroom."
+      ],
+      [
+       "Ti metti le scarpe, amore?",
+       "Will you put your shoes on, love?"
+      ]
+     ]
+    },
+    {
+     "id": "prendere",
+     "clip": {
+      "set": "train_inside",
+      "time": "day",
+      "cast": {
+       "rosa": "L",
+       "marco": "R"
+      },
+      "props": [],
+      "say": [
+       {
+        "who": "rosa",
+        "t": "Prendi, prendi.",
+        "en": "Have some, have some.",
+        "do": [
+         "hold rosa cake",
+         "mood rosa happy",
+         "look rosa marco"
+        ]
+       },
+       {
+        "who": "marco",
+        "t": "Grazie!",
+        "en": "Thank you!",
+        "do": [
+         "hold rosa none",
+         "hold marco cake",
+         "mood marco love"
+        ]
+       },
+       {
+        "who": "rosa",
+        "t": "…Non tutto.",
+        "en": "…Not all of it.",
+        "do": [
+         "mood rosa angry",
+         "look rosa cam"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Prendi il vino, per favore.",
+       "Get the wine, please."
+      ],
+      [
+       "Un minuto, prendo le chiavi.",
+       "One minute, I'll get the keys."
+      ],
+      [
+       "Prendi i soldi e vai al bar.",
+       "Take the money and go to the bar."
+      ]
+     ]
+    },
+    {
+     "id": "sotto",
+     "clip": {
+      "set": "kitchen",
+      "time": "day",
+      "cast": {
+       "giulia": "L",
+       "marco": "R"
+      },
+      "props": [
+       "g=catunder@C*1.4"
+      ],
+      "say": [
+       {
+        "who": "marco",
+        "t": "Dov'è il mio pane?",
+        "en": "Where's my bread?",
+        "do": [
+         "hold marco cleanplate",
+         "mood marco confused",
+         "look marco up",
+         "mood giulia neutral"
+        ]
+       },
+       {
+        "who": "giulia",
+        "t": "Lì sotto.",
+        "en": "Under there.",
+        "do": [
+         "look giulia g",
+         "mood giulia smug"
+        ],
+        "after": [
+         "look marco g",
+         "mood marco sad",
+         "cam g mid",
+         "sfx meow"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "È sotto il letto.",
+       "It's under the bed."
+      ],
+      [
+       "Sento una voce lì sotto.",
+       "I can hear a voice under there."
+      ],
+      [
+       "Ti aspetto sotto, al bar.",
+       "I'll wait for you downstairs, at the bar."
+      ]
+     ]
+    },
+    {
+     "id": "sopra",
+     "clip": {
+      "set": "bedroom",
+      "time": "night",
+      "cast": {
+       "giulia": "L",
+       "marco": "R"
+      },
+      "props": [],
+      "say": [
+       {
+        "do": [
+         "sfx boing",
+         "shake giulia",
+         "look giulia up",
+         "look marco up",
+         "mood giulia angry",
+         "mood marco sleepy"
+        ],
+        "wait": 1.1
+       },
+       {
+        "who": "giulia",
+        "t": "Chi c'è di sopra?",
+        "en": "Who's up there?",
+        "do": [
+         "look giulia up",
+         "gest giulia raise"
+        ]
+       },
+       {
+        "who": "marco",
+        "t": "Un bambino.",
+        "en": "A little boy.",
+        "do": [
+         "look marco giulia"
+        ],
+        "after": [
+         "sfx crash",
+         "prop k1=stone@C*.35 drop",
+         "shake giulia",
+         "shake marco",
+         "mood marco surprised"
+        ]
+       },
+       {
+        "who": "marco",
+        "t": "…O dieci.",
+        "en": "…Or ten.",
+        "do": [
+         "look marco up",
+         "mood marco scared"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Il vino è lì sopra.",
+       "The wine's up there."
+      ],
+      [
+       "Cosa c'è sopra la porta?",
+       "What's that over the door?"
+      ],
+      [
+       "Sopra il bar c'è casa mia.",
+       "My place is above the bar."
+      ]
+     ]
+    }
+   ],
+   "ep": {
+    "title": {
+     "t": "Le mie scarpe",
+     "en": "My shoes"
+    },
+    "set": "bedroom",
+    "time": "day",
+    "cast": {
+     "giulia": "L"
+    },
+    "props": [
+     "let=bed@CL*1.4",
+     "rs=shoes@CR*.55",
+     "lam=lamp@RR*1.3",
+     "sne=sneakers@RR*.6 on:lam"
+    ],
+    "say": [
+     {
+      "do": [
+       "hold giulia book",
+       "mood giulia neutral",
+       "look giulia down"
+      ],
+      "wait": 0.8
+     },
+     {
+      "who": "marco",
+      "t": "Dove sono le mie scarpe buone?",
+      "en": "Where are my good shoes?",
+      "do": [
+       "enter marco R",
+       "mood marco angry"
+      ]
+     },
+     {
+      "who": "giulia",
+      "t": "Che scarpe?",
+      "en": "What shoes?",
+      "do": [
+       "mood giulia neutral",
+       "look giulia cam",
+       "cam giulia close"
+      ]
+     },
+     {
+      "who": "marco",
+      "t": "Sotto il letto non ci sono.",
+      "en": "They're not under the bed.",
+      "do": [
+       "cam wide",
+       "look marco let",
+       "move marco C"
+      ]
+     },
+     {
+      "do": [
+       "cam giulia close",
+       "mood giulia smug",
+       "look giulia up"
+      ],
+      "wait": 1.3
+     },
+     {
+      "do": [
+       "cam sne close"
+      ],
+      "wait": 1.2
+     },
+     {
+      "who": "marco",
+      "t": "Chi mette le scarpe lì sopra?",
+      "en": "Who puts shoes up there?",
+      "do": [
+       "cam wide",
+       "mood marco surprised",
+       "look marco sne"
+      ]
+     },
+     {
+      "who": "giulia",
+      "t": "Otello.",
+      "en": "Otello.",
+      "do": [
+       "gest giulia shrug",
+       "mood giulia smug"
+      ]
+     },
+     {
+      "do": [
+       "cam wide",
+       "enter boris R",
+       "unprop sne",
+       "hold boris sneakers",
+       "sfx meow",
+       "mood boris smug"
+      ],
+      "wait": 1.3
+     },
+     {
+      "who": "boris",
+      "t": "Mio.",
+      "en": "Mine.",
+      "do": [
+       "cam boris close",
+       "look boris cam"
+      ]
+     },
+     {
+      "who": "giulia",
+      "t": "Prendi le scarpe, dai.",
+      "en": "Go on, take the shoes.",
+      "do": [
+       "mood giulia scared",
+       "cam wide",
+       "look giulia boris"
+      ]
+     },
+     {
+      "who": "marco",
+      "t": "Vai tu.",
+      "en": "You go.",
+      "do": [
+       "mood marco scared",
+       "look marco giulia"
+      ]
+     },
+     {
+      "do": [
+       "cam boris close",
+       "mood boris angry",
+       "look boris marco"
+      ],
+      "wait": 1.3
+     },
+     {
+      "who": "marco",
+      "t": "Va bene. Mi metto queste.",
+      "en": "Fine. I'm wearing these.",
+      "do": [
+       "cam wide",
+       "unprop rs",
+       "hold marco shoes",
+       "mood marco smug"
+      ]
+     },
+     {
+      "who": "giulia",
+      "t": "Ma sono mie!",
+      "en": "But those are mine!",
+      "do": [
+       "mood giulia surprised",
+       "cam giulia close"
+      ],
+      "after": [
+       "cam wide",
+       "exit marco left"
+      ]
+     },
+     {
+      "do": [
+       "cam wide",
+       "look giulia boris",
+       "look boris cam",
+       "mood boris smug"
+      ],
+      "wait": 1.6
+     }
+    ],
+    "ask": {
+     "q": "Chi ha le scarpe di Marco?",
+     "en": "Who has Marco's shoes?",
+     "a": [
+      "Il gatto",
+      "The cat"
+     ],
+     "no": [
+      [
+       "Otello",
+       "Otello"
+      ],
+      [
+       "Giulia",
+       "Giulia"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "words": [
+    {
+     "id": "mamma",
+     "clip": {
+      "set": "vicolo",
+      "time": "day",
+      "cast": {
+       "enzo": "L",
+       "pietro": "R"
+      },
+      "props": [],
+      "say": [
+       {
+        "who": "enzo",
+        "t": "Sì, mamma. Mangio, mamma.",
+        "en": "Yes, Mum. I'm eating, Mum.",
+        "do": [
+         "hold enzo phone",
+         "gest enzo phone",
+         "mood enzo scared",
+         "look enzo down"
+        ]
+       },
+       {
+        "who": "pietro",
+        "t": "Anche la mia.",
+        "en": "Mine too.",
+        "do": [
+         "mood pietro neutral",
+         "look pietro enzo"
+        ],
+        "after": [
+         "nod pietro"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Come sta la mamma?",
+       "How's your mum?"
+      ],
+      [
+       "La mia mamma sa tutto.",
+       "My mum knows everything."
+      ],
+      [
+       "Questa canzone è per la mamma.",
+       "This song is for Mum."
+      ]
+     ]
+    },
+    {
+     "id": "capo",
+     "clip": {
+      "set": "barcaffe",
+      "time": "day",
+      "cast": {
+       "enzo": "C",
+       "pietro": "R"
+      },
+      "props": [],
+      "say": [
+       {
+        "who": "enzo",
+        "t": "Qui il capo sono io.",
+        "en": "I'm the boss here.",
+        "do": [
+         "mood enzo smug",
+         "gest enzo chest",
+         "look enzo pietro"
+        ]
+       },
+       {
+        "who": "rosa",
+        "t": "Enzo! Il caffè!",
+        "en": "Enzo! My coffee!",
+        "do": [
+         "enter rosa L",
+         "mood rosa angry"
+        ]
+       },
+       {
+        "who": "enzo",
+        "t": "Sì, Rosa.",
+        "en": "Yes, Rosa.",
+        "do": [
+         "jump enzo",
+         "mood enzo scared",
+         "hold enzo espresso"
+        ],
+        "after": [
+         "look pietro cam"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Oggi il capo non c'è.",
+       "The boss isn't in today."
+      ],
+      [
+       "Credo di sì, capo.",
+       "I think so, boss."
+      ],
+      [
+       "Io sto bene senza capo.",
+       "I'm fine without a boss."
+      ]
+     ]
+    },
+    {
+     "id": "importante",
+     "clip": {
+      "set": "stairwell",
+      "time": "night",
+      "cast": {
+       "rosa": "L"
+      },
+      "props": [],
+      "say": [
+       {
+        "do": [
+         "sfx knock",
+         "hold rosa pot",
+         "mood rosa neutral",
+         "enter marco R",
+         "mood marco sleepy"
+        ],
+        "wait": 1.1
+       },
+       {
+        "who": "rosa",
+        "t": "È importante.",
+        "en": "It's important.",
+        "do": [
+         "look rosa marco"
+        ]
+       },
+       {
+        "who": "marco",
+        "t": "Dimmi.",
+        "en": "Tell me.",
+        "do": [
+         "mood marco scared"
+        ]
+       },
+       {
+        "who": "rosa",
+        "t": "Hai fame?",
+        "en": "Are you hungry?",
+        "do": [
+         "mood rosa happy"
+        ],
+        "after": [
+         "mood marco sleepy"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "È una regola importante.",
+       "It's an important rule."
+      ],
+      [
+       "Perché è importante?",
+       "Why is it important?"
+      ],
+      [
+       "L'amore è importante. Il caffè, di più.",
+       "Love is important. Coffee, more so."
+      ]
+     ]
+    },
+    {
+     "id": "contento",
+     "clip": {
+      "set": "piazza",
+      "time": "day",
+      "cast": {
+       "giulia": "L",
+       "marco": "R"
+      },
+      "props": [],
+      "say": [
+       {
+        "who": "giulia",
+        "t": "Vedi? Vedi?",
+        "en": "See? See?",
+        "do": [
+         "weather rain",
+         "sfx splash",
+         "mood giulia happy",
+         "gest giulia raise",
+         "mood marco sad"
+        ]
+       },
+       {
+        "who": "marco",
+        "t": "Sei contenta?",
+        "en": "Are you happy now?",
+        "do": [
+         "look marco giulia"
+        ]
+       },
+       {
+        "who": "giulia",
+        "t": "Molto.",
+        "en": "Very.",
+        "do": [
+         "mood giulia love",
+         "fx sparkle giulia"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Sono molto contenta.",
+       "I'm very happy."
+      ],
+      [
+       "Non sei contenta?",
+       "Aren't you pleased?"
+      ],
+      [
+       "Il capo non è contento.",
+       "The boss isn't pleased."
+      ]
+     ]
+    },
+    {
+     "id": "bar",
+     "clip": {
+      "set": "park",
+      "time": "day",
+      "cast": {
+       "rosa": "L",
+       "enzo": "R"
+      },
+      "props": [
+       "t=table@CR",
+       "mk=moka@CR*.8 on:t"
+      ],
+      "say": [
+       {
+        "who": "rosa",
+        "t": "Oggi niente bar?",
+        "en": "No bar today?",
+        "do": [
+         "mood rosa happy",
+         "mood enzo smug"
+        ]
+       },
+       {
+        "who": "enzo",
+        "t": "Questo è un bar.",
+        "en": "This is a bar.",
+        "do": [
+         "hold enzo espresso",
+         "gest enzo shrug"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Il bar è lì, a sinistra.",
+       "The bar's there, on the left."
+      ],
+      [
+       "Sei ancora al bar?",
+       "Are you still at the bar?"
+      ],
+      [
+       "Prendo un caffè al bar, poi vado.",
+       "I'll have a coffee at the bar, then I'll go."
+      ]
+     ]
+    }
+   ],
+   "ep": {
+    "title": {
+     "t": "Pronto, mamma?",
+     "en": "Hello, Mum?"
+    },
+    "set": "barcaffe",
+    "time": "day",
+    "cast": {
+     "giulia": "L",
+     "enzo": "R"
+    },
+    "props": [
+     "t=table@CL",
+     "br=croissant@CL*.7 on:t"
+    ],
+    "say": [
+     {
+      "who": "giulia",
+      "t": "Sì, mamma. È un lavoro importante.",
+      "en": "Yes, Mum. It's an important job.",
+      "do": [
+       "hold giulia phone",
+       "gest giulia phone",
+       "mood giulia smug",
+       "look giulia left",
+       "look enzo down"
+      ]
+     },
+     {
+      "who": "enzo",
+      "t": "Due caffè!",
+      "en": "Two coffees!",
+      "do": [
+       "gest enzo raise",
+       "mood enzo happy",
+       "cam wide"
+      ],
+      "after": [
+       "mood giulia scared"
+      ]
+     },
+     {
+      "who": "giulia",
+      "t": "Al bar? No, no. In ufficio.",
+      "en": "At the bar? No, no. At the office.",
+      "do": [
+       "cam giulia close",
+       "mood giulia scared"
+      ]
+     },
+     {
+      "who": "giulia",
+      "t": "Quello? È… il capo.",
+      "en": "Him? That's… the boss.",
+      "do": [
+       "mood giulia thinking",
+       "look giulia enzo",
+       "cam wide",
+       "hold enzo cup"
+      ]
+     },
+     {
+      "do": [
+       "cam wide",
+       "jump enzo",
+       "sfx crash",
+       "hold enzo none",
+       "fx anger enzo",
+       "mood enzo angry"
+      ],
+      "wait": 1.3
+     },
+     {
+      "who": "giulia",
+      "t": "Certo che è contento. Molto contento.",
+      "en": "Of course he's pleased. Very pleased.",
+      "do": [
+       "cam giulia mid",
+       "mood giulia happy",
+       "look giulia cam"
+      ]
+     },
+     {
+      "who": "enzo",
+      "t": "Con chi parli?",
+      "en": "Who are you talking to?",
+      "do": [
+       "move enzo CR",
+       "mood enzo smug",
+       "cam wide"
+      ]
+     },
+     {
+      "do": [
+       "unprop br",
+       "hold giulia croissant",
+       "mood giulia scared",
+       "cam giulia close"
+      ],
+      "wait": 1.0
+     },
+     {
+      "who": "giulia",
+      "t": "Con mia mamma. Zitto.",
+      "en": "My mum. Quiet.",
+      "do": [
+       "mood giulia angry",
+       "cam giulia close"
+      ]
+     },
+     {
+      "who": "enzo",
+      "t": "Ah, la mamma! Ciao, mamma!",
+      "en": "Ah, Mum! Hi, Mum!",
+      "do": [
+       "mood enzo love",
+       "gest enzo wave",
+       "cam enzo mid"
+      ]
+     },
+     {
+      "do": [
+       "cam giulia close",
+       "hold giulia phone",
+       "gest giulia phone",
+       "mood giulia scared",
+       "look giulia cam"
+      ],
+      "wait": 1.3
+     },
+     {
+      "who": "giulia",
+      "t": "Vedi, mamma? È contento.",
+      "en": "See, Mum? He's pleased.",
+      "do": [
+       "cam giulia close",
+       "mood giulia happy"
+      ],
+      "after": [
+       "mood giulia sad"
+      ]
+     }
+    ],
+    "ask": {
+     "q": "Dov'è Giulia?",
+     "en": "Where's Giulia?",
+     "a": [
+      "Al bar",
+      "At the bar"
+     ],
+     "no": [
+      [
+       "In ufficio",
+       "At the office"
+      ],
+      [
+       "Dalla mamma",
+       "At her mum's"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "words": [
+    {
+     "id": "canzone",
+     "clip": {
+      "set": "busstopset",
+      "time": "day",
+      "cast": {
+       "rosa": "L",
+       "enzo": "R"
+      },
+      "props": [],
+      "say": [
+       {
+        "do": [
+         "fx notes enzo",
+         "sfx music",
+         "mood rosa love",
+         "dance rosa"
+        ],
+        "wait": 1.2
+       },
+       {
+        "who": "rosa",
+        "t": "Che bella canzone!",
+        "en": "What a lovely song!",
+        "do": [
+         "mood rosa happy",
+         "fx notes enzo"
+        ]
+       },
+       {
+        "who": "enzo",
+        "t": "Pronto?",
+        "en": "Hello?",
+        "do": [
+         "hold enzo phone",
+         "gest enzo phone",
+         "sfx click",
+         "mood enzo neutral"
+        ],
+        "after": [
+         "mood rosa angry",
+         "look rosa cam"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Conosci questa canzone?",
+       "Do you know this song?"
+      ],
+      [
+       "No, quella canzone no!",
+       "No, not that song!"
+      ],
+      [
+       "Questa canzone è per te.",
+       "This song is for you."
+      ]
+     ]
+    },
+    {
+     "id": "amore",
+     "clip": {
+      "set": "vicolo",
+      "time": "day",
+      "cast": {
+       "rosa": "L",
+       "enzo": "R"
+      },
+      "props": [],
+      "say": [
+       {
+        "who": "rosa",
+        "t": "Amore! Vieni qui!",
+        "en": "Darling! Come here!",
+        "do": [
+         "mood rosa love",
+         "gest rosa wave"
+        ]
+       },
+       {
+        "who": "enzo",
+        "t": "Io?",
+        "en": "Me?",
+        "do": [
+         "mood enzo love",
+         "gest enzo chest"
+        ]
+       },
+       {
+        "who": "rosa",
+        "t": "Il gatto.",
+        "en": "The cat.",
+        "do": [
+         "enter boris C",
+         "mood boris smug",
+         "mood rosa neutral"
+        ],
+        "after": [
+         "mood enzo sad"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Ciao, amore mio.",
+       "Hi, my love."
+      ],
+      [
+       "Non è amore, è fame.",
+       "It's not love, it's hunger."
+      ],
+      [
+       "Amore, dove sono le chiavi?",
+       "Darling, where are the keys?"
+      ]
+     ]
+    },
+    {
+     "id": "poi",
+     "clip": {
+      "set": "barcaffe",
+      "time": "day",
+      "cast": {
+       "rosa": "L",
+       "enzo": "R"
+      },
+      "props": [],
+      "say": [
+       {
+        "who": "rosa",
+        "t": "…e lei apre la porta.",
+        "en": "…and she opens the door.",
+        "do": [
+         "hold rosa cup",
+         "mood rosa smug",
+         "mood enzo surprised"
+        ]
+       },
+       {
+        "who": "enzo",
+        "t": "E poi?",
+        "en": "And then?",
+        "do": [
+         "jump enzo",
+         "mood enzo scared"
+        ]
+       },
+       {
+        "who": "rosa",
+        "t": "Poi un altro caffè.",
+        "en": "Then another coffee.",
+        "do": [
+         "mood rosa neutral",
+         "look rosa cam"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "E poi che faccio?",
+       "And then what do I do?"
+      ],
+      [
+       "Prendo un caffè, poi vengo.",
+       "I'll have a coffee, then I'll come."
+      ],
+      [
+       "Poi ti dico tutto.",
+       "I'll tell you everything later."
+      ]
+     ]
+    },
+    {
+     "id": "senza",
+     "clip": {
+      "set": "restaurant",
+      "time": "evening",
+      "cast": {
+       "giulia": "L",
+       "enzo": "R"
+      },
+      "props": [],
+      "say": [
+       {
+        "who": "giulia",
+        "t": "Senza latte, senza uova, senza pane.",
+        "en": "Without milk, without eggs, without bread.",
+        "do": [
+         "mood giulia neutral",
+         "gest giulia raise"
+        ]
+       },
+       {
+        "do": [
+         "hold enzo cleanplate",
+         "sfx ding",
+         "mood enzo smug"
+        ],
+        "wait": 0.8
+       },
+       {
+        "who": "enzo",
+        "t": "Senza tutto.",
+        "en": "Without everything.",
+        "do": [
+         "look enzo cam"
+        ],
+        "after": [
+         "mood giulia confused"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Un caffè senza latte, per favore.",
+       "A coffee without milk, please."
+      ],
+      [
+       "Senza di te non mangio.",
+       "I don't eat without you."
+      ],
+      [
+       "Sono senza soldi.",
+       "I'm out of money."
+      ]
+     ]
+    },
+    {
+     "id": "te",
+     "clip": {
+      "set": "kitchen",
+      "time": "day",
+      "cast": {
+       "giulia": "L",
+       "marco": "R"
+      },
+      "props": [],
+      "say": [
+       {
+        "who": "giulia",
+        "t": "È per te.",
+        "en": "It's for you.",
+        "do": [
+         "hold giulia gift",
+         "mood giulia happy"
+        ],
+        "after": [
+         "hold giulia none",
+         "hold marco gift",
+         "mood marco love"
+        ]
+       },
+       {
+        "do": [
+         "hold marco broom",
+         "sfx pop",
+         "mood marco surprised"
+        ],
+        "wait": 1.0
+       },
+       {
+        "who": "marco",
+        "t": "…Che bella.",
+        "en": "…How lovely.",
+        "do": [
+         "mood marco sad",
+         "look marco cam",
+         "mood giulia smug"
+        ]
+       }
+      ]
+     },
+     "more": [
+      [
+       "Voglio venire con te.",
+       "I want to come with you."
+      ],
+      [
+       "C'è una lettera per te.",
+       "There's a letter for you."
+      ],
+      [
+       "Io sto bene, e te?",
+       "I'm fine, and you?"
+      ]
+     ]
+    }
+   ],
+   "ep": {
+    "title": {
+     "t": "Ciao, amore",
+     "en": "Ciao, amore"
+    },
+    "set": "balcony",
+    "time": "evening",
+    "cast": {
+     "marco": "R"
+    },
+    "props": [],
+    "say": [
+     {
+      "who": "marco",
+      "t": "Ciao, amore…",
+      "en": "Bye, my love…",
+      "do": [
+       "hold marco guitar",
+       "mood marco love",
+       "fx notes marco",
+       "sfx music",
+       "cam marco mid"
+      ]
+     },
+     {
+      "do": [
+       "cam marco close",
+       "mood marco thinking",
+       "look marco up"
+      ],
+      "wait": 1.6
+     },
+     {
+      "who": "marco",
+      "t": "Ciao, amore…",
+      "en": "Bye, my love…",
+      "do": [
+       "mood marco sad",
+       "fx notes marco",
+       "cam wide"
+      ]
+     },
+     {
+      "who": "giulia",
+      "t": "E poi?",
+      "en": "And then?",
+      "do": [
+       "enter giulia L",
+       "hold giulia cup",
+       "mood giulia neutral",
+       "look giulia marco"
+      ]
+     },
+     {
+      "who": "marco",
+      "t": "Poi niente.",
+      "en": "Then nothing.",
+      "do": [
+       "mood marco sad",
+       "look marco down"
+      ]
+     },
+     {
+      "who": "giulia",
+      "t": "È tutta qui, la canzone?",
+      "en": "That's it? That's the whole song?",
+      "do": [
+       "mood giulia confused",
+       "cam giulia mid"
+      ]
+     },
+     {
+      "who": "marco",
+      "t": "È una canzone d'amore. Aspetto l'altra metà.",
+      "en": "It's a love song. I'm waiting for the other half.",
+      "do": [
+       "mood marco smug",
+       "look marco up",
+       "cam marco mid"
+      ]
+     },
+     {
+      "who": "giulia",
+      "t": "Ciao, amore, vado senza te.",
+      "en": "Bye, my love, I'm going without you.",
+      "do": [
+       "cam wide",
+       "mood giulia neutral",
+       "look giulia left"
+      ],
+      "after": [
+       "drink giulia"
+      ]
+     },
+     {
+      "do": [
+       "cam marco close",
+       "mood marco surprised",
+       "look marco giulia"
+      ],
+      "wait": 1.7
+     },
+     {
+      "who": "marco",
+      "t": "Non mi piace.",
+      "en": "I don't like it.",
+      "do": [
+       "cam marco close",
+       "mood marco angry",
+       "look marco left"
+      ]
+     },
+     {
+      "do": [
+       "cam wide",
+       "mood giulia smug",
+       "exit giulia left"
+      ],
+      "wait": 1.1
+     },
+     {
+      "do": [
+       "time night",
+       "mood marco thinking",
+       "look marco down",
+       "cam marco mid",
+       "fx notes marco"
+      ],
+      "wait": 1.3
+     },
+     {
+      "who": "gosha",
+      "t": "Vado senza te! Senza te!",
+      "en": "I'm going without you! Without you!",
+      "do": [
+       "enter gosha C hop",
+       "mood gosha love",
+       "fx notes gosha",
+       "cam wide"
+      ]
+     },
+     {
+      "do": [
+       "cam marco close",
+       "mood marco angry",
+       "look marco cam",
+       "fx notes marco"
+      ],
+      "wait": 1.5
+     }
+    ],
+    "ask": {
+     "q": "Ciao, amore… e poi?",
+     "en": "Bye, my love… and then?",
+     "a": [
+      "Vado senza te.",
+      "I'm going without you."
+     ],
+     "no": [
+      [
+       "Vengo con te.",
+       "I'm coming with you."
+      ],
+      [
+       "Resto a casa.",
+       "I'm staying home."
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

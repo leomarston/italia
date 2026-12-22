@@ -1,0 +1,95 @@
+{
+ "narrator": {
+  "voice": 0
+ },
+ "cast": {
+  "giulia": {
+   "name": "Giulia",
+   "voice": 3,
+   "speed": 1.05,
+   "pitch": 0,
+   "who": "29, Aldo's niece. Pencil in her hair, a rule for everything. Has lost her office job and tells nobody.",
+   "traits": "Must be right, even about the weather. Writes rules and lists and sticks them on things. Cannot say 'ho sbagliato': she changes the rule instead. When she is caught she gets busier and more elegant. Dry, fast, precise; warm only by accident."
+  },
+  "marco": {
+   "name": "Marco",
+   "voice": 8,
+   "speed": 1.0,
+   "pitch": 0,
+   "who": "31, musician with one unfinished song. Came about a room to rent and rang the wrong bell. He is Marco, just not Marco Ferri.",
+   "traits": "Says yes before he has heard the question. Lies badly: the scarf goes up over his mouth every single time. Cheerful at five in the morning. Tries to confess and is always interrupted, and is always a little relieved."
+  },
+  "rosa": {
+   "name": "Rosa",
+   "voice": 4,
+   "speed": 0.92,
+   "pitch": -2,
+   "who": "78, the neighbour across the landing. Hides Aldo in her flat.",
+   "traits": "Listens at doors and denies it ('Io? Io non sento niente'). Uses food as a weapon: whoever eats, talks. Cheats at cards. Never says what she feels; she calls the price too high and pays it. Short sentences."
+  },
+  "enzo": {
+   "name": "Enzo",
+   "voice": 7,
+   "speed": 1.0,
+   "pitch": 0,
+   "who": "50, owns the bar downstairs. Takes the bets on who will leave first.",
+   "traits": "Vain about his hair, which is not all his. Knows everything about everyone, swears he says nothing, and says it. Gives advice nobody asked for, with full confidence; it is always wrong and sometimes works anyway."
+  },
+  "pietro": {
+   "name": "Pietro",
+   "voice": 1,
+   "speed": 1.0,
+   "pitch": 2,
+   "who": "10, lives upstairs. Sells information, paid in ice cream.",
+   "traits": "A tiny, deadpan businessman. Works for every side at once and keeps accounts in a notebook. The price always goes up. Has a conscience, finds it inconvenient. Never smiles when he wins."
+  },
+  "gosha": {
+   "name": "Otello",
+   "voice": 2,
+   "speed": 1.05,
+   "pitch": 3,
+   "who": "Aldo's parrot, comes with the flat.",
+   "traits": "Repeats what he has heard at the worst possible moment, in the voice of the person who least wants it. Has never told a lie, sadly. Loves Giulia, tolerates Marco, hates the cat."
+  },
+  "boris": {
+   "name": "Baffo",
+   "voice": 6,
+   "speed": 0.9,
+   "pitch": -3,
+   "forms": [
+    "baffi"
+   ],
+   "who": "Rosa's fat cat.",
+   "traits": "Thinks that everything belongs to him. He has one word, 'Mio', which sounds a lot like a miao. Always sitting on the thing that people are looking for. Exceptions: day 24, block 4 ('Miao') and day 30, block 4 ('Tuo')."
+  },
+  "ded": {
+   "name": "Aldo",
+   "voice": 9,
+   "speed": 0.95,
+   "pitch": -1,
+   "who": "80, Giulia's uncle with the big white beard and the flat cap. Officially far away. Really across the landing, at Rosa's.",
+   "traits": "Impatient, proud, homesick for a flat eight steps away. Cannot stay indoors, sneaks back at night for his coffee pot. Believes a newspaper in front of his face makes him invisible. Says 'non sono Aldo' when people greet him."
+  },
+  "dima": {
+   "name": "Marco Ferri",
+   "voice": 5,
+   "speed": 1.08,
+   "pitch": 1,
+   "who": "33, the right Marco. Orange hoodie, two different shoes, always on the phone. Son of an old friend of Aldo's.",
+   "traits": "Friendly, quick, sees only square metres. Calls people by the wrong name with great warmth. Wants to sell the flat and has already measured it. Not a villain: nobody has ever told him no and stayed in the room."
+  }
+ },
+ "names": [
+  "Roma",
+  "Italia",
+  "Napoli",
+  "Milano",
+  "Sicilia",
+  "Neri",
+  "Rossi",
+  "Paola",
+  "Vespa",
+  "Ostia",
+  "Capri"
+ ]
+}

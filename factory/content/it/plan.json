@@ -1,0 +1,5518 @@
+{
+ "lang": "it",
+ "title": "Trenta giorni",
+ "logline": "Uncle Aldo has vanished and left a letter: his flat in Rome goes to Giulia and Marco if they can stand each other for thirty days, with his parrot. The man who rang the bell is called Marco, but he is the wrong one; and the uncle is not far away at all, he is eight steps across the landing, on trial for thirty days himself.",
+ "grammar": [
+  {
+   "day": 1,
+   "focus": "The first talk: io sono, tu sei",
+   "allowed": [
+    "present tense, io / tu / lui, of essere, avere, volere, sapere, restare: sono, sei, è, ho, hai, ha, voglio, vuoi, vuole, so, sai, sa, resto, resti, resta",
+    "non + verb; questions only by tone: Sei Marco?",
+    "il, la, l', un, una; questo / questa; mio, mia, tuo, tua",
+    "set phrases: chi è?, che cos'è?, dov'è?, non lo so"
+   ]
+  },
+  {
+   "day": 2,
+   "focus": "What everybody does, and c'è",
+   "allowed": [
+    "present tense, io / tu / lui, of every verb taught",
+    "c'è, ci sono; non c'è",
+    "set phrases: come stai?, sto bene, aspetta!, scusi, ecco",
+    "a, in, per without article or as fixed chunks: a casa, in bagno, in ufficio, al bar",
+    "non … niente"
+   ]
+  },
+  {
+   "day": 3,
+   "focus": "Can I? And plurals",
+   "allowed": [
+    "posso / puoi / può + infinitive; vuoi + infinitive",
+    "plural of nouns and of questo / quello: le uova, questi, quelle",
+    "non … nessuno",
+    "commands to one friend: vieni, siediti, mangia, senti, dimmi",
+    "da + place or person: da Napoli, da me"
+   ]
+  },
+  {
+   "day": 4,
+   "focus": "I like it",
+   "allowed": [
+    "mi piace, ti piace; mi / ti before any verb: ti do, mi vedi",
+    "fare and dare; fa freddo, ho freddo, ho caldo",
+    "prepositions with the article: del, della, al, alla, dal, nel, sul, sotto il",
+    "sono le cinque, è l'una",
+    "vorrei as a set phrase"
+   ]
+  },
+  {
+   "day": 5,
+   "focus": "We, you, they",
+   "allowed": [
+    "present tense, noi / voi / loro, of all verbs",
+    "possessives with agreement: nostro, nostra, i miei, le tue",
+    "se + present, … present",
+    "reflexives in the singular: mi chiamo, ti siedi",
+    "participles only as adjectives: è rotto, sono stanco"
+   ]
+  },
+  {
+   "day": 6,
+   "focus": "Must, and him / her / it",
+   "allowed": [
+    "dovere + infinitive",
+    "lo, la, li, le before the verb; behind the infinitive and the command: prenderlo, guardala",
+    "stare + place, present for the near future: stasera esco, torno tardi",
+    "me, te, lui, lei after prepositions: per me, con te"
+   ]
+  },
+  {
+   "day": 7,
+   "focus": "What happened",
+   "allowed": [
+    "passato prossimo of all verbs taught: ho fatto, ho detto, ho visto, hai mangiato",
+    "with essere: è successo, sono andato / andata, è stato, è morto",
+    "ci and ne: ci vado, ne voglio due",
+    "si + verb for people in general: si dice, si porta"
+   ]
+  },
+  {
+   "day": 8,
+   "focus": "Yesterday, and a polite Lei",
+   "allowed": [
+    "passato prossimo with all persons and agreement: siamo arrivati, sono uscite",
+    "Lei + the lui / lei form: Lei è…, vuole un caffè?",
+    "iniziare a, provare a, riuscire a + infinitive",
+    "gli / le = to him / to her"
+   ]
+  },
+  {
+   "day": 9,
+   "focus": "It's raining right now",
+   "allowed": [
+    "stare + -ando / -endo: sta piovendo, cosa stai facendo?",
+    "comparisons: più … di, meno … di, meglio, peggio",
+    "mentre + present",
+    "secondo me, forse, magari"
+   ]
+  },
+  {
+   "day": 10,
+   "focus": "Don't!",
+   "allowed": [
+    "non + infinitive as a command: non parlare, non aprire",
+    "andiamo!, vediamo!, facciamo",
+    "per + infinitive, prima di + infinitive, senza + infinitive",
+    "passato prossimo with lo / la / li / le: l'ho visto, le ho prese"
+   ]
+  },
+  {
+   "day": 11,
+   "focus": "Best and worst",
+   "allowed": [
+    "il più …, il migliore, il più bello di tutti",
+    "bisogna + infinitive",
+    "commands to several people: votate, sentite, guardate",
+    "quale, quanti, quante"
+   ]
+  },
+  {
+   "day": 12,
+   "focus": "How it used to be",
+   "allowed": [
+    "imperfetto of all verbs: ero, avevo, facevo, volevo, giocava, c'era",
+    "quando ero piccola…",
+    "da + time with the present: sono qui da dodici giorni"
+   ]
+  },
+  {
+   "day": 13,
+   "focus": "I knew, I found out",
+   "allowed": [
+    "imperfetto and passato prossimo side by side: dormivo quando è arrivato",
+    "me lo, te lo, ce lo, glielo in short sentences: te lo dico dopo, glielo dai tu",
+    "perché non mi hai detto niente?"
+   ]
+  },
+  {
+   "day": 14,
+   "focus": "The one who, the thing that",
+   "allowed": [
+    "relative che and dove: l'uomo che hai visto, il posto dove…",
+    "quello che = what: non è quello che pensi",
+    "verbs + di / a + infinitive: smettere di, continuare a, cercare di",
+    "mi dispiace, mi manca, mi serve"
+   ]
+  },
+  {
+   "day": 15,
+   "focus": "What will happen",
+   "allowed": [
+    "future of all verbs: sarò, avrai, farà, verrà, arriverà, vedremo",
+    "quando + future: quando arriverà…",
+    "se + present or future, … future"
+   ]
+  },
+  {
+   "day": 16,
+   "focus": "Polite people",
+   "allowed": [
+    "polite commands: scusi, senta, dica, guardi, venga, entri, si sieda",
+    "future for guesses: sarà Enzo, avrà trent'anni",
+    "Suo / Sua with Lei"
+   ]
+  },
+  {
+   "day": 17,
+   "focus": "To whom, with whom",
+   "allowed": [
+    "cui after a preposition: a cui, con cui, di cui, in cui",
+    "all double pronouns: me ne, te la, gliene",
+    "ne with quantities: ne ho visti tre"
+   ]
+  },
+  {
+   "day": 18,
+   "focus": "About to",
+   "allowed": [
+    "stare per + infinitive: sto per morire",
+    "-issimo: benissimo, stanchissimo",
+    "anche se + indicative",
+    "appena + passato prossimo"
+   ]
+  },
+  {
+   "day": 19,
+   "focus": "I would",
+   "allowed": [
+    "conditional: vorrei, potrei, dovresti, sarebbe, mi piacerebbe, farei",
+    "potresti…? as a polite request",
+    "come + adjective in exclamations: com'è bello, che bella"
+   ]
+  },
+  {
+   "day": 20,
+   "focus": "I hope that it is",
+   "allowed": [
+    "subjunctive only after spero che, penso che, credo che, sembra che, voglio che: sia, abbia, venga, faccia, dica, possa, vada",
+    "magari!; spero di + infinitive"
+   ]
+  },
+  {
+   "day": 21,
+   "focus": "Must have, could have",
+   "allowed": [
+    "conditional in all persons",
+    "imperfetto for reproach: potevi dirmelo, dovevi chiamare",
+    "si impersonal in all tenses: si è visto",
+    "chi = the person who: chi ha mangiato l'uovo…"
+   ]
+  },
+  {
+   "day": 22,
+   "focus": "I had said so",
+   "allowed": [
+    "trapassato: avevo detto, era già partito",
+    "subjunctive after non so se, prima che, senza che, as fixed phrases",
+    "ciò che, tutto quello che"
+   ]
+  },
+  {
+   "day": 23,
+   "focus": "If I were you",
+   "allowed": [
+    "se fossi in te, se potessi, come se fosse, as set phrases",
+    "conditional perfect only: avrei voluto, avrei dovuto",
+    "altrimenti, anzi, cioè to steer the talk"
+   ]
+  },
+  {
+   "day": 24,
+   "focus": "He says that",
+   "allowed": [
+    "reported speech: dice che…, ha detto che + imperfetto, dille di + infinitive",
+    "subjunctive after nonostante, qualunque cosa",
+    "polite subjunctive commands with pronouns: non mi dica niente, me lo dia"
+   ]
+  },
+  {
+   "day": 25,
+   "focus": "Everything together",
+   "allowed": [
+    "all forms above",
+    "se + imperfect subjunctive + conditional in short sentences: se fosse qui, sarebbe più facile"
+   ]
+  },
+  {
+   "day": 26,
+   "focus": "Everything",
+   "allowed": [
+    "all forms above; no new words"
+   ]
+  },
+  {
+   "day": 27,
+   "focus": "Everything",
+   "allowed": [
+    "all forms above; no new words"
+   ]
+  },
+  {
+   "day": 28,
+   "focus": "Everything",
+   "allowed": [
+    "all forms above; no new words"
+   ]
+  },
+  {
+   "day": 29,
+   "focus": "Everything",
+   "allowed": [
+    "all forms above; no new words"
+   ]
+  },
+  {
+   "day": 30,
+   "focus": "Everything",
+   "allowed": [
+    "all forms above; no new words"
+   ]
+  }
+ ],
+ "days": [
+  {
+   "n": 1,
+   "title": {
+    "t": "Tu sei Marco?",
+    "en": "Are you Marco?"
+   },
+   "arc": "Giulia is waiting in her uncle Aldo's flat in Rome for a man called Marco. A man with a suitcase rings the bell, and his name really is Marco, but he only came about a room to rent and got the wrong door. By night he has read the uncle's letter: whoever stays thirty days gets the flat, and the letter means a different Marco.",
+   "blocks": [
+    {
+     "words": [
+      "ciao",
+      "sì",
+      "no",
+      "io",
+      "essere"
+     ],
+     "ep": {
+      "title": {
+       "t": "Marco?",
+       "en": "Marco?"
+      },
+      "set": "stairwell",
+      "cast": [
+       "giulia",
+       "marco"
+      ],
+      "beat": "Marco stands at the door with a suitcase and has barely said ciao when Giulia decides he is the Marco she is waiting for. Every time he starts \"Io sono…\" she cuts him off with \"No, no! Sei Marco! Ciao!\" and drags him in by the scarf; he gives the landing one last puzzled look."
+     }
+    },
+    {
+     "words": [
+      "tu",
+      "chi",
+      "e",
+      "questo",
+      "non"
+     ],
+     "ep": {
+      "title": {
+       "t": "Tu chi sei?",
+       "en": "And who are you?"
+      },
+      "set": "stairwell",
+      "cast": [
+       "rosa",
+       "giulia",
+       "marco",
+       "boris"
+      ],
+      "beat": "The neighbour Rosa opens the other door before anyone has knocked and wants to know who everyone is. \"Io sono Marco.\" Rosa looks him up and down: \"Tu? No.\" He insists, she says \"Mm\" and shuts the door; the cat Baffo stays behind and stares at him."
+     }
+    },
+    {
+     "words": [
+      "dove",
+      "il",
+      "letto",
+      "qui",
+      "mio"
+     ],
+     "ep": {
+      "title": {
+       "t": "Il letto",
+       "en": "The bed"
+      },
+      "set": "bedroom",
+      "cast": [
+       "marco",
+       "giulia"
+      ],
+      "beat": "Marco is dead tired and asks where the bed is. There is one bed and it is Giulia's; when he asks \"E il mio?\" she looks around the room with great care and points at a very small chair."
+     }
+    },
+    {
+     "words": [
+      "avere",
+      "un",
+      "chiave",
+      "volere",
+      "grazie"
+     ],
+     "ep": {
+      "title": {
+       "t": "Una chiave",
+       "en": "One key"
+      },
+      "set": "livingroom",
+      "cast": [
+       "giulia",
+       "marco",
+       "gosha"
+      ],
+      "beat": "Giulia has two keys and wants to give Marco one, but she cannot let go of it: they both hold it, politely saying \"grazie\" and pulling. The parrot Otello takes it from them and sits on it."
+     }
+    },
+    {
+     "words": [
+      "caffè",
+      "per favore",
+      "buongiorno",
+      "anche",
+      "acqua"
+     ],
+     "ep": {
+      "title": {
+       "t": "Un caffè, per favore",
+       "en": "A coffee, please"
+      },
+      "set": "barcaffe",
+      "cast": [
+       "enzo",
+       "marco"
+      ],
+      "beat": "Marco only wants a coffee and a glass of water, but the barista Enzo already knows there is a Marco in Aldo's flat. \"Ah! Tu sei Marco!\" He smooths his hair, turns to the blackboard and writes two names: GIULIA and MARCO. Marco does not dare ask why."
+     }
+    },
+    {
+     "words": [
+      "che",
+      "cosa",
+      "lettera",
+      "tuo",
+      "di"
+     ],
+     "ep": {
+      "title": {
+       "t": "Che cos'è?",
+       "en": "What's this?"
+      },
+      "set": "livingroom",
+      "cast": [
+       "marco",
+       "giulia"
+      ],
+      "beat": "Marco finds a letter on the table and asks whose it is. \"È di Aldo.\" – \"Chi è Aldo?\" Giulia turns round very slowly, because the Marco she is waiting for has known Aldo all his life. He pulls his scarf up over his mouth: \"Ah… Aldo! Sì, sì.\""
+     }
+    },
+    {
+     "words": [
+      "giorno",
+      "trenta",
+      "con",
+      "casa",
+      "restare"
+     ],
+     "ep": {
+      "title": {
+       "t": "Trenta giorni",
+       "en": "Thirty days"
+      },
+      "set": "balcony",
+      "cast": [
+       "giulia",
+       "marco",
+       "gosha"
+      ],
+      "beat": "On the balcony, over the roofs of Rome, Giulia explains the letter: thirty days here, she and he, with Otello; whoever stays gets the house. \"La casa? Questa casa?\" Marco looks at the view, at his suitcase, at the door that would be the honest way out, and puts the suitcase down: \"Io resto.\""
+     }
+    },
+    {
+     "words": [
+      "ma",
+      "nome",
+      "zitto",
+      "buonanotte",
+      "sapere"
+     ],
+     "ep": {
+      "title": {
+       "t": "Marco Ferri",
+       "en": "Marco Ferri"
+      },
+      "set": "livingroom",
+      "cast": [
+       "marco",
+       "gosha",
+       "giulia"
+      ],
+      "beat": "Alone at night Marco reads the letter to the end and finds the name Marco Ferri. \"Ma non è il mio nome…\" Otello repeats it, loudly, and will not be quiet. Giulia calls from her room to ask who is there; the last word is the parrot's: \"Buonanotte, Marco Ferri.\""
+     }
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": {
+    "t": "Regola uno",
+    "en": "Rule one"
+   },
+   "arc": "The first full day together. Giulia has a rule for everything, Marco has nothing but the parrot, and a boy called Pietro has already noticed that something is wrong with this Marco. Someone eats their pasta at night, and Rosa is watching the landing through the keyhole for somebody we do not see.",
+   "blocks": [
+    {
+     "words": [
+      "bagno",
+      "in",
+      "minuto",
+      "aspettare",
+      "ancora"
+     ],
+     "ep": {
+      "title": {
+       "t": "Un minuto!",
+       "en": "One minute!"
+      },
+      "set": "livingroom",
+      "cast": [
+       "marco",
+       "gosha",
+       "giulia"
+      ],
+      "beat": "Marco waits outside the bathroom with a towel. Every time he asks, Giulia's voice answers \"Un minuto!\" Then Giulia walks in behind him with a coffee and asks who he is waiting for. The door opens: Otello is in the bathtub. \"Un minuto!\""
+     }
+    },
+    {
+     "words": [
+      "regola",
+      "due",
+      "tre",
+      "tutto",
+      "niente"
+     ],
+     "ep": {
+      "title": {
+       "t": "Le regole",
+       "en": "The rules"
+      },
+      "set": "kitchen",
+      "cast": [
+       "giulia",
+       "marco"
+      ],
+      "beat": "Giulia hangs up three rules: the coffee is hers, the bed is hers, the bathroom is hers. \"E io? Niente?\" She thinks about it honestly. \"Tu hai Otello.\" The parrot lands on his head."
+     }
+    },
+    {
+     "words": [
+      "stare",
+      "bene",
+      "come",
+      "mangiare",
+      "pasta"
+     ],
+     "ep": {
+      "title": {
+       "t": "Mangi?",
+       "en": "Are you eating?"
+      },
+      "set": "stairwell",
+      "cast": [
+       "rosa",
+       "giulia"
+      ],
+      "beat": "Rosa asks how Giulia is and what she eats; the only true answer is \"un caffè\". Rosa finds that so sad that she fetches a pot of pasta bigger than Giulia, and uses the handover to look past her into the flat. \"E Marco? Come sta?\""
+     }
+    },
+    {
+     "words": [
+      "bambino",
+      "gelato",
+      "per",
+      "parlare",
+      "euro"
+     ],
+     "ep": {
+      "title": {
+       "t": "Non sono un bambino",
+       "en": "I'm not a child"
+      },
+      "set": "vicolo",
+      "cast": [
+       "pietro",
+       "marco"
+      ],
+      "beat": "Ten-year-old Pietro blocks Marco's way in the lane: \"Tu sei Marco Ferri?\" The scarf goes up. Pietro has seen enough and makes an offer: for two euros and one ice cream he does not talk. Marco says that is a lot for a child. \"Non sono un bambino. Due gelati.\""
+     }
+    },
+    {
+     "words": [
+      "lavoro",
+      "andare",
+      "a",
+      "ufficio",
+      "lì"
+     ],
+     "ep": {
+      "title": {
+       "t": "In ufficio",
+       "en": "At the office"
+      },
+      "set": "street",
+      "cast": [
+       "giulia",
+       "marco"
+      ],
+      "beat": "Giulia, very smart, is off to work. Where is the office? \"Lì.\" She points in two directions at once and strides away. Cut to the park: she sits on a bench with a sandwich and a duck; the phone rings and she says in her office voice: \"Sì, sono in ufficio.\""
+     }
+    },
+    {
+     "words": [
+      "pronto",
+      "ci",
+      "stanza",
+      "scusare",
+      "altro"
+     ],
+     "ep": {
+      "title": {
+       "t": "Per la stanza",
+       "en": "About the room"
+      },
+      "set": "livingroom",
+      "cast": [
+       "marco",
+       "gosha"
+      ],
+      "beat": "Marco secretly phones about the room he was going to rent, the only reason why he ever came to this building. He did not turn up yesterday, so somebody else has the room now. \"C'è un'altra stanza?\" There is not. He says thank you, hangs up, and looks slowly around the flat he is standing in."
+     }
+    },
+    {
+     "words": [
+      "fame",
+      "buono",
+      "molto",
+      "notte",
+      "gatto"
+     ],
+     "ep": {
+      "title": {
+       "t": "Chi ha fame?",
+       "en": "Who's hungry?"
+      },
+      "set": "kitchen",
+      "cast": [
+       "giulia",
+       "marco",
+       "boris"
+      ],
+      "beat": "In the middle of the night both sneak into the kitchen for Rosa's pasta and catch each other with a fork. The pot is empty. \"Il gatto?\" But Baffo is asleep with a clean face. On the table stands a small espresso, still steaming, and neither of them made it."
+     }
+    },
+    {
+     "words": [
+      "lui",
+      "lei",
+      "vedere",
+      "sempre",
+      "porta"
+     ],
+     "ep": {
+      "title": {
+       "t": "Cosa vedi?",
+       "en": "What can you see?"
+      },
+      "set": "stairwell",
+      "cast": [
+       "rosa",
+       "ded"
+      ],
+      "beat": "Rosa has her eye to the keyhole and reports to a man behind her whose face we never see, only a moustache in the dark. \"C'è lei. E lui…\" – \"Cosa vedi?\" – \"La porta.\" – \"Vedi sempre la porta.\""
+     }
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": {
+    "t": "La linea",
+    "en": "The line"
+   },
+   "arc": "Giulia divides the flat with a strip of tape, and Marco discovers what is on her side. In the bar people start betting on who will leave first, and Pietro finds Giulia in the park during office hours. Rosa tells Marco to his face that he is not Marco Ferri, and then feeds him.",
+   "blocks": [
+    {
+     "words": [
+      "linea",
+      "metà",
+      "sinistra",
+      "destra",
+      "quello"
+     ],
+     "ep": {
+      "title": {
+       "t": "La mia metà",
+       "en": "My half"
+      },
+      "set": "livingroom",
+      "cast": [
+       "giulia",
+       "marco"
+      ],
+      "beat": "Giulia sticks a line across the floor: left is hers, right is his. Marco finds that fair until he looks for the bathroom and the front door. \"E quella?\" – \"Quella è a sinistra.\" He stands on his half with an empty cup and nowhere to go."
+     }
+    },
+    {
+     "words": [
+      "latte",
+      "uovo",
+      "pane",
+      "potere",
+      "solo"
+     ],
+     "ep": {
+      "title": {
+       "t": "Solo un uovo",
+       "en": "Just one egg"
+      },
+      "set": "kitchen",
+      "cast": [
+       "marco",
+       "giulia"
+      ],
+      "beat": "Everything in the fridge carries a note with Giulia's name, even each egg. Marco asks if he can have one, only one. She takes so long to choose which egg she can live without that he eats her bread behind her back."
+     }
+    },
+    {
+     "words": [
+      "o",
+      "vincere",
+      "perdere",
+      "quanto",
+      "dieci"
+     ],
+     "ep": {
+      "title": {
+       "t": "Chi vince?",
+       "en": "Who's winning?"
+      },
+      "set": "barcaffe",
+      "cast": [
+       "enzo",
+       "rosa",
+       "marco",
+       "pietro"
+      ],
+      "beat": "Enzo is taking bets on who will hold out: him or her? Rosa puts ten euros on Marco. In passing Pietro pushes two euros and a closed envelope over the counter; Enzo puts it away without looking. \"Ma lui perde!\" says Enzo, and only then sees who is standing at the counter. \"Cosa perdo?\" – \"…Un caffè?\""
+     }
+    },
+    {
+     "words": [
+      "oggi",
+      "scuola",
+      "perché",
+      "dire",
+      "nessuno"
+     ],
+     "ep": {
+      "title": {
+       "t": "Oggi no",
+       "en": "Not today"
+      },
+      "set": "park",
+      "cast": [
+       "giulia",
+       "pietro"
+      ],
+      "beat": "Eleven in the morning. Giulia, who is at the office, meets Pietro, who is at school, on the same bench. \"Oggi non c'è scuola?\" – \"Oggi no. Oggi non c'è ufficio?\" – \"Oggi no.\" They look straight ahead and agree to tell nobody."
+     }
+    },
+    {
+     "words": [
+      "sentire",
+      "musica",
+      "dormire",
+      "più",
+      "forte"
+     ],
+     "ep": {
+      "title": {
+       "t": "Io dormo!",
+       "en": "I'm asleep!"
+      },
+      "set": "balcony",
+      "cast": [
+       "marco",
+       "giulia",
+       "rosa"
+      ],
+      "beat": "Marco plays the guitar at midnight. Giulia shouts that she is asleep; he points out that she is talking. They argue about whether one can sleep and complain at once, until Rosa's voice comes from across the way: \"Più forte! Io non sento!\""
+     }
+    },
+    {
+     "words": [
+      "amico",
+      "padre",
+      "madre",
+      "conoscere",
+      "vero"
+     ],
+     "ep": {
+      "title": {
+       "t": "Vero?",
+       "en": "Right?"
+      },
+      "set": "vicolo",
+      "cast": [
+       "giulia",
+       "marco"
+      ],
+      "beat": "On the way home Giulia chats about Marco's family and he agrees with everything: Aldo is a friend of his father's, vero, and of his mother's, vero. \"Ma tua madre non conosce Aldo.\" – \"…Vero.\" She stops; he walks on, straight into the parked Vespa."
+     }
+    },
+    {
+     "words": [
+      "venire",
+      "da",
+      "sedere",
+      "vino",
+      "verità"
+     ],
+     "ep": {
+      "title": {
+       "t": "Siediti",
+       "en": "Sit down"
+      },
+      "set": "kitchen",
+      "cast": [
+       "rosa",
+       "marco",
+       "boris"
+      ],
+      "beat": "Rosa puts Marco on a chair in her kitchen, with a glass of wine and no way out, and asks where he comes from. \"Da Napoli.\" She waits. \"Da Milano…\" She says it for him: he is not Marco Ferri. Then she puts a plate in front of him. \"Mangia.\" It sounds like a threat."
+     }
+    },
+    {
+     "words": [
+      "capire",
+      "strano",
+      "voce",
+      "certo",
+      "credere"
+     ],
+     "ep": {
+      "title": {
+       "t": "Che voce strana",
+       "en": "What a strange voice"
+      },
+      "set": "livingroom",
+      "cast": [
+       "gosha",
+       "giulia",
+       "marco"
+      ],
+      "beat": "Otello announces to Giulia: \"Non sono Marco!\" She thinks it over: certo, he is Otello. But why does he say it in Marco's voice? Marco says he does not understand parrots. When she has gone, man and parrot look at each other for a long time."
+     }
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": {
+    "t": "Fa freddo",
+    "en": "It's cold"
+   },
+   "arc": "Each of them tries to make the other one leave: with alarm clocks, open windows and a terrible painting. Every plan hits the one who made it. Giulia's mother phones, and Marco has the first line of a song and nothing else.",
+   "blocks": [
+    {
+     "words": [
+      "mattina",
+      "cinque",
+      "ora",
+      "presto",
+      "già"
+     ],
+     "ep": {
+      "title": {
+       "t": "Le cinque",
+       "en": "Five o'clock"
+      },
+      "set": "kitchen",
+      "cast": [
+       "giulia",
+       "marco"
+      ],
+      "beat": "Giulia sets the clock for five in the morning to break Marco. He has been up for an hour, cheerful, with coffee ready: \"Già? Buongiorno!\" She smiles, says it is not early at all, and falls asleep standing up with the cup in her hand."
+     }
+    },
+    {
+     "words": [
+      "freddo",
+      "finestra",
+      "aprire",
+      "chiudere",
+      "caldo"
+     ],
+     "ep": {
+      "title": {
+       "t": "Ho caldo",
+       "en": "I'm hot"
+      },
+      "set": "livingroom",
+      "cast": [
+       "marco",
+       "giulia",
+       "gosha"
+      ],
+      "beat": "Marco opens the window in the snow to drive Giulia out. She says she is hot. He says he is hot too. She opens the other window. Both sit there blue with cold and chat; Otello, with a woollen hat next to him that does not fit, says the only sensible word: \"Chiudi!\""
+     }
+    },
+    {
+     "words": [
+      "mercato",
+      "comprare",
+      "costare",
+      "soldo",
+      "troppo"
+     ],
+     "ep": {
+      "title": {
+       "t": "Troppo",
+       "en": "Too much"
+      },
+      "set": "market",
+      "cast": [
+       "rosa",
+       "giulia"
+      ],
+      "beat": "At the market Rosa calls every price too much, out of principle. Giulia counts the coins in her hand and says she only needs one egg. Rosa asks if she has money. \"Certo!\" Rosa says nothing and pays, while loudly insulting the price."
+     }
+    },
+    {
+     "words": [
+      "mi",
+      "ti",
+      "piacere",
+      "bello",
+      "brutto"
+     ],
+     "ep": {
+      "title": {
+       "t": "Ti piace?",
+       "en": "Do you like it?"
+      },
+      "set": "livingroom",
+      "cast": [
+       "marco",
+       "giulia"
+      ],
+      "beat": "Marco hangs up the ugliest picture in Rome to annoy Giulia. She sees through it: \"Mi piace. È bello.\" He: \"Ma è brutto!\" She will not hear a word against it and moves it with love to his half, right above his pillow."
+     }
+    },
+    {
+     "words": [
+      "fare",
+      "dare",
+      "consiglio",
+      "donna",
+      "fiore"
+     ],
+     "ep": {
+      "title": {
+       "t": "Un consiglio",
+       "en": "A piece of advice"
+      },
+      "set": "barcaffe",
+      "cast": [
+       "enzo",
+       "marco",
+       "giulia"
+      ],
+      "beat": "Enzo knows women and gives Marco his advice: give her a flower and she does anything you want. Marco holds out a flower and Giulia sneezes so hard that the cups shake. He looks at the flower, then at Enzo's whole vase of them, and starts to smile."
+     }
+    },
+    {
+     "words": [
+      "scarpa",
+      "mettere",
+      "prendere",
+      "sotto",
+      "sopra"
+     ],
+     "ep": {
+      "title": {
+       "t": "Le mie scarpe",
+       "en": "My shoes"
+      },
+      "set": "bedroom",
+      "cast": [
+       "marco",
+       "giulia",
+       "boris"
+      ],
+      "beat": "Marco's shoes are gone and Giulia knows nothing. Under the bed? On the wardrobe? He finds one on the lamp and the other with Baffo sitting in it. \"Mio.\" Nobody in the house is brave enough to take it from him, so Marco goes out in one shoe."
+     }
+    },
+    {
+     "words": [
+      "mamma",
+      "capo",
+      "importante",
+      "contento",
+      "bar"
+     ],
+     "ep": {
+      "title": {
+       "t": "Pronto, mamma?",
+       "en": "Hello, Mum?"
+      },
+      "set": "barcaffe",
+      "cast": [
+       "giulia",
+       "enzo"
+      ],
+      "beat": "Giulia tells her mother on the phone about her important job, from a corner of the bar. Enzo yells for two coffees. \"Quello? È il capo.\" Is the boss happy with her? Enzo leans in and asks who she is talking to; she covers the phone with a brioche."
+     }
+    },
+    {
+     "words": [
+      "canzone",
+      "amore",
+      "poi",
+      "senza",
+      "te"
+     ],
+     "ep": {
+      "title": {
+       "t": "Ciao, amore",
+       "en": "Ciao, amore"
+      },
+      "set": "balcony",
+      "cast": [
+       "marco",
+       "giulia",
+       "gosha"
+      ],
+      "beat": "Marco is writing a song: \"Ciao, amore…\" And then? Then nothing, for three years. Giulia finishes it for him in one breath: \"Ciao, amore, vado senza te.\" He hates how good it is. Otello sings it all night."
+     }
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": {
+    "t": "Manca un pezzo",
+    "en": "A piece is missing"
+   },
+   "arc": "Giulia gets out the family photos and Marco has to recognise a father he has never met. The two of them find out that the last lines of the letter have been torn off. Pietro sits in his room with the letter he was supposed to post to the real Marco Ferri.",
+   "blocks": [
+    {
+     "words": [
+      "foto",
+      "zio",
+      "uomo",
+      "giovane",
+      "vecchio"
+     ],
+     "ep": {
+      "title": {
+       "t": "La foto",
+       "en": "The photo"
+      },
+      "set": "bedroom",
+      "cast": [
+       "giulia",
+       "marco"
+      ],
+      "beat": "Next to the bed hangs a photo. Giulia shows it to Marco: uncle Aldo when he was young, and next to him a man. \"Chi è?\" Marco guesses. \"È tuo padre!\" – \"Certo, mio padre!\" To make up for it he admires the old man on the right. \"Quella è tua madre.\""
+     }
+    },
+    {
+     "words": [
+      "occhio",
+      "piccolo",
+      "grande",
+      "così",
+      "figlio"
+     ],
+     "ep": {
+      "title": {
+       "t": "Occhi così",
+       "en": "Eyes like this"
+      },
+      "set": "stairwell",
+      "cast": [
+       "rosa",
+       "marco",
+       "pietro"
+      ],
+      "beat": "Rosa knew the real Marco as a child: this small, with eyes this big. She looks into Marco's eyes from four centimetres away. He opens them as wide as he can, and they start to water. \"Più grandi,\" advises Pietro from the stairs."
+     }
+    },
+    {
+     "words": [
+      "se",
+      "leggere",
+      "mancare",
+      "pezzo",
+      "fine"
+     ],
+     "ep": {
+      "title": {
+       "t": "La fine",
+       "en": "The ending"
+      },
+      "set": "livingroom",
+      "cast": [
+       "giulia",
+       "marco",
+       "boris"
+      ],
+      "beat": "Giulia reads the letter aloud for the tenth time: \"Se restate tutti e due…\" and then the paper stops. A corner is gone. They accuse each other, then the parrot. Behind them Baffo crosses the landing with a scrap of paper in his mouth. \"Mio.\""
+     }
+    },
+    {
+     "words": [
+      "allora",
+      "dentro",
+      "problema",
+      "pensare",
+      "quattro"
+     ],
+     "ep": {
+      "title": {
+       "t": "Due Marco",
+       "en": "Two Marcos"
+      },
+      "set": "bedroom",
+      "cast": [
+       "pietro",
+       "boris"
+      ],
+      "beat": "Pietro empties his school bag: a book, half a sandwich, and the letter to Marco Ferri that Aldo paid him to post three weeks ago. If the letter is here, who is the man in the flat? He explains the problem to Baffo, thinks hard and arrives at a price: four ice creams."
+     }
+    },
+    {
+     "words": [
+      "noi",
+      "voi",
+      "loro",
+      "insieme",
+      "vivere"
+     ],
+     "ep": {
+      "title": {
+       "t": "Voi due",
+       "en": "You two"
+      },
+      "set": "barcaffe",
+      "cast": [
+       "enzo",
+       "giulia",
+       "marco"
+      ],
+      "beat": "Enzo brings one cake with two forks \"per voi due\". Both explain at the same time that they are not together, they only live together. \"Insieme,\" says Enzo. \"Ma non insieme insieme!\" They pull the plate apart and eat it back to back."
+     }
+    },
+    {
+     "words": [
+      "nostro",
+      "sedia",
+      "tavolo",
+      "colpa",
+      "rompere"
+     ],
+     "ep": {
+      "title": {
+       "t": "La nostra sedia",
+       "en": "Our chair"
+      },
+      "set": "kitchen",
+      "cast": [
+       "marco",
+       "giulia"
+      ],
+      "beat": "Marco sits down and the chair collapses under him. \"La mia sedia!\" says Giulia. \"La nostra sedia,\" he says from the floor. She finds it interesting that things become ours when they are broken, and then leans on the table."
+     }
+    },
+    {
+     "words": [
+      "venerdì",
+      "finalmente",
+      "settimana",
+      "stanco",
+      "silenzio"
+     ],
+     "ep": {
+      "title": {
+       "t": "Finalmente venerdì",
+       "en": "Friday at last"
+      },
+      "set": "livingroom",
+      "cast": [
+       "giulia",
+       "marco",
+       "gosha"
+      ],
+      "beat": "Friday night. Both lie on the floor, she on her side of the line and he on his, too tired to fight. \"Senti?\" – \"Cosa?\" – \"Il silenzio.\" It lasts about four seconds; Otello has been waiting for exactly this."
+     }
+    },
+    {
+     "words": [
+      "telefono",
+      "rispondere",
+      "chiamare",
+      "qualcuno",
+      "tardi"
+     ],
+     "ep": {
+      "title": {
+       "t": "Pronto?",
+       "en": "Hello?"
+      },
+      "set": "livingroom",
+      "cast": [
+       "giulia",
+       "marco",
+       "gosha",
+       "ded"
+      ],
+      "beat": "Late at night the old telephone rings and they push each other to answer. Silence, somebody breathing, then an old man's voice: \"Otello mangia?\" Click. Who calls at this hour about a parrot? Across the landing a door shuts very softly."
+     }
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": {
+    "t": "Qualcuno in cucina",
+    "en": "Someone in the kitchen"
+   },
+   "arc": "Saturday. Giulia organises a search for the missing corner of the letter and finds everything except the corner. Both of them spend the evening \"with friends\", alone. Marco tries to confess for the first time, and in the night somebody is making coffee in their kitchen.",
+   "blocks": [
+    {
+     "words": [
+      "trovare",
+      "dovere",
+      "cercare",
+      "ogni",
+      "su"
+     ],
+     "ep": {
+      "title": {
+       "t": "Dobbiamo cercare",
+       "en": "We have to look"
+      },
+      "set": "livingroom",
+      "cast": [
+       "giulia",
+       "marco"
+      ],
+      "beat": "Giulia directs the search for the missing corner: every room, every shelf. Marco, up on a chair, finds a box of chocolates with her name on it. \"Non è il pezzo,\" she says quickly. He keeps looking exactly there, one chocolate at a time."
+     }
+    },
+    {
+     "words": [
+      "carta",
+      "lo",
+      "ripetere",
+      "davvero",
+      "mai"
+     ],
+     "ep": {
+      "title": {
+       "t": "Lo sai davvero?",
+       "en": "Do you really know?"
+      },
+      "set": "kitchen",
+      "cast": [
+       "giulia",
+       "gosha",
+       "marco"
+      ],
+      "beat": "Giulia questions the parrot: where is the paper? Otello repeats every question in her voice until she shouts at herself. Then he begins, in another voice: \"Non sono…\" and Marco, at the stove, bursts into song."
+     }
+    },
+    {
+     "words": [
+      "televisione",
+      "polizia",
+      "capitano",
+      "moglie",
+      "uccidere"
+     ],
+     "ep": {
+      "title": {
+       "t": "Il capitano Neri",
+       "en": "Captain Neri"
+      },
+      "set": "livingroom",
+      "cast": [
+       "rosa",
+       "pietro"
+      ],
+      "beat": "Rosa and Pietro watch their police series. Rosa knows after one minute that the captain did it. \"È la moglie,\" says a man's voice from the wardrobe. Pietro looks at the television. The television is off. \"È la televisione,\" says Rosa."
+     }
+    },
+    {
+     "words": [
+      "uscire",
+      "stasera",
+      "film",
+      "gente",
+      "tornare"
+     ],
+     "ep": {
+      "title": {
+       "t": "Con amici",
+       "en": "With friends"
+      },
+      "set": "cinema",
+      "cast": [
+       "marco",
+       "giulia"
+      ],
+      "beat": "At home both announced, very casually, that they are going out tonight, with lots of people. In the dark cinema the light of the film falls on two single seats next to each other. \"I tuoi amici?\" – \"I tuoi?\" – \"Shh. Il film.\""
+     }
+    },
+    {
+     "words": [
+      "vestito",
+      "bianco",
+      "rosso",
+      "rosa",
+      "guardare"
+     ],
+     "ep": {
+      "title": {
+       "t": "Il vestito bianco",
+       "en": "The white dress"
+      },
+      "set": "vicolo",
+      "cast": [
+       "giulia",
+       "marco",
+       "rosa"
+      ],
+      "beat": "Marco has done the washing to be nice, and one red sock was in it. Giulia holds up what used to be her white dress. \"Rosa!\" she says. \"Sì?\" says Rosa from her window. \"No: è rosa!\" – \"Sono qui, dimmi.\" Marco slowly pulls the rest of the washing out of the basket: all pink."
+     }
+    },
+    {
+     "words": [
+      "me",
+      "finire",
+      "informazione",
+      "prima",
+      "dopo"
+     ],
+     "ep": {
+      "title": {
+       "t": "Un'informazione",
+       "en": "A piece of information"
+      },
+      "set": "vicolo",
+      "cast": [
+       "pietro",
+       "marco"
+      ],
+      "beat": "Pietro has information for Marco about Giulia: first the money, then the information. Marco pays. \"La notte parla con Otello. Di te.\" And what does she say? Is that where it ends? \"Quella è un'altra informazione.\" Marco turns out his empty pockets."
+     }
+    },
+    {
+     "words": [
+      "adesso",
+      "momento",
+      "ascoltare",
+      "arrivare",
+      "proprio"
+     ],
+     "ep": {
+      "title": {
+       "t": "Un momento",
+       "en": "One moment"
+      },
+      "set": "stairwell",
+      "cast": [
+       "marco",
+       "giulia",
+       "rosa"
+      ],
+      "beat": "Marco takes a deep breath: \"Giulia, ascolta. Io non sono…\" Rosa's door opens: pasta. He starts again: the lift arrives, empty. He starts again: Rosa's door, she forgot the cheese. \"Dimmi,\" says Giulia at last, all ears. He looks at her and says the pasta is good."
+     }
+    },
+    {
+     "words": [
+      "paura",
+      "cucina",
+      "entrare",
+      "tra",
+      "fuori"
+     ],
+     "ep": {
+      "title": {
+       "t": "Entra tu",
+       "en": "You go in"
+      },
+      "set": "kitchen",
+      "cast": [
+       "giulia",
+       "marco",
+       "boris"
+      ],
+      "beat": "Noises in the dark kitchen. Each of them politely lets the other go in first; nobody is afraid, of course. It must be Baffo. Baffo is sitting out here between them, also listening. When they finally go in there is nobody, only a warm pot of coffee on the stove."
+     }
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": {
+    "t": "Pranzo da Rosa",
+    "en": "Lunch at Rosa's"
+   },
+   "arc": "Sunday lunch across the landing: Rosa cooks for an army and lays one place too many. Marco finds two toothbrushes and a pair of boots in the bathroom of a widow. At the end Rosa tells him why she covers for him: she has a secret too.",
+   "blocks": [
+    {
+     "words": [
+      "domenica",
+      "pranzo",
+      "portare",
+      "però",
+      "si"
+     ],
+     "ep": {
+      "title": {
+       "t": "Niente",
+       "en": "Nothing"
+      },
+      "set": "stairwell",
+      "cast": [
+       "rosa",
+       "giulia",
+       "marco"
+      ],
+      "beat": "Rosa invites them to Sunday lunch. What should they bring? \"Niente!\" So they stand at her door on Sunday with nothing. Rosa looks at their hands for a long time. \"Però hai detto 'niente'!\" – \"Si dice.\" Marco runs back and returns with one lemon."
+     }
+    },
+    {
+     "words": [
+      "posto",
+      "persona",
+      "sei",
+      "famiglia",
+      "ecco"
+     ],
+     "ep": {
+      "title": {
+       "t": "Sei posti",
+       "en": "Six places"
+      },
+      "set": "kitchen",
+      "cast": [
+       "rosa",
+       "pietro",
+       "enzo"
+      ],
+      "beat": "Pietro counts plates: six places. He counts people: five. \"E questo posto, di chi è?\" Rosa hesitates one second too long and lifts the fat cat onto the chair: \"Ecco. Lui è di famiglia.\" Baffo gets a napkin and the biggest portion. \"Mio.\""
+     }
+    },
+    {
+     "words": [
+      "bastare",
+      "provare",
+      "carne",
+      "pesce",
+      "prego"
+     ],
+     "ep": {
+      "title": {
+       "t": "Basta, grazie",
+       "en": "No more, thanks"
+      },
+      "set": "kitchen",
+      "cast": [
+       "rosa",
+       "marco",
+       "boris"
+      ],
+      "beat": "Rosa's meat, then Rosa's fish, then the meat again. Every \"basta\" counts as a yes. Marco has started passing his plate under the table to Baffo, who can no longer stand up. \"Hai mangiato tutto!\" says Rosa, touched, and fills it again."
+     }
+    },
+    {
+     "words": [
+      "raccontare",
+      "ricordare",
+      "anno",
+      "storia",
+      "volta"
+     ],
+     "ep": {
+      "title": {
+       "t": "Ti ricordi?",
+       "en": "Do you remember?"
+      },
+      "set": "kitchen",
+      "cast": [
+       "rosa",
+       "giulia",
+       "marco"
+      ],
+      "beat": "In front of Giulia, Rosa tells stories about little Marco Ferri so that Marco only has to nod: he remembers the sea, he remembers the bicycle. He starts to enjoy it and adds a cat. \"Un gatto?\" asks Rosa coldly. There was no cat."
+     }
+    },
+    {
+     "words": [
+      "marito",
+      "morto",
+      "suo",
+      "usare",
+      "quando"
+     ],
+     "ep": {
+      "title": {
+       "t": "Di chi è?",
+       "en": "Whose is this?"
+      },
+      "set": "bathroom",
+      "cast": [
+       "marco",
+       "rosa"
+      ],
+      "beat": "In Rosa's bathroom Marco finds a man's boots and a second toothbrush. \"Di mio marito,\" says Rosa. \"È morto.\" When? Ten years ago. Marco touches the brush: it is wet. They look at each other for a while. \"Lo uso io,\" says Rosa. And the boots? \"Anche.\""
+     }
+    },
+    {
+     "words": [
+      "succedere",
+      "fatto",
+      "lasciare",
+      "nulla",
+      "sembrare"
+     ],
+     "ep": {
+      "title": {
+       "t": "Tre ore",
+       "en": "Three hours"
+      },
+      "set": "livingroom",
+      "cast": [
+       "giulia",
+       "marco",
+       "gosha"
+      ],
+      "beat": "They have left Otello alone for three hours. The books are on the floor, the curtain is in the plant, and the line has moved a metre. \"Cosa hai fatto?\" – \"Nulla,\" says Otello from the lamp, in Marco's voice. Giulia turns to Marco."
+     }
+    },
+    {
+     "words": [
+      "ne",
+      "gli",
+      "dolce",
+      "ultimo",
+      "poco"
+     ],
+     "ep": {
+      "title": {
+       "t": "L'ultimo",
+       "en": "The last one"
+      },
+      "set": "kitchen",
+      "cast": [
+       "enzo",
+       "pietro",
+       "rosa",
+       "ded"
+      ],
+      "beat": "One last piece of cake. Everybody wants it and everybody offers it to the others: \"Prendilo tu.\" – \"No, no, tu.\" While they are being polite with their hands on their hearts, Aldo leans in behind them from the edge of the picture, takes it and is gone. All three look at the empty plate, then at each other, deeply disappointed."
+     }
+    },
+    {
+     "words": [
+      "aiutare",
+      "bisogno",
+      "segreto",
+      "quale",
+      "accordo"
+     ],
+     "ep": {
+      "title": {
+       "t": "Due segreti",
+       "en": "Two secrets"
+      },
+      "set": "stairwell",
+      "cast": [
+       "marco",
+       "rosa"
+      ],
+      "beat": "On the landing Marco asks Rosa why she helped him. \"Ho bisogno di te.\" He has a secret, she has a secret. \"Quale?\" – \"Buonanotte.\" He holds out his hand: d'accordo? She puts a box of leftovers in it. Behind her door somebody sneezes."
+     }
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": {
+    "t": "Iniziare da lunedì",
+    "en": "Starting on Monday"
+   },
+   "arc": "A new week and good resolutions that last until noon. Marco recognises the lady behind the newspaper in the bar and says nothing. Across the landing we finally see who has been drinking the coffee: uncle Aldo, eighty, eight steps from his own door.",
+   "blocks": [
+    {
+     "words": [
+      "lunedì",
+      "iniziare",
+      "nuovo",
+      "domani",
+      "via"
+     ],
+     "ep": {
+      "title": {
+       "t": "Niente pasta",
+       "en": "No pasta"
+      },
+      "set": "stairwell",
+      "cast": [
+       "giulia",
+       "rosa"
+      ],
+      "beat": "Monday: Giulia starts a new life, without pasta. She says it to herself, to the mirror and to the lift. Rosa opens her door with a steaming pot. Giulia looks at the pot. \"Inizio domani.\""
+     }
+    },
+    {
+     "words": [
+      "compito",
+      "re",
+      "guerra",
+      "libro",
+      "morire"
+     ],
+     "ep": {
+      "title": {
+       "t": "Il re",
+       "en": "The king"
+      },
+      "set": "park",
+      "cast": [
+       "pietro",
+       "marco"
+      ],
+      "beat": "Pietro has history homework and asks Marco, who has no idea but cannot say so. The king made a war. Against whom? \"Con… tutti.\" Who won? \"Lui.\" Then he died. Of what? \"Di… pasta.\" Pietro writes down every word."
+     }
+    },
+    {
+     "words": [
+      "giornale",
+      "ieri",
+      "dietro",
+      "cliente",
+      "signora"
+     ],
+     "ep": {
+      "title": {
+       "t": "La signora del giornale",
+       "en": "The lady with the newspaper"
+      },
+      "set": "barcaffe",
+      "cast": [
+       "marco",
+       "enzo",
+       "giulia"
+      ],
+      "beat": "At eleven in the morning a lady in the corner is hidden behind a newspaper. \"Una cliente,\" says Enzo, sweating. She has been on the same page for an hour, and it is yesterday's paper. The paper trembles. Marco sees Giulia's red shoes under the table, thinks, and says kindly: \"Buongiorno, signora.\""
+     }
+    },
+    {
+     "words": [
+      "giornata",
+      "lavorare",
+      "collega",
+      "signore",
+      "domanda"
+     ],
+     "ep": {
+      "title": {
+       "t": "Il signor Latte",
+       "en": "Mr Milk"
+      },
+      "set": "kitchen",
+      "cast": [
+       "marco",
+       "giulia"
+      ],
+      "beat": "In the evening Marco asks, all innocence, how it was at the office, and what her colleagues are called. Giulia looks around the kitchen for names: \"Il signor… Latte. E la signora Sedia.\" He asks after the health of Mrs Chair for quite a long time."
+     }
+    },
+    {
+     "words": [
+      "conto",
+      "pagare",
+      "suonare",
+      "sera",
+      "idea"
+     ],
+     "ep": {
+      "title": {
+       "t": "Il conto",
+       "en": "The bill"
+      },
+      "set": "barcaffe",
+      "cast": [
+       "enzo",
+       "marco"
+      ],
+      "beat": "Enzo presents Marco's bill, which reaches down to the floor. Marco will pay tomorrow; he has been paying tomorrow since the first day. Enzo has an idea: on Friday evening Marco plays here, and the bill is gone. Marco has one song, and it has two lines. \"Va bene,\" he says, because he says yes to everything."
+     }
+    },
+    {
+     "words": [
+      "passare",
+      "permesso",
+      "biglietto",
+      "serio",
+      "parte"
+     ],
+     "ep": {
+      "title": {
+       "t": "Il biglietto",
+       "en": "The ticket"
+      },
+      "set": "livingroom",
+      "cast": [
+       "giulia",
+       "marco"
+      ],
+      "beat": "Whoever crosses Giulia's half to reach the bathroom now needs a ticket: one euro. Marco thinks she is joking and pays all day. In the evening her pencil rolls over the line into his part. He holds out his hand: \"Biglietto?\""
+     }
+    },
+    {
+     "words": [
+      "esperienza",
+      "qualcosa",
+      "tempo",
+      "libero",
+      "attimo"
+     ],
+     "ep": {
+      "title": {
+       "t": "Un attimo",
+       "en": "Just a second"
+      },
+      "set": "park",
+      "cast": [
+       "giulia"
+      ],
+      "beat": "Giulia, alone on her bench, phones about a job. Yes, she has experience. In what? She looks at the duck. When could she start? \"Un attimo.\" She leafs loudly through a completely empty diary. \"Sono libera… oggi. E domani. E dopo.\""
+     }
+    },
+    {
+     "words": [
+      "mandare",
+      "riuscire",
+      "fermo",
+      "stesso",
+      "vita"
+     ],
+     "ep": {
+      "title": {
+       "t": "Il mio libro",
+       "en": "My book"
+      },
+      "set": "kitchen",
+      "cast": [
+       "ded",
+       "rosa",
+       "boris"
+      ],
+      "beat": "In Rosa's kitchen sits uncle Aldo, eighty, with a big white beard and a flat cap. He has sent the cat across to fetch the book from his own bed. Baffo comes back with a red shoe of Giulia's. The same thing as yesterday. Rosa says he must sit still. He is sitting still! He has been sitting still for a week! \"Questa non è vita!\" Baffo gives him the shoe."
+     }
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": {
+    "t": "Piove",
+    "en": "It's raining"
+   },
+   "arc": "It pours all day. Giulia pretends to take the bus to an office that no longer exists, and Marco makes sure \"the lady with the newspaper\" gets a hot coffee. The uncle writes from far away, with a stamp from Rome, and Otello knows things in his voice that he cannot know.",
+   "blocks": [
+    {
+     "words": [
+      "piovere",
+      "autobus",
+      "correre",
+      "salire",
+      "quasi"
+     ],
+     "ep": {
+      "title": {
+       "t": "Sali?",
+       "en": "Are you getting on?"
+      },
+      "set": "busstopset",
+      "cast": [
+       "marco",
+       "giulia"
+      ],
+      "beat": "Pouring rain, one umbrella, and neither of them needs it. The bus comes; Giulia has to get on, because Marco is standing there waving. Cut: one stop later she gets off and runs all the way back to Enzo's bar, soaked. Marco is already sitting there, dry."
+     }
+    },
+    {
+     "words": [
+      "gentile",
+      "offrire",
+      "forse",
+      "ragazzo",
+      "chiedere"
+     ],
+     "ep": {
+      "title": {
+       "t": "Un caffè per la signora",
+       "en": "A coffee for the lady"
+      },
+      "set": "barcaffe",
+      "cast": [
+       "enzo",
+       "giulia"
+      ],
+      "beat": "Enzo brings wet Giulia a hot coffee, already paid for. He may not say by whom. \"Marco.\" How kind! Then she thinks: Marco buys coffee for a strange lady with a newspaper? \"Chi è questa donna?\" – \"Sei tu.\" – \"Ma lui non lo sa!\" She is jealous of herself all afternoon."
+     }
+    },
+    {
+     "words": [
+      "viaggio",
+      "lontano",
+      "mondo",
+      "scrivere",
+      "città"
+     ],
+     "ep": {
+      "title": {
+       "t": "Da lontano",
+       "en": "From far away"
+      },
+      "set": "stairwell",
+      "cast": [
+       "giulia",
+       "marco",
+       "gosha"
+      ],
+      "beat": "In the letter box, a letter from uncle Aldo! He is on a long journey, very far away, in a big city. The sea is beautiful there. Giulia is moved. Marco turns the envelope over: \"C'è scritto 'Roma'.\" They both look at it. \"Il mondo è piccolo,\" says Giulia, doubtfully."
+     }
+    },
+    {
+     "words": [
+      "luce",
+      "mano",
+      "toccare",
+      "aperto",
+      "testa"
+     ],
+     "ep": {
+      "title": {
+       "t": "Di chi è questa mano?",
+       "en": "Whose hand is this?"
+      },
+      "set": "livingroom",
+      "cast": [
+       "giulia",
+       "marco",
+       "rosa"
+      ],
+      "beat": "The storm takes the light. In the dark they feel their way: whose hand is this? Mine. And this? Mine too. And this head? A silence. \"Che testa?\" The light comes back: Rosa is standing between them with a pot of pasta. \"È aperto,\" she says, as if that explained it."
+     }
+    },
+    {
+     "words": [
+      "maestro",
+      "spiegare",
+      "sbagliare",
+      "ragione",
+      "stupido"
+     ],
+     "ep": {
+      "title": {
+       "t": "Quattro",
+       "en": "Four"
+      },
+      "set": "vicolo",
+      "cast": [
+       "pietro",
+       "marco"
+      ],
+      "beat": "Pietro got a four for the king who died of pasta. Out of five? Out of ten. He explains it calmly, like a lawyer: Marco was wrong, the teacher was right, and that costs four ice creams, one for every point."
+     }
+    },
+    {
+     "words": [
+      "macchina",
+      "guidare",
+      "strada",
+      "piano",
+      "fermare"
+     ],
+     "ep": {
+      "title": {
+       "t": "La strada!",
+       "en": "The road!"
+      },
+      "set": "carinside",
+      "cast": [
+       "enzo",
+       "marco"
+      ],
+      "beat": "Enzo drives Marco across Rome to buy strings for the guitar and explains life to him, with both hands and both eyes on Marco. \"La strada! Guarda la strada!\" After forty minutes they stop, shaken, in front of Enzo's bar. The shop was next door."
+     }
+    },
+    {
+     "words": [
+      "secondo",
+      "sperare",
+      "male",
+      "meglio",
+      "caro"
+     ],
+     "ep": {
+      "title": {
+       "t": "Secondo me",
+       "en": "If you ask me"
+      },
+      "set": "balcony",
+      "cast": [
+       "rosa",
+       "giulia"
+      ],
+      "beat": "Rosa and Giulia fold sheets on the balcony. How is Marco? \"Male, spero.\" When he feels bad, she feels better. Rosa folds. \"Secondo me ti piace.\" Giulia laughs far too loudly. Then Rosa pulls a man's shirt out of Giulia's basket, ironed and folded with great care: \"E questa, cara?\""
+     }
+    },
+    {
+     "words": [
+      "possibile",
+      "impossibile",
+      "mese",
+      "riconoscere",
+      "modo"
+     ],
+     "ep": {
+      "title": {
+       "t": "La voce dello zio",
+       "en": "The uncle's voice"
+      },
+      "set": "kitchen",
+      "cast": [
+       "gosha",
+       "giulia",
+       "marco"
+      ],
+      "beat": "Otello says in an old man's voice: \"Rosa, dov'è il mio caffè?\" Giulia recognises it at once: uncle Aldo! Impossible, he has been away for a month; the parrot repeats old things. \"Oggi piove,\" adds the old voice. They look at the window. It has only been raining since this morning."
+     }
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": {
+    "t": "L'altra casa",
+    "en": "The other flat"
+   },
+   "arc": "We learn what is going on across the landing: Aldo and Rosa have a deal as well, thirty days on trial after fifty years, and Rosa decides at the end. On this side of the landing they believe in a ghost who likes coffee, and keep watch together for the first time.",
+   "blocks": [
+    {
+     "words": [
+      "mercoledì",
+      "rimanere",
+      "promettere",
+      "decidere",
+      "condizione"
+     ],
+     "ep": {
+      "title": {
+       "t": "Poi vediamo",
+       "en": "Then we'll see"
+      },
+      "set": "kitchen",
+      "cast": [
+       "rosa",
+       "ded"
+      ],
+      "beat": "Aldo wants to know what day it is. Wednesday. So twenty days to go. He promised: thirty days here with her, that was the condition, and then she decides. \"Decidi cosa?\" – \"Se rimani.\" He looks at the cat, who is sitting in his chair, and asks if Baffo also had a trial period. \"Lui è un gatto.\""
+     }
+    },
+    {
+     "words": [
+      "spirito",
+      "bere",
+      "cibo",
+      "sicuro",
+      "oddio"
+     ],
+     "ep": {
+      "title": {
+       "t": "Uno spirito",
+       "en": "A ghost"
+      },
+      "set": "kitchen",
+      "cast": [
+       "marco",
+       "giulia"
+      ],
+      "beat": "Food disappears, coffee appears. Marco is sure: a ghost. Giulia does not believe in ghosts, and certainly not in one that drinks espresso and washes the cup. She turns round: the cup is washed. \"Oddio.\""
+     }
+    },
+    {
+     "words": [
+      "morte",
+      "esistere",
+      "palazzo",
+      "terribile",
+      "tipo"
+     ],
+     "ep": {
+      "title": {
+       "t": "È morto un tipo",
+       "en": "A guy died"
+      },
+      "set": "barcaffe",
+      "cast": [
+       "enzo",
+       "marco",
+       "giulia"
+      ],
+      "beat": "Of course there is a ghost, says Enzo, who knows the building. A terrible story: a guy died there. Of what? Enzo has to think. \"Di fame.\" In Rosa's building? Nobody at the bar believes that part."
+     }
+    },
+    {
+     "words": [
+      "guardia",
+      "svegliare",
+      "durante",
+      "controllare",
+      "magari"
+     ],
+     "ep": {
+      "title": {
+       "t": "La guardia",
+       "en": "On watch"
+      },
+      "set": "livingroom",
+      "cast": [
+       "giulia",
+       "marco",
+       "ded"
+      ],
+      "beat": "Armed with a pan and a broom they keep watch; if one falls asleep the other wakes him. Both are asleep within a minute. Aldo comes in on tiptoe, makes his coffee, looks at his niece for a moment, and puts his old coat over the two of them. Otello, softly: \"Buonanotte, Aldo.\""
+     }
+    },
+    {
+     "words": [
+      "ringraziare",
+      "scherzare",
+      "ridere",
+      "pure",
+      "mentre"
+     ],
+     "ep": {
+      "title": {
+       "t": "Di cosa?",
+       "en": "What for?"
+      },
+      "set": "livingroom",
+      "cast": [
+       "marco",
+       "giulia"
+      ],
+      "beat": "In the morning they wake up under one old coat, and each thinks that the other put it there. They thank each other. \"Di cosa?\" – \"Lo sai.\" Both find it very kind and nobody asks another question, while behind them the coffee pot is steaming again."
+     }
+    },
+    {
+     "words": [
+      "proteggere",
+      "funzionare",
+      "contro",
+      "vendere",
+      "affare"
+     ],
+     "ep": {
+      "title": {
+       "t": "Contro gli spiriti",
+       "en": "Against ghosts"
+      },
+      "set": "vicolo",
+      "cast": [
+       "pietro",
+       "marco",
+       "giulia"
+      ],
+      "beat": "Pietro sells something that works against ghosts: five euros each. It is an onion. How does it protect you? \"Ha funzionato con me. Hai mai visto uno spirito?\" Marco buys two. Giulia laughs at him, and once he has gone round the corner she buys three."
+     }
+    },
+    {
+     "words": [
+      "buonasera",
+      "ricevere",
+      "bravo",
+      "indietro",
+      "ok"
+     ],
+     "ep": {
+      "title": {
+       "t": "Non sono Aldo",
+       "en": "I'm not Aldo"
+      },
+      "set": "stairwell",
+      "cast": [
+       "ded",
+       "pietro"
+      ],
+      "beat": "Late in the evening Pietro meets an old man behind a newspaper. \"Buonasera, signor Aldo.\" – \"Non sono Aldo.\" But since they are talking: has Marco Ferri received the letter? Pietro thinks of his school bag. \"È in casa, no?\" Bravo! Aldo gives him two euros more. For once Pietro would rather give them back."
+     }
+    },
+    {
+     "words": [
+      "alto",
+      "basso",
+      "età",
+      "faccia",
+      "verso"
+     ],
+     "ep": {
+      "title": {
+       "t": "Con i baffi",
+       "en": "With a moustache"
+      },
+      "set": "stairwell",
+      "cast": [
+       "giulia",
+       "rosa",
+       "boris"
+      ],
+      "beat": "Giulia has seen a man go into Rosa's flat. \"Un uomo? Alla mia età?\" Tall or short? Short, old, \"con i baffi\". Rosa disappears, comes back and holds up the cat: \"Baffo!\" Giulia studies his face for a long time. Baffo studies hers."
+     }
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": {
+    "t": "Il presidente",
+    "en": "The president"
+   },
+   "arc": "The building elects its president. That has always been Rosa; now Giulia stands against her, with a programme of thirty-eight points. When the votes are counted there is one more than there are people in the building, and one of them was for Giulia.",
+   "blocks": [
+    {
+     "words": [
+      "giovedì",
+      "presidente",
+      "voto",
+      "cambiare",
+      "bisognare"
+     ],
+     "ep": {
+      "title": {
+       "t": "Il presidente del palazzo",
+       "en": "The president of the building"
+      },
+      "set": "stairwell",
+      "cast": [
+       "giulia",
+       "rosa",
+       "enzo"
+      ],
+      "beat": "On Thursday the building votes for its president. The president is Rosa. Since when? \"Da sempre.\" Has there ever been a vote? \"Perché?\" Giulia thinks that things must change, and writes her own name under Rosa's. Rosa hands her a better pen."
+     }
+    },
+    {
+     "words": [
+      "programma",
+      "ordine",
+      "punto",
+      "primo",
+      "governo"
+     ],
+     "ep": {
+      "title": {
+       "t": "Trentotto punti",
+       "en": "Thirty-eight points"
+      },
+      "set": "bathroom",
+      "cast": [
+       "giulia",
+       "marco",
+       "gosha"
+      ],
+      "beat": "Giulia practises her speech at the bathroom mirror, with Marco on the edge of the bath as her audience. First point: order. Second point: order on the stairs. At point nine he is asleep with his eyes open, an art he learnt at school. \"Ordine!\" shouts Otello every time his head drops."
+     }
+    },
+    {
+     "words": [
+      "politica",
+      "popolo",
+      "semplice",
+      "nemico",
+      "abbastanza"
+     ],
+     "ep": {
+      "title": {
+       "t": "È semplice",
+       "en": "It's simple"
+      },
+      "set": "barcaffe",
+      "cast": [
+       "rosa",
+       "enzo",
+       "pietro"
+      ],
+      "beat": "Rosa's campaign is simple: she goes from table to table with a tray of pasta and asks after everybody's mother. \"Questa è politica,\" says Enzo with his mouth full. And her programme? \"Mangia.\" Pietro, who works for both sides, writes down who ate how much."
+     }
+    },
+    {
+     "words": [
+      "discorso",
+      "diritto",
+      "legge",
+      "cittadino",
+      "libertà"
+     ],
+     "ep": {
+      "title": {
+       "t": "Cittadini!",
+       "en": "Citizens!"
+      },
+      "set": "piazza",
+      "cast": [
+       "giulia",
+       "pietro",
+       "boris"
+      ],
+      "beat": "Giulia gives her great speech in the square: citizens, the law, freedom, and the right to a clean staircase. Her audience is Pietro, whom she has paid, and Baffo. Pietro claps in the wrong places, exactly eleven times, as agreed. Baffo falls into the fountain."
+     }
+    },
+    {
+     "words": [
+      "valere",
+      "prezzo",
+      "milione",
+      "quindi",
+      "migliore"
+     ],
+     "ep": {
+      "title": {
+       "t": "Quanto vale un voto?",
+       "en": "What's a vote worth?"
+      },
+      "set": "stairwell",
+      "cast": [
+       "pietro",
+       "marco"
+      ],
+      "beat": "Marco wants to buy a vote for Giulia without her knowing. Pietro is ten and cannot vote, but he talks to everybody, so his word is worth a million. For Marco, a friend: the best price, three ice creams. Marco asks for a receipt."
+     }
+    },
+    {
+     "words": [
+      "sette",
+      "risultato",
+      "scegliere",
+      "contare",
+      "meno"
+     ],
+     "ep": {
+      "title": {
+       "t": "Sette voti",
+       "en": "Seven votes"
+      },
+      "set": "barcaffe",
+      "cast": [
+       "enzo",
+       "giulia",
+       "rosa"
+      ],
+      "beat": "Enzo reads out the votes: Rosa, Rosa, Giulia, Rosa, \"Ordine\", Rosa… and one more: \"Aldo\". Aldo is far away. And that makes seven votes, but only six people vote in this building. Enzo counts again, with a spoon. Rosa has won, so she sees no reason to go on counting."
+     }
+    },
+    {
+     "words": [
+      "unico",
+      "felice",
+      "facile",
+      "difficile",
+      "almeno"
+     ],
+     "ep": {
+      "title": {
+       "t": "Almeno uno",
+       "en": "At least one"
+      },
+      "set": "balcony",
+      "cast": [
+       "giulia",
+       "marco"
+      ],
+      "beat": "Giulia has lost, with a single vote. At least there is one. It was not her own, she voted for order. Who could it be? The handwriting has a little guitar in the corner. Marco pulls up his scarf: \"È difficile saperlo.\" She keeps the ballot paper."
+     }
+    },
+    {
+     "words": [
+      "bugia",
+      "onore",
+      "pazzo",
+      "attento",
+      "comune"
+     ],
+     "ep": {
+      "title": {
+       "t": "Chi hai votato?",
+       "en": "Who did you vote for?"
+      },
+      "set": "kitchen",
+      "cast": [
+       "rosa",
+       "ded"
+      ],
+      "beat": "Rosa knows whose the seventh vote was. \"Hai votato! Sei pazzo?\" Aldo has his honour: it is his building. Did anyone see him? He had a newspaper. And whom did he vote for? \"Per te.\" She waits. \"Per me.\" He got one vote and is quite pleased."
+     }
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": {
+    "t": "Quando ero piccola",
+    "en": "When I was little"
+   },
+   "arc": "Friday, Marco's concert at the bar. The old days are in the air: Giulia finds pencil marks on the wall, Rosa tells Pietro about a train she did not take. Enzo has printed \"Marco Ferri\" on the posters and put them on the internet, and somebody writes back.",
+   "blocks": [
+    {
+     "words": [
+      "giocare",
+      "nonna",
+      "segno",
+      "muro",
+      "ricordo"
+     ],
+     "ep": {
+      "title": {
+       "t": "Il segno sul muro",
+       "en": "The mark on the wall"
+      },
+      "set": "bedroom",
+      "cast": [
+       "giulia",
+       "marco"
+      ],
+      "beat": "When Giulia was little she used to play here. On the bedroom wall are pencil marks: this tall at six, this tall at nine. Next to them another name: Marco F. \"Ma eri alto!\" Giulia says he always stood on his toes. Marco stands against the wall, on his toes, and hates that boy a little."
+     }
+    },
+    {
+     "words": [
+      "treno",
+      "stazione",
+      "amare",
+      "partire",
+      "nove"
+     ],
+     "ep": {
+      "title": {
+       "t": "Il treno delle nove",
+       "en": "The nine o'clock train"
+      },
+      "set": "kitchen",
+      "cast": [
+       "rosa",
+       "pietro"
+      ],
+      "beat": "Pietro peels potatoes and Rosa tells him about a man she loved. He was waiting for her at the station, they were going to leave together. And she? \"Ho avuto paura.\" The wardrobe says: \"Io ho aspettato. Alle nove è partito.\" Pietro stops peeling. \"È vecchio,\" says Rosa about the wardrobe."
+     }
+    },
+    {
+     "words": [
+      "artista",
+      "famoso",
+      "pubblicare",
+      "internet",
+      "cantare"
+     ],
+     "ep": {
+      "title": {
+       "t": "Artista famoso",
+       "en": "Famous artist"
+      },
+      "set": "barcaffe",
+      "cast": [
+       "enzo",
+       "marco"
+      ],
+      "beat": "Enzo proudly shows the poster: MARCO FERRI, FAMOUS ARTIST. No, says Marco, not the surname! Why not? It sounds good. And it is already on the internet, the whole world can see it. Marco laughs like someone falling down stairs."
+     }
+    },
+    {
+     "words": [
+      "spettacolo",
+      "pubblico",
+      "serata",
+      "continuare",
+      "vi"
+     ],
+     "ep": {
+      "title": {
+       "t": "Lo spettacolo",
+       "en": "The show"
+      },
+      "set": "barcaffe",
+      "cast": [
+       "marco",
+       "enzo",
+       "giulia"
+      ],
+      "beat": "The show. The audience: Rosa, Pietro, a cat. \"Ciao, amore…\" sings Marco, and there it ends as always. Silence; Enzo starts to clap to be kind. Then from the door, in her matter-of-fact voice and a bit too loud, Giulia sings the second line. He goes on."
+     }
+    },
+    {
+     "words": [
+      "camminare",
+      "passo",
+      "divertire",
+      "po'",
+      "giro"
+     ],
+     "ep": {
+      "title": {
+       "t": "Un giro",
+       "en": "A little walk"
+      },
+      "set": "piazza",
+      "cast": [
+       "giulia",
+       "marco"
+      ],
+      "beat": "They walk home through the empty square and take the long way without mentioning it. Did she have fun? No. A bit. They have been walking in step for a while; Giulia notices and changes foot. He changes too."
+     }
+    },
+    {
+     "words": [
+      "capello",
+      "vento",
+      "cadere",
+      "falso",
+      "notare"
+     ],
+     "ep": {
+      "title": {
+       "t": "I capelli di Enzo",
+       "en": "Enzo's hair"
+      },
+      "set": "street",
+      "cast": [
+       "enzo",
+       "pietro"
+      ],
+      "beat": "A gust of wind, a cry from off screen, and Enzo's beautiful hair slides across the empty street. Pietro picks it up. \"Enzo, sono caduti i capelli.\" From behind the corner, where Enzo prefers to stay, comes only his voice: Pietro has seen nothing. A pause. \"Un gelato.\""
+     }
+    },
+    {
+     "words": [
+      "rischio",
+      "aria",
+      "prigione",
+      "scappare",
+      "tranquillo"
+     ],
+     "ep": {
+      "title": {
+       "t": "L'aria",
+       "en": "Fresh air"
+      },
+      "set": "stairwell",
+      "cast": [
+       "rosa",
+       "ded"
+      ],
+      "beat": "Rosa catches Aldo coming up the stairs: he was at the concert, behind a newspaper with two holes. Is he mad, what a risk! \"La tua casa è una prigione!\" The door is there, she says, he can go. He looks at the door. \"Hai fatto la pasta?\" She has."
+     }
+    },
+    {
+     "words": [
+      "messaggio",
+      "video",
+      "preoccupare",
+      "importare",
+      "risposta"
+     ],
+     "ep": {
+      "title": {
+       "t": "Una risposta",
+       "en": "A reply"
+      },
+      "set": "barcaffe",
+      "cast": [
+       "enzo",
+       "marco"
+      ],
+      "beat": "Midnight. Enzo is delighted: the video of the concert already has an answer. He reads it out: \"Bella canzone. Ma Marco Ferri sono io.\" Who writes such a thing? It doesn't matter, says Marco. Is he worried? No! He drinks a glass of water, then the vase."
+     }
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": {
+    "t": "Un lavoro nuovo",
+    "en": "A new job"
+   },
+   "arc": "Saturday. Giulia gets stuck in the lift, and through the closed door she can finally say that she has no job any more. Marco has known for days. By the evening she is working at Enzo's bar and the customers have to take a number. Pietro shows Marco the letter that never left his school bag.",
+   "blocks": [
+    {
+     "words": [
+      "bloccare",
+      "muovere",
+      "spingere",
+      "forza",
+      "tirare"
+     ],
+     "ep": {
+      "title": {
+       "t": "Sono bloccata",
+       "en": "I'm stuck"
+      },
+      "set": "stairwell",
+      "cast": [
+       "marco",
+       "giulia",
+       "rosa"
+      ],
+      "beat": "The lift has stopped between two floors with Giulia in it; we only hear her voice. \"Non ti muovere!\" shouts Marco. \"E dove vado?\" He pulls, Rosa pushes, both on the wrong door, and between them they manage to open the electricity box."
+     }
+    },
+    {
+     "words": [
+      "peggio",
+      "senso",
+      "giusto",
+      "dimenticare",
+      "dispiacere"
+     ],
+     "ep": {
+      "title": {
+       "t": "Lo so",
+       "en": "I know"
+      },
+      "set": "stairwell",
+      "cast": [
+       "giulia",
+       "marco"
+      ],
+      "beat": "Still in the lift. Through the closed door it is easier: Giulia says that she has no job any more. \"Lo so,\" says Marco from outside. Since when? Since Monday. Why did he say nothing? \"Perché tu non hai detto niente.\" A long silence in the lift. \"Il signor Latte non esiste, vero?\" The door opens; both study the floor."
+     }
+    },
+    {
+     "words": [
+      "assumere",
+      "occasione",
+      "servire",
+      "interessare",
+      "aiuto"
+     ],
+     "ep": {
+      "title": {
+       "t": "Ti assumo io",
+       "en": "I'll hire you"
+      },
+      "set": "barcaffe",
+      "cast": [
+       "enzo",
+       "giulia",
+       "marco"
+      ],
+      "beat": "Enzo, who has heard nothing, offers Giulia a job at the bar before anyone has told him that she needs one. An opportunity! He needs help. She isn't interested, she has a degree in order. How much? Enzo names a sum. She takes the cloth off his shoulder."
+     }
+    },
+    {
+     "words": [
+      "imparare",
+      "insegnare",
+      "doppio",
+      "lungo",
+      "normale"
+     ],
+     "ep": {
+      "title": {
+       "t": "Un caffè normale",
+       "en": "A normal coffee"
+      },
+      "set": "barcaffe",
+      "cast": [
+       "enzo",
+       "giulia"
+      ],
+      "beat": "Enzo teaches her: there is no normal coffee. There is short, long, double, long but not too long, double in a glass, and Rosa's, which must not be discussed. Giulia writes it all down in a table with nine columns. \"E un caffè normale?\" Enzo has to sit down."
+     }
+    },
+    {
+     "words": [
+      "organizzare",
+      "sistema",
+      "numero",
+      "togliere",
+      "otto"
+     ],
+     "ep": {
+      "title": {
+       "t": "Numero otto!",
+       "en": "Number eight!"
+      },
+      "set": "barcaffe",
+      "cast": [
+       "giulia",
+       "enzo",
+       "rosa"
+      ],
+      "beat": "Enzo was out for an hour. Giulia has organised the bar: a system, a line, numbers. Everybody stands silently in a row. \"Numero otto!\" Rosa has number nine and there is no number eight. She waits like everyone else, for the first time in her life, and it cannot last."
+     }
+    },
+    {
+     "words": [
+      "inviare",
+      "buttare",
+      "denaro",
+      "neanche",
+      "scoprire"
+     ],
+     "ep": {
+      "title": {
+       "t": "La lettera",
+       "en": "The letter"
+      },
+      "set": "vicolo",
+      "cast": [
+       "pietro",
+       "marco"
+      ],
+      "beat": "Pietro takes a letter out of his bag: \"Per Marco Ferri.\" Aldo gave him money to post it, a month ago. So Ferri knows nothing! Marco is so happy that he kisses the boy. Throw it away, nobody will find out! Pietro looks at the letter. \"Una lettera non si butta.\" It seems he has rules too."
+     }
+    },
+    {
+     "words": [
+      "guadagnare",
+      "pizza",
+      "cena",
+      "attraverso",
+      "condividere"
+     ],
+     "ep": {
+      "title": {
+       "t": "Metà e metà",
+       "en": "Half and half"
+      },
+      "set": "livingroom",
+      "cast": [
+       "giulia",
+       "marco",
+       "gosha"
+      ],
+      "beat": "Giulia has earned her first money at the bar and buys a pizza for dinner. She lays it exactly across the line: her half, his half. Then an olive rolls over the border. They look at it. She pushes it back to him with one finger: \"È tua.\""
+     }
+    },
+    {
+     "words": [
+      "rubare",
+      "gioco",
+      "partita",
+      "odio",
+      "mezzo"
+     ],
+     "ep": {
+      "title": {
+       "t": "Ancora una",
+       "en": "One more"
+      },
+      "set": "kitchen",
+      "cast": [
+       "rosa",
+       "ded",
+       "boris"
+      ],
+      "beat": "Rosa and Aldo play cards for the washing-up. She steals a card; he saw it. She? He counts: there are five kings on the table. \"Ti odio.\" She deals. \"Un'altra?\" – \"Un'altra.\" Baffo is sitting on the sixth king."
+     }
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": {
+    "t": "Domenica al mare",
+    "en": "Sunday at the sea"
+   },
+   "arc": "Everybody goes to the seaside in Enzo's car, except Aldo, who has his flat to himself for one whole day. Marco comes closer to the truth than ever before. Pietro has a conscience and has posted the letter: it arrives by Tuesday.",
+   "blocks": [
+    {
+     "words": [
+      "auto",
+      "spazio",
+      "fretta",
+      "borsa",
+      "cavolo"
+     ],
+     "ep": {
+      "title": {
+       "t": "Che cavolo…",
+       "en": "What the heck…"
+      },
+      "set": "carinside",
+      "cast": [
+       "enzo",
+       "rosa",
+       "marco"
+      ],
+      "beat": "There is no room in Enzo's car, because Rosa's bag has the front seat. \"Che cavolo hai in questa borsa?\" Rosa opens it, a little hurt, and lifts out a cabbage. One never knows, at the sea. Enzo is in a hurry; the car does not start."
+     }
+    },
+    {
+     "words": [
+      "mare",
+      "sole",
+      "isola",
+      "nave",
+      "convincere"
+     ],
+     "ep": {
+      "title": {
+       "t": "È un'isola",
+       "en": "It's an island"
+      },
+      "set": "beach",
+      "cast": [
+       "giulia",
+       "marco"
+      ],
+      "beat": "Giulia sees an island. It is a ship, says Marco. She proves with three arguments that it is an island. The island gives a long hoot and leaves. Giulia watches it go: \"Le isole si muovono.\" He agrees at once, which annoys her more than anything."
+     }
+    },
+    {
+     "words": [
+      "pace",
+      "sorella",
+      "roba",
+      "tenere",
+      "spostare"
+     ],
+     "ep": {
+      "title": {
+       "t": "Pace",
+       "en": "Peace"
+      },
+      "set": "livingroom",
+      "cast": [
+       "ded",
+       "gosha"
+      ],
+      "beat": "Alone at home at last! Aldo makes coffee, dances with Otello, and is shocked: they have moved all his things, and there is a line on his floor. The telephone rings and he answers out of habit. It is his sister, Giulia's mother. \"Aldo?\" – \"…No, signora.\" He hangs up and moves his chair back where it belongs."
+     }
+    },
+    {
+     "words": [
+      "coraggio",
+      "veramente",
+      "diverso",
+      "intendere",
+      "significare"
+     ],
+     "ep": {
+      "title": {
+       "t": "Quello che dico",
+       "en": "What I'm saying"
+      },
+      "set": "beach",
+      "cast": [
+       "marco",
+       "giulia",
+       "rosa"
+      ],
+      "beat": "Marco takes all his courage: \"Io non sono quello che pensi.\" Giulia nods: neither is she, everybody is different. No, he means really! She thinks that this is beautiful, and she puts her head on his shoulder. He could correct her now. \"SI MANGIA!\" calls Rosa."
+     }
+    },
+    {
+     "words": [
+      "notizia",
+      "entro",
+      "stato",
+      "subito",
+      "fortuna"
+     ],
+     "ep": {
+      "title": {
+       "t": "Buona o brutta?",
+       "en": "Good or bad?"
+      },
+      "set": "beach",
+      "cast": [
+       "pietro",
+       "marco"
+      ],
+      "beat": "Pietro has news. Good or bad? He has posted the letter to Marco Ferri; it will arrive by Tuesday. Why?! \"Era giusto.\" He himself seems surprised. He gives Marco back one euro, the first in his life, and walks into the sea in his shoes."
+     }
+    },
+    {
+     "words": [
+      "ritorno",
+      "pelle",
+      "colore",
+      "verde",
+      "blu"
+     ],
+     "ep": {
+      "title": {
+       "t": "Di che colore sono?",
+       "en": "What colour am I?"
+      },
+      "set": "carinside",
+      "cast": [
+       "enzo",
+       "giulia",
+       "marco"
+      ],
+      "beat": "On the way back Giulia reports the damage: her skin is red, Marco is green because of the bends, and Pietro was blue when they got him out of the water. And he, asks Enzo, after eight hours in the sun? They look at him for a long time. \"Normale.\" He does not say another word until Rome."
+     }
+    },
+    {
+     "words": [
+      "dubbio",
+      "comunque",
+      "giurare",
+      "situazione",
+      "preferire"
+     ],
+     "ep": {
+      "title": {
+       "t": "La voce di Aldo",
+       "en": "Aldo's voice"
+      },
+      "set": "kitchen",
+      "cast": [
+       "giulia",
+       "marco"
+      ],
+      "beat": "Giulia's mother swears on the phone that a man with Aldo's voice answered here this afternoon. Impossible, nobody was at home. Anyway, there is a dirty cup, and the uncle's chair is back in its old place. \"Preferisco non sapere,\" says Marco. She does not prefer that at all."
+     }
+    },
+    {
+     "words": [
+      "valigia",
+      "colazione",
+      "invece",
+      "fino",
+      "nemmeno"
+     ],
+     "ep": {
+      "title": {
+       "t": "In bagno",
+       "en": "To the bathroom"
+      },
+      "set": "livingroom",
+      "cast": [
+       "marco",
+       "giulia",
+       "gosha"
+      ],
+      "beat": "Marco wants to disappear before the letter arrives and creeps through the dark flat with his suitcase. \"Dove vai?\" – \"In bagno.\" With a suitcase? Giulia only says that she is making breakfast tomorrow, instead of him, at seven. He stands there for a while. Then he unpacks, one shirt after the other."
+     }
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": {
+    "t": "Arriverà un uomo",
+    "en": "A man will come"
+   },
+   "arc": "Half-time: fifteen days gone, fifteen to go. Rosa reads in the cards that a man will come, and a man in an orange hoodie comes. He is polite, he likes the neighbourhood, and he has a letter in his pocket. Marco, Rosa and Pietro found a secret service.",
+   "blocks": [
+    {
+     "words": [
+      "futuro",
+      "incontrare",
+      "prossimo",
+      "cuore",
+      "seguire"
+     ],
+     "ep": {
+      "title": {
+       "t": "Il futuro",
+       "en": "The future"
+      },
+      "set": "kitchen",
+      "cast": [
+       "rosa",
+       "marco",
+       "giulia"
+      ],
+      "beat": "Rosa reads Giulia's cards: soon she will meet a man. Marco, very quickly: \"Quando?\" In the next few days. With a letter. Marco knocks over the wine. And what should she do? Rosa looks from one to the other: \"Segui il cuore.\" Then she steals a card back."
+     }
+    },
+    {
+     "words": [
+      "mille",
+      "solito",
+      "aggiungere",
+      "circa",
+      "campione"
+     ],
+     "ep": {
+      "title": {
+       "t": "A metà",
+       "en": "Halfway"
+      },
+      "set": "barcaffe",
+      "cast": [
+       "enzo",
+       "rosa"
+      ],
+      "beat": "Half-time at the bar: the bets have reached about a thousand euros. Enzo sees himself as a champion of the business. Rosa adds ten euros, as usual on Marco, and as usual at eleven o'clock. This time she also wants to know if one can bet on \"nobody\"."
+     }
+    },
+    {
+     "words": [
+      "pagina",
+      "parola",
+      "cancellare",
+      "smettere",
+      "cominciare"
+     ],
+     "ep": {
+      "title": {
+       "t": "Cara Giulia",
+       "en": "Dear Giulia"
+      },
+      "set": "livingroom",
+      "cast": [
+       "marco",
+       "gosha"
+      ],
+      "beat": "Marco will confess in writing. \"Cara Giulia, io non sono…\" He crosses it out. He begins again. Otello reads along, aloud. By midnight the floor is white with paper balls. What lies on the kitchen table next morning is: \"Cara Giulia, non c'è latte. Marco.\""
+     }
+    },
+    {
+     "words": [
+      "quartiere",
+      "appartamento",
+      "zona",
+      "cellulare",
+      "vostro"
+     ],
+     "ep": {
+      "title": {
+       "t": "Un caffè, Paola",
+       "en": "A coffee, Paola"
+      },
+      "set": "barcaffe",
+      "cast": [
+       "dima",
+       "giulia"
+      ],
+      "beat": "A man in an orange hoodie and two different shoes orders a coffee from Giulia without taking the phone from his ear. He loves \"il vostro quartiere\". How much is a flat in this area? He calls her Paola. When the coffee comes he pulls out a letter and uses it as a saucer."
+     }
+    },
+    {
+     "words": [
+      "gamba",
+      "terra",
+      "nascondere",
+      "piede",
+      "soltanto"
+     ],
+     "ep": {
+      "title": {
+       "t": "Cosa fai lì?",
+       "en": "What are you doing down there?"
+      },
+      "set": "barcaffe",
+      "cast": [
+       "enzo",
+       "dima",
+       "marco"
+      ],
+      "beat": "Marco sees the letter and is under the counter within a second. \"Conosce un certo Marco?\" the man asks Enzo. Enzo opens his mouth, feels a hand on his trouser leg, and closes it. \"Marco? Ce ne sono mille.\" What are those feet down there? \"Sono miei,\" says Enzo, who now has four."
+     }
+    },
+    {
+     "words": [
+      "edificio",
+      "documento",
+      "ufficiale",
+      "sbagliato",
+      "arrivederci"
+     ],
+     "ep": {
+      "title": {
+       "t": "Non c'è nessun Aldo",
+       "en": "There is no Aldo"
+      },
+      "set": "stairwell",
+      "cast": [
+       "dima",
+       "rosa"
+      ],
+      "beat": "The man in the hoodie finds the building and rings at Rosa's. He is looking for Aldo's flat; he has an official document. Rosa cannot read without glasses. Aldo? No Aldo here. \"C'è scritto sulla porta.\" She unscrews the little sign, puts it in her apron: wrong door, goodbye."
+     }
+    },
+    {
+     "words": [
+      "operazione",
+      "missione",
+      "obiettivo",
+      "evitare",
+      "entrambi"
+     ],
+     "ep": {
+      "title": {
+       "t": "Operazione Ferri",
+       "en": "Operation Ferri"
+      },
+      "set": "stairwell",
+      "cast": [
+       "rosa",
+       "pietro",
+       "marco"
+      ],
+      "beat": "A secret meeting on the stairs. Rosa has seen every episode of Captain Neri and takes command: Operation Ferri. The objective: he and Giulia must not meet. \"Si sono già incontrati,\" says Pietro. Nobody speaks. New objective."
+     }
+    },
+    {
+     "words": [
+      "firmare",
+      "camera",
+      "contratto",
+      "società",
+      "cioè"
+     ],
+     "ep": {
+      "title": {
+       "t": "Firmerà",
+       "en": "She'll sign"
+      },
+      "set": "hotel",
+      "cast": [
+       "dima"
+      ],
+      "beat": "At night Ferri phones from the hotel: the company will be happy. Six rooms, that is, eight, if one takes out the kitchen. The niece? She will sign. She lives there with somebody called Marco Ferri. He laughs. He stops laughing. \"Cioè… con me?\""
+     }
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "title": {
+    "t": "Due Marco",
+    "en": "Two Marcos"
+   },
+   "arc": "Marco has to keep Ferri and Giulia apart, but she already likes the man with the lists. Ferri rings at the right door at last and finds a \"Mr Enzo\" there. By the evening the whole bar knows that there are two Marcos; only Giulia does not, and she is invited to dinner.",
+   "blocks": [
+    {
+     "words": [
+      "guida",
+      "chiesa",
+      "antico",
+      "secolo",
+      "arte"
+     ],
+     "ep": {
+      "title": {
+       "t": "La guida",
+       "en": "The guide"
+      },
+      "set": "piazza",
+      "cast": [
+       "pietro",
+       "dima"
+      ],
+      "beat": "Pietro offers himself as a guide and leads Ferri away from the building. This is a very old church. That is another church. In which century was it built? \"Di lunedì.\" After the fourth church Ferri notices that it is always the same one, from the other side."
+     }
+    },
+    {
+     "words": [
+      "lista",
+      "carino",
+      "perfetto",
+      "stile",
+      "adorare"
+     ],
+     "ep": {
+      "title": {
+       "t": "Anche Lei?",
+       "en": "You too?"
+      },
+      "set": "barcaffe",
+      "cast": [
+       "giulia",
+       "dima",
+       "enzo"
+      ],
+      "beat": "Ferri works through a list. \"Anche Lei ha una lista?\" Giulia puts hers next to it: same pen, same little boxes. For the first time somebody understands her. \"Adoro il Suo stile, Paola.\" The name does not matter to her now. Enzo dries the same glass for five minutes."
+     }
+    },
+    {
+     "words": [
+      "tizio",
+      "interessante",
+      "cattivo",
+      "differenza",
+      "qualsiasi"
+     ],
+     "ep": {
+      "title": {
+       "t": "Un tizio",
+       "en": "Some guy"
+      },
+      "set": "shop",
+      "cast": [
+       "giulia",
+       "marco"
+      ],
+      "beat": "In the shop Giulia tells Marco about an interesting guy at the bar. He has a list! Marco has lists as well, any number. What is on them? He looks along the shelf. \"Uno: latte. Due: … altro latte.\" And what is he called, this guy? She forgot to ask. Marco breathes again."
+     }
+    },
+    {
+     "words": [
+      "crescere",
+      "centrale",
+      "offerta",
+      "trattare",
+      "piuttosto"
+     ],
+     "ep": {
+      "title": {
+       "t": "L'offerta",
+       "en": "The offer"
+      },
+      "set": "stairwell",
+      "cast": [
+       "dima",
+       "rosa"
+      ],
+      "beat": "Rosa opens the door and sees, behind the hoodie, the small boy who broke her window. How he has grown! She is about to say something nice. \"Signora, vende?\" Central location, he makes her a good offer, one can negotiate. Rosa: \"Piuttosto mangio il gatto.\" The door closes. Baffo has heard it."
+     }
+    },
+    {
+     "words": [
+      "esattamente",
+      "cervello",
+      "medico",
+      "chiaro",
+      "genitore"
+     ],
+     "ep": {
+      "title": {
+       "t": "Come suo padre",
+       "en": "Like his father"
+      },
+      "set": "balcony",
+      "cast": [
+       "ded",
+       "rosa"
+      ],
+      "beat": "From behind the washing Aldo watches a man in the lane. That one looks exactly like old Ferri: it is clear, like father, like son! But young Ferri has been living across the landing for two weeks? \"Hai bisogno di un medico,\" says Rosa. Now she is lying to him as well, and she counts on her fingers whom she still has to lie to."
+     }
+    },
+    {
+     "words": [
+      "presentare",
+      "permettere",
+      "vicino",
+      "desiderare",
+      "né"
+     ],
+     "ep": {
+      "title": {
+       "t": "Ciao, Marco!",
+       "en": "Hi, Marco!"
+      },
+      "set": "stairwell",
+      "cast": [
+       "marco",
+       "dima",
+       "enzo"
+      ],
+      "beat": "The bell. Ferri stands at the right door. \"Permette? Marco Ferri.\" Marco, scarf up: \"Piacere. … Enzo.\" Neither Giulia nor Aldo is at home, unfortunately. Then the real Enzo comes up the stairs with a tray: \"Ciao, Marco!\" – \"Ciao,\" say both of them."
+     }
+    },
+    {
+     "words": [
+      "fidare",
+      "chiunque",
+      "infatti",
+      "parecchio",
+      "finto"
+     ],
+     "ep": {
+      "title": {
+       "t": "Mi posso fidare?",
+       "en": "Can I trust you?"
+      },
+      "set": "barcaffe",
+      "cast": [
+       "marco",
+       "enzo",
+       "pietro"
+      ],
+      "beat": "Marco has to tell Enzo everything. Can he trust him? Him? Everybody trusts him! Enzo closes his lips with an invisible key and gives the key to Marco. Cut, ten minutes later, the whole bar raises its cups: \"Ciao, falso Marco!\" Pietro is furious: that was his information."
+     }
+    },
+    {
+     "words": [
+      "ristorante",
+      "invitare",
+      "proposta",
+      "fidanzato",
+      "compagnia"
+     ],
+     "ep": {
+      "title": {
+       "t": "È una proposta",
+       "en": "It's a proposal"
+      },
+      "set": "kitchen",
+      "cast": [
+       "giulia",
+       "marco",
+       "gosha"
+      ],
+      "beat": "Giulia is invited to a restaurant tomorrow, by the guy with the list. It is only a business proposal, he is not her boyfriend. Marco drops one plate. She wants to put on something nice. He drops the second. \"Fidanzato!\" says Otello, who likes the new word."
+     }
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "title": {
+    "t": "Il tavolo per due",
+    "en": "The table for two"
+   },
+   "arc": "Italy is playing and Enzo's bar holds its breath. In the evening Giulia dines with the interesting guy, and the guitarist at the next table looks familiar. To save himself Marco invents a brother, and Giulia, who likes to put families in order, invites the brother to her birthday.",
+   "blocks": [
+    {
+     "words": [
+      "squadra",
+      "nazionale",
+      "campo",
+      "finale",
+      "posizione"
+     ],
+     "ep": {
+      "title": {
+       "t": "La finale",
+       "en": "The final"
+      },
+      "set": "barcaffe",
+      "cast": [
+       "enzo",
+       "giulia",
+       "rosa"
+      ],
+      "beat": "Tonight the national team plays in the final. At the bar everybody sits exactly where they sat last time they won, in the same clothes. Giulia, who did not know, puts the chairs in a straight line. Enzo cannot speak. He points at a chair and weeps."
+     }
+    },
+    {
+     "words": [
+      "tedesco",
+      "inglese",
+      "francese",
+      "americano",
+      "italiano"
+     ],
+     "ep": {
+      "title": {
+       "t": "Questo è tedesco",
+       "en": "That one's German"
+      },
+      "set": "barcaffe",
+      "cast": [
+       "giulia",
+       "enzo",
+       "rosa"
+      ],
+      "beat": "Giulia can tell from the order where people come from. A cappuccino at five: German. Tea with milk: English. Coffee in a bucket: American. One small coffee, standing up, in four seconds: Italian. She is never wrong. And that woman who sent the coffee back three times, French? Enzo looks. \"È Rosa.\""
+     }
+    },
+    {
+     "words": [
+      "rete",
+      "palla",
+      "battere",
+      "colpire",
+      "radio"
+     ],
+     "ep": {
+      "title": {
+       "t": "Rete!",
+       "en": "Goal!"
+      },
+      "set": "barcaffe",
+      "cast": [
+       "enzo",
+       "rosa",
+       "ded"
+      ],
+      "beat": "The match. The picture at the bar is three seconds late, and somewhere upstairs an old man with a radio is not. \"RETE!\" he shouts, while on the screen the ball is still in midfield. Enzo goes to the window with a broom. Rosa turns the volume up and looks at nobody."
+     }
+    },
+    {
+     "words": [
+      "scorso",
+      "scelta",
+      "successo",
+      "banca",
+      "progetto"
+     ],
+     "ep": {
+      "title": {
+       "t": "Il mio progetto",
+       "en": "My project"
+      },
+      "set": "restaurant",
+      "cast": [
+       "dima",
+       "giulia"
+      ],
+      "beat": "Dinner. Ferri talks about his success: last year, this year, the bank, the project. Giulia makes a list in her head of things he has asked about her. He would like to choose for her. She has already folded her napkin into a boat, then two boats."
+     }
+    },
+    {
+     "words": [
+      "locale",
+      "resto",
+      "ricco",
+      "coppia",
+      "ordinare"
+     ],
+     "ep": {
+      "title": {
+       "t": "Una canzone per la coppia",
+       "en": "A song for the couple"
+      },
+      "set": "restaurant",
+      "cast": [
+       "marco",
+       "dima",
+       "giulia"
+      ],
+      "beat": "A guitarist with a red scarf over his nose comes to the table: a song for the couple? \"Non siamo una coppia,\" says Giulia. Ferri orders him to leave and gives him twenty euros; he can keep the change. The guitarist says thank you and plays on. Under the menu Giulia is laughing."
+     }
+    },
+    {
+     "words": [
+      "fratello",
+      "assolutamente",
+      "inoltre",
+      "caso",
+      "parere"
+     ],
+     "ep": {
+      "title": {
+       "t": "Come te!",
+       "en": "Like you!"
+      },
+      "set": "vicolo",
+      "cast": [
+       "giulia",
+       "marco"
+      ],
+      "beat": "On the way home Giulia remembers what he is called: Ferri, like Marco! What a coincidence! Marco stops walking. Is he perhaps a relative? \"Mi pare… sì. Un fratello.\" A brother! He never said that he had one. \"Neanche lui,\" says Marco. That was a lie too many, and he knows it before the sentence ends."
+     }
+    },
+    {
+     "words": [
+      "realtà",
+      "ruolo",
+      "personaggio",
+      "teoria",
+      "responsabile"
+     ],
+     "ep": {
+      "title": {
+       "t": "In teoria",
+       "en": "In theory"
+      },
+      "set": "stairwell",
+      "cast": [
+       "pietro",
+       "rosa",
+       "marco"
+      ],
+      "beat": "Crisis meeting. Pietro draws it on the wall with chalk: in reality Marco is not Marco Ferri, but he plays Marco Ferri, who now has a brother called Marco Ferri. In theory it works. Rosa asks who is responsible for this. Three fingers point in three directions."
+     }
+    },
+    {
+     "words": [
+      "compleanno",
+      "nascere",
+      "riguardare",
+      "accettare",
+      "cui"
+     ],
+     "ep": {
+      "title": {
+       "t": "Figlio unico",
+       "en": "An only child"
+      },
+      "set": "hotel",
+      "cast": [
+       "dima"
+      ],
+      "beat": "Ferri reads a message in the hotel: on Friday evening Giulia has a birthday party, to which he and \"his brother\" are warmly invited. He reads it twice. He phones his mother. \"Mamma, io sono figlio unico?\" He listens. \"Sicura?\""
+     }
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "title": {
+    "t": "Trentasette e mezzo",
+    "en": "Thirty-seven and a half"
+   },
+   "arc": "Marco has a temperature of thirty-seven and a half and is dying. Rosa has remedies, Enzo has stories, Pietro sells tickets for the visit. In his fever Marco takes a phone call from Marco Ferri and thinks he is talking to himself. In the night Giulia sits by his bed and nobody mentions it afterwards.",
+   "blocks": [
+    {
+     "words": [
+      "grado",
+      "malattia",
+      "corpo",
+      "umano",
+      "minimo"
+     ],
+     "ep": {
+      "title": {
+       "t": "Sto morendo",
+       "en": "I'm dying"
+      },
+      "set": "bedroom",
+      "cast": [
+       "marco",
+       "giulia"
+      ],
+      "beat": "Marco is in bed and takes leave of the world. The human body can only stand so much. Giulia looks at the thermometer: thirty-seven and a half. It is a terrible illness, he whispers. She straightens his blanket at right angles. \"Il minimo sei tu.\""
+     }
+    },
+    {
+     "words": [
+      "cura",
+      "salute",
+      "soffrire",
+      "spalla",
+      "braccio"
+     ],
+     "ep": {
+      "title": {
+       "t": "La cura di Rosa",
+       "en": "Rosa's cure"
+      },
+      "set": "kitchen",
+      "cast": [
+       "rosa",
+       "marco"
+      ],
+      "beat": "Rosa's cure: an onion under each arm, a cabbage leaf on the shoulder, hot wine. Marco is suffering, but no longer from the fever. \"Come stai?\" – \"Bene! Benissimo!\" It works every time, says Rosa, and puts the onion back in her apron for the soup."
+     }
+    },
+    {
+     "words": [
+      "ospedale",
+      "dottore",
+      "sangue",
+      "paziente",
+      "grave"
+     ],
+     "ep": {
+      "title": {
+       "t": "Niente di grave",
+       "en": "Nothing serious"
+      },
+      "set": "doctor",
+      "cast": [
+       "enzo",
+       "marco"
+      ],
+      "beat": "In the doctor's waiting room Marco finds Enzo, who is only here to keep a friend company; there is no friend. Enzo cheers him up with stories about people who also only had a bit of a temperature. The hospital! The blood! \"Ma niente di grave,\" he says, stroking Marco's hand. When the doctor calls the next patient, both of them point at each other."
+     }
+    },
+    {
+     "words": [
+      "sogno",
+      "principe",
+      "oro",
+      "angelo",
+      "lingua"
+     ],
+     "ep": {
+      "title": {
+       "t": "Un principe",
+       "en": "A prince"
+      },
+      "set": "bedroom",
+      "cast": [
+       "marco",
+       "giulia",
+       "gosha"
+      ],
+      "beat": "In his fever Marco talks: \"Non sono Ferri…\" Giulia bends down. \"Cosa?\" – \"Sono un principe.\" There is a lot of gold in the dream, a parrot who speaks nine languages, and an angel with a pencil in her hair. She writes it down. Then she crosses out the last line and keeps the page."
+     }
+    },
+    {
+     "words": [
+      "visita",
+      "speciale",
+      "compagno",
+      "pomeriggio",
+      "limite"
+     ],
+     "ep": {
+      "title": {
+       "t": "Le visite",
+       "en": "Visiting hours"
+      },
+      "set": "stairwell",
+      "cast": [
+       "pietro",
+       "rosa",
+       "enzo"
+      ],
+      "beat": "Pietro sits at a little table outside the door and sells tickets for the patient: only in the afternoon, limit two people, special price for friends of the family. Rosa walks past without looking at him. He writes in his notebook: \"Rosa, due euro.\" Next to it, very small: \"forse\"."
+     }
+    },
+    {
+     "words": [
+      "preparare",
+      "fuoco",
+      "attenzione",
+      "dito",
+      "tagliare"
+     ],
+     "ep": {
+      "title": {
+       "t": "Attenzione al dito",
+       "en": "Mind your finger"
+      },
+      "set": "kitchen",
+      "cast": [
+       "giulia",
+       "marco"
+      ],
+      "beat": "Giulia makes soup for him, strictly by the recipe. The recipe says nothing about her finger. \"Attenzione!\" calls the dying man from the bedroom, too late. Next picture: Giulia on the chair with a whole towel round one finger, very sad, and Marco, half dead, at the stove, cooking the soup for her."
+     }
+    },
+    {
+     "words": [
+      "contatto",
+      "oppure",
+      "memoria",
+      "pensiero",
+      "completo"
+     ],
+     "ep": {
+      "title": {
+       "t": "Sono io",
+       "en": "It's me"
+      },
+      "set": "bedroom",
+      "cast": [
+       "marco",
+       "dima",
+       "gosha"
+      ],
+      "beat": "The phone rings; Marco, hot and half asleep, answers. \"Pronto, sono Marco Ferri.\" – \"Anch'io…\" They both think about this. Is he talking to himself, or has he lost his memory? He tells himself all sorts of kind things. Ferri in his hotel slowly takes the phone from his ear and looks at it."
+     }
+    },
+    {
+     "words": [
+      "vivo",
+      "rendere",
+      "tanto",
+      "qualche",
+      "appena"
+     ],
+     "ep": {
+      "title": {
+       "t": "Da qualche ora",
+       "en": "For a few hours"
+      },
+      "set": "bedroom",
+      "cast": [
+       "giulia",
+       "marco",
+       "gosha"
+      ],
+      "beat": "Three in the morning. Marco wakes up, alive. Giulia is asleep on a chair next to him; he has her hand, or she has his. He keeps so still that his nose itches. She opens one eye: \"Mi rendi la mano?\" Neither of them moves. Otello, for once, says nothing."
+     }
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "title": {
+    "t": "La sorpresa",
+    "en": "The surprise"
+   },
+   "arc": "Giulia turns thirty and has organised her own surprise party. There are two Marco Ferris in one flat, and the art is that they never stand next to each other in front of her. Marco's song gets a real verse. Just as Giulia pulls the line off the floor, a message arrives.",
+   "blocks": [
+    {
+     "words": [
+      "festa",
+      "sorpresa",
+      "birra",
+      "esempio",
+      "massimo"
+     ],
+     "ep": {
+      "title": {
+       "t": "Per esempio: oh!",
+       "en": "For example: oh!"
+      },
+      "set": "barcaffe",
+      "cast": [
+       "giulia",
+       "enzo"
+      ],
+      "beat": "Giulia organises her own surprise party. She gives Enzo the list: twelve people at most, beer from the left, cake at nine. \"Alle otto entro e dico, per esempio: oh!\" She shows him the face. She tries three others. Enzo prefers number two."
+     }
+    },
+    {
+     "words": [
+      "regalo",
+      "utile",
+      "inutile",
+      "immagine",
+      "meraviglioso"
+     ],
+     "ep": {
+      "title": {
+       "t": "Il regalo",
+       "en": "The present"
+      },
+      "set": "livingroom",
+      "cast": [
+       "giulia",
+       "rosa",
+       "enzo"
+      ],
+      "beat": "Presents. Rosa gives a pot: useful. Pietro gives a piece of information, free of charge, valid for one day. Enzo gives a large framed picture of himself. \"Meraviglioso,\" says Giulia, after a pause in which one can hear the clock. Where is it going to hang? Marco already has a nail: above his own pillow, next to the other one."
+     }
+    },
+    {
+     "words": [
+      "benvenuto",
+      "scendere",
+      "giù",
+      "oltre",
+      "servizio"
+     ],
+     "ep": {
+      "title": {
+       "t": "Benvenuto!",
+       "en": "Welcome!"
+      },
+      "set": "stairwell",
+      "cast": [
+       "pietro",
+       "dima"
+      ],
+      "beat": "Pietro is on the door. \"Benvenuto!\" The party? One floor down. Ferri goes down. No, further up, past the bicycle. Ferri goes up. After the third time he is out of breath and gives Pietro a tip for the good service. Behind the right door the music is very loud."
+     }
+    },
+    {
+     "words": [
+      "piangere",
+      "periodo",
+      "personale",
+      "diventare",
+      "accadere"
+     ],
+     "ep": {
+      "title": {
+       "t": "Fratello mio!",
+       "en": "My brother!"
+      },
+      "set": "livingroom",
+      "cast": [
+       "giulia",
+       "marco",
+       "dima"
+      ],
+      "beat": "\"Marco, c'è tuo fratello!\" It had to happen. Marco takes a run and holds Ferri so tightly that he can only say \"mm\". How big he has become! Giulia is moved: \"Piange!\" It is a personal moment, says Marco, and pushes the crying man gently into the bathroom."
+     }
+    },
+    {
+     "words": [
+      "ritornare",
+      "titolo",
+      "particolare",
+      "breve",
+      "stella"
+     ],
+     "ep": {
+      "title": {
+       "t": "Una canzone breve",
+       "en": "A short song"
+      },
+      "set": "balcony",
+      "cast": [
+       "marco",
+       "giulia",
+       "gosha"
+      ],
+      "beat": "Out on the balcony Marco plays for her; it is a short song without a title. \"Ciao, amore, vado senza te…\" and there is a new line: \"…e poi ritorno per il caffè.\" Everybody claps. Giulia says the third line is good. The second was already good, that one was hers. She asks for it again."
+     }
+    },
+    {
+     "words": [
+      "voglia",
+      "tentare",
+      "finché",
+      "colpo",
+      "evento"
+     ],
+     "ep": {
+      "title": {
+       "t": "Voglia di dolce",
+       "en": "Craving something sweet"
+      },
+      "set": "stairwell",
+      "cast": [
+       "ded",
+       "pietro",
+       "rosa"
+      ],
+      "beat": "Aldo can smell the birthday cake through two doors. It is the event of the year, in his own flat, and he may not go. He will not leave until he gets a piece. Pietro brings one: two euros. Aldo tries a sad face. \"Tre,\" says Pietro. Rosa, behind Aldo, eats half of it."
+     }
+    },
+    {
+     "words": [
+      "lezione",
+      "soluzione",
+      "base",
+      "peccato",
+      "tale"
+     ],
+     "ep": {
+      "title": {
+       "t": "La lezione",
+       "en": "The lesson"
+      },
+      "set": "barcaffe",
+      "cast": [
+       "enzo",
+       "dima"
+      ],
+      "beat": "Enzo has been given the job of keeping Ferri away from the party. He has poured him a beer and is explaining his hair: the base, the oil, the wind as a problem, the solution. The lesson has been going on for two hours. \"Peccato,\" says Enzo kindly every time Ferri looks at the door."
+     }
+    },
+    {
+     "words": [
+      "desiderio",
+      "profondo",
+      "passato",
+      "ormai",
+      "opinione"
+     ],
+     "ep": {
+      "title": {
+       "t": "Senza la linea",
+       "en": "Without the line"
+      },
+      "set": "livingroom",
+      "cast": [
+       "giulia",
+       "marco"
+      ],
+      "beat": "After the party Giulia pulls the line off the floor; by now nobody knows on whose side the chair is anyway. She made a wish over the candles. What? \"Non si dice.\" They are standing very close. Her phone buzzes. \"Grazie della festa. Marco Ferri.\" She reads it, looks at the kitchen, where Marco Ferri is washing plates and singing."
+     }
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "title": {
+    "t": "Il matrimonio sbagliato",
+    "en": "The wrong wedding"
+   },
+   "arc": "Marco has to play at a wedding in the country and Giulia comes along, to watch him. She wants him to say it of his own accord and gives him seven chances. He uses none of them. On the last train home her phone rings, and the caller is Marco Ferri.",
+   "blocks": [
+    {
+     "words": [
+      "sabato",
+      "campagna",
+      "natura",
+      "cavallo",
+      "albero"
+     ],
+     "ep": {
+      "title": {
+       "t": "Un cavallo",
+       "en": "A horse"
+      },
+      "set": "train_inside",
+      "cast": [
+       "giulia",
+       "marco"
+      ],
+      "beat": "Saturday, on the train to the country. Giulia, very friendly: \"Come si chiama tuo fratello?\" Marco looks out of the window: how beautiful nature is! And his father? \"Guarda, un cavallo!\" She looks. \"È un albero.\" He goes on admiring the horse."
+     }
+    },
+    {
+     "words": [
+      "matrimonio",
+      "sposare",
+      "data",
+      "errore",
+      "partecipare"
+     ],
+     "ep": {
+      "title": {
+       "t": "La data",
+       "en": "The date"
+      },
+      "set": "piazza",
+      "cast": [
+       "marco",
+       "giulia"
+      ],
+      "beat": "In front of the church there is a wedding, but the names on the door are the wrong ones. Giulia checks the date: Marco's wedding is next Saturday. A small mistake. Nobody asks who the man with the guitar is, and it smells of roast. \"Partecipiamo?\" says Giulia, who has never done a thing like that."
+     }
+    },
+    {
+     "words": [
+      "pieno",
+      "vuoto",
+      "contenere",
+      "raccogliere",
+      "enorme"
+     ],
+     "ep": {
+      "title": {
+       "t": "Vuoto, pieno",
+       "en": "Empty, full"
+      },
+      "set": "restaurant",
+      "cast": [
+       "rosa",
+       "giulia"
+      ],
+      "beat": "At the buffet they meet Rosa. She doesn't know the couple either. She has an enormous bag containing twelve boxes. \"Adesso è vuoto,\" she explains and shows box one. Giulia turns away for a moment. \"Adesso è pieno.\" Rosa goes from table to table like a cleaner."
+     }
+    },
+    {
+     "words": [
+      "natale",
+      "stagione",
+      "immaginare",
+      "mica",
+      "insomma"
+     ],
+     "ep": {
+      "title": {
+       "t": "A Natale",
+       "en": "At Christmas"
+      },
+      "set": "restaurant",
+      "cast": [
+       "rosa",
+       "marco",
+       "giulia"
+      ],
+      "beat": "At the wedding table Rosa has told everybody that Giulia and Marco are getting married too. \"Non ci sposiamo mica!\" When, then, she wants to know, at Christmas? Marco thinks about which season would be better. \"Insomma, Marco!\" He was only imagining it, he says, and eats a very large piece of cake."
+     }
+    },
+    {
+     "words": [
+      "cane",
+      "avvicinare",
+      "saltare",
+      "pericoloso",
+      "costringere"
+     ],
+     "ep": {
+      "title": {
+       "t": "È pericoloso?",
+       "en": "Is it dangerous?"
+      },
+      "set": "park",
+      "cast": [
+       "marco",
+       "giulia"
+      ],
+      "beat": "Behind the church, just the two of them. \"Giulia, ti devo dire una cosa.\" She waits; she even helps: \"Dimmi, Marco… Ferri.\" A big dog comes closer. Is it dangerous? It jumps at Marco, lies down on his feet and falls asleep. He is forced to stay silent now, he whispers, or it will wake up. He looks almost grateful."
+     }
+    },
+    {
+     "words": [
+      "cielo",
+      "durare",
+      "ovunque",
+      "spesso",
+      "purtroppo"
+     ],
+     "ep": {
+      "title": {
+       "t": "L'ultimo treno",
+       "en": "The last train"
+      },
+      "set": "station",
+      "cast": [
+       "giulia",
+       "marco"
+      ],
+      "beat": "They have missed a train, unfortunately, and wait on the platform under the stars. As a child Giulia often looked at the sky with her uncle. \"Allo zio dicevo sempre tutto.\" How long does the night still last? \"Trentadue minuti,\" says Marco, and for once it is the truth."
+     }
+    },
+    {
+     "words": [
+      "indossare",
+      "mostrare",
+      "necessario",
+      "triste",
+      "fronte"
+     ],
+     "ep": {
+      "title": {
+       "t": "È necessario?",
+       "en": "Is that necessary?"
+      },
+      "set": "station",
+      "cast": [
+       "giulia",
+       "marco"
+      ],
+      "beat": "It is cold. Giulia warms her hands on the two ends of his red scarf and holds them tight, so that for once it cannot go up over his mouth. \"È necessario?\" She sits opposite him: is he happy here? \"Sì.\" His name is Marco? \"Sì.\" Marco Ferri? He pulls; she does not let go. The train comes in with a terrible noise."
+     }
+    },
+    {
+     "words": [
+      "assicurare",
+      "considerare",
+      "temere",
+      "probabilmente",
+      "dunque"
+     ],
+     "ep": {
+      "title": {
+       "t": "Chi sei?",
+       "en": "Who are you?"
+      },
+      "set": "train_inside",
+      "cast": [
+       "giulia",
+       "dima",
+       "marco"
+      ],
+      "beat": "Marco is asleep on her shoulder when her phone rings. \"Sono Marco Ferri.\" – \"Impossibile, è qui, dorme.\" No, the voice assures her politely, he is probably the only one, and he is an only child. She looks at the sleeping man. \"Dunque,\" says Giulia very quietly, \"chi sei?\""
+     }
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "title": {
+    "t": "L'indagine",
+    "en": "The investigation"
+   },
+   "arc": "Giulia tells Marco nothing and investigates, by the methods of Captain Neri. The best witness has been sitting on the lamp since day one. In a trial on the stairs Marco confesses, but only to the egg. Across the landing Aldo learns whom he has really given his flat to.",
+   "blocks": [
+    {
+     "words": [
+      "indagine",
+      "traccia",
+      "prova",
+      "motivo",
+      "risolvere"
+     ],
+     "ep": {
+      "title": {
+       "t": "La prova",
+       "en": "The proof"
+      },
+      "set": "livingroom",
+      "cast": [
+       "giulia",
+       "gosha"
+      ],
+      "beat": "Night. Giulia has papers, photos and red thread on the wall: clues, proof, motive. She solves nothing. Then she turns round to Otello. \"Non sono Marco Ferri,\" he says obligingly. Since when has he been saying that? She turns back the pages of her notebook, back to the very first evening."
+     }
+    },
+    {
+     "words": [
+      "omicidio",
+      "vittima",
+      "arma",
+      "agente",
+      "episodio"
+     ],
+     "ep": {
+      "title": {
+       "t": "La vittima",
+       "en": "The victim"
+      },
+      "set": "livingroom",
+      "cast": [
+       "rosa",
+       "pietro",
+       "giulia"
+      ],
+      "beat": "Rosa and Pietro are watching an old episode: a murder, a weapon, an agent with sunglasses. Giulia sits down between them. \"Rosa, chi è Marco?\" Rosa does not take her eyes off the screen. \"La vittima.\" – \"Nel film?\" – \"Anche.\""
+     }
+    },
+    {
+     "words": [
+      "esame",
+      "esatto",
+      "aereo",
+      "incidente",
+      "incredibile"
+     ],
+     "ep": {
+      "title": {
+       "t": "L'esame",
+       "en": "The exam"
+      },
+      "set": "kitchen",
+      "cast": [
+       "giulia",
+       "marco"
+      ],
+      "beat": "A little test over breakfast. Does he remember his father's horse? Of course! There was no horse. And the accident, when he fell out of the plane? Marco chews. \"Un po'…\" Incredible, says Giulia, and gives him a tick on her list for every wrong answer. \"Esatto. Esatto. Esatto.\""
+     }
+    },
+    {
+     "words": [
+      "cento",
+      "dollaro",
+      "richiesta",
+      "ottenere",
+      "rispetto"
+     ],
+     "ep": {
+      "title": {
+       "t": "Cento dollari",
+       "en": "A hundred dollars"
+      },
+      "set": "vicolo",
+      "cast": [
+       "giulia",
+       "pietro"
+      ],
+      "beat": "Giulia wants Pietro's information about Marco. One hundred. Euros? \"Dollari.\" He saw that in a film. She puts the money on the wall, note after note. He looks at it for a long time and pushes it back. \"Lui è un amico.\" He has to sit down. That has never happened to him before."
+     }
+    },
+    {
+     "words": [
+      "processo",
+      "giudice",
+      "avvocato",
+      "giustizia",
+      "difendere"
+     ],
+     "ep": {
+      "title": {
+       "t": "Il processo",
+       "en": "The trial"
+      },
+      "set": "stairwell",
+      "cast": [
+       "pietro",
+       "giulia",
+       "marco"
+      ],
+      "beat": "A trial on the stairs: who ate Giulia's egg on day three? Pietro is the judge, with a wooden spoon. Marco has no lawyer and has to defend himself. \"Hai qualcosa da dire?\" asks Giulia. \"Qualsiasi cosa.\" Long silence. \"Sì. È stata colpa mia.\" She holds her breath. \"L'uovo l'ho mangiato io.\""
+     }
+    },
+    {
+     "words": [
+      "tribunale",
+      "arrestare",
+      "pistola",
+      "sparare",
+      "poliziotto"
+     ],
+     "ep": {
+      "title": {
+       "t": "La pistola",
+       "en": "The gun"
+      },
+      "set": "stairwell",
+      "cast": [
+       "enzo",
+       "pietro",
+       "marco"
+      ],
+      "beat": "The court calls a witness: Enzo, who swears on his hair. It moves. The sentence has to be carried out by a policeman; there is only Pietro again, with another hat and a green water pistol. He shoots at Marco. Marco ducks. Rosa has just opened her door."
+     }
+    },
+    {
+     "words": [
+      "ammettere",
+      "causa",
+      "grosso",
+      "danno",
+      "soprattutto"
+     ],
+     "ep": {
+      "title": {
+       "t": "Chi è?",
+       "en": "Who is he?"
+      },
+      "set": "kitchen",
+      "cast": [
+       "rosa",
+       "ded"
+      ],
+      "beat": "Rosa has to admit something. The young man over there is not Ferri. \"E chi è?!\" One who wanted a room. Aldo sits down: he has given his flat to a mistake? And whose fault is that? Above all Pietro's. Aldo thinks. Does he feed Otello? Every day. \"Meglio di Ferri,\" mutters Aldo into his beard."
+     }
+    },
+    {
+     "words": [
+      "possibilità",
+      "speranza",
+      "inizio",
+      "mente",
+      "intenzione"
+     ],
+     "ep": {
+      "title": {
+       "t": "L'ultima possibilità",
+       "en": "The last chance"
+      },
+      "set": "kitchen",
+      "cast": [
+       "giulia",
+       "marco",
+       "gosha"
+      ],
+      "beat": "Giulia has laid two cups on the table and gives him one more possibility: is there something on his mind? He has the firm intention. He opens his mouth. She has such hope in her face that he cannot do it. \"No. Buonanotte.\" – \"Buonanotte… Marco.\" She puts his cup back in the cupboard."
+     }
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "title": {
+    "t": "La verità",
+    "en": "The truth"
+   },
+   "arc": "The bell rings, and in the doorway stands Marco Ferri with Aldo's letter. Marco tells the truth at last, too late and in front of everybody. It turns out that the whole street knew. He packs, but only gets as far as the landing. In Rosa's bathroom a man with a white beard is shaving.",
+   "blocks": [
+    {
+     "words": [
+      "alzare",
+      "presente",
+      "confronto",
+      "terzo",
+      "precedente"
+     ],
+     "ep": {
+      "title": {
+       "t": "Presente!",
+       "en": "Here!"
+      },
+      "set": "stairwell",
+      "cast": [
+       "dima",
+       "giulia",
+       "marco"
+      ],
+      "beat": "At the door stands the man with the lists. \"Marco Ferri,\" he says and shows the letter. Giulia turns round to the previous Marco Ferri. \"Alzi la mano Marco Ferri.\" – \"Presente!\" says the orange one. Marco looks at his own hand. It stays down. \"Ce n'è un terzo?\" asks Giulia."
+     }
+    },
+    {
+     "words": [
+      "meritare",
+      "discutere",
+      "ciò",
+      "rapporto",
+      "scena"
+     ],
+     "ep": {
+      "title": {
+       "t": "La stanza",
+       "en": "The room"
+      },
+      "set": "livingroom",
+      "cast": [
+       "giulia",
+       "marco"
+      ],
+      "beat": "Marco says it: he only wanted a room. He rang at the wrong door, and she said \"Sei Marco!\" and he said yes. \"Perché non me l'hai detto?\" He tried, many times. She does not make a scene. She deserved to hear it from him, that is all, and she corrects the picture on the wall, which was hanging straight."
+     }
+    },
+    {
+     "words": [
+      "intero",
+      "ovviamente",
+      "effetto",
+      "schifo",
+      "gruppo"
+     ],
+     "ep": {
+      "title": {
+       "t": "Lo sapevano tutti",
+       "en": "Everybody knew"
+      },
+      "set": "barcaffe",
+      "cast": [
+       "giulia",
+       "enzo",
+       "rosa"
+      ],
+      "beat": "\"Tu lo sapevi?\" Rosa: since the first day. Enzo: well, obviously. At the back of the bar the whole room slowly studies its shoes. A tourist raises his hand as well. \"Che schifo,\" says Giulia, puts her apron on the counter, comes back, folds it properly, and goes."
+     }
+    },
+    {
+     "words": [
+      "abbandonare",
+      "riprendere",
+      "lato",
+      "riportare",
+      "paio"
+     ],
+     "ep": {
+      "title": {
+       "t": "Il paio di scarpe",
+       "en": "The pair of shoes"
+      },
+      "set": "bedroom",
+      "cast": [
+       "giulia",
+       "marco",
+       "gosha"
+      ],
+      "beat": "The line is back on the floor. Then, while Marco packs, she brings everything of his over to his side: a pair of shoes, the guitar, the terrible painting. Last she brings an egg with \"MARCO\" on it, in his handwriting, and does not know which side it belongs on."
+     }
+    },
+    {
+     "words": [
+      "vittoria",
+      "premio",
+      "combattere",
+      "povero",
+      "pena"
+     ],
+     "ep": {
+      "title": {
+       "t": "Ha vinto Giulia",
+       "en": "Giulia has won"
+      },
+      "set": "barcaffe",
+      "cast": [
+       "enzo",
+       "pietro"
+      ],
+      "beat": "Enzo wipes MARCO off the board: he has left, Giulia has won. The winners can collect their prize. Nobody gets up. \"Che pena,\" says someone. Enzo rings the little bell for the victory, once. Then he orders himself a coffee, pays for it, and writes MARCO on the board again, very small."
+     }
+    },
+    {
+     "words": [
+      "anima",
+      "chiuso",
+      "occupare",
+      "dolore",
+      "movimento"
+     ],
+     "ep": {
+      "title": {
+       "t": "Niente Marco",
+       "en": "No Marco"
+      },
+      "set": "livingroom",
+      "cast": [
+       "giulia",
+       "gosha"
+      ],
+      "beat": "Giulia has the whole flat: the bed, the bathroom, both halves. Not a soul. She sits first on one side, then on the other. She hangs up a new rule: nobody says his name. Otello looks at the door. \"Marco?\" he says in her voice. She takes the paper down again."
+     }
+    },
+    {
+     "words": [
+      "peggiore",
+      "salvare",
+      "superare",
+      "dio",
+      "avanti"
+     ],
+     "ep": {
+      "title": {
+       "t": "Avanti",
+       "en": "Come in"
+      },
+      "set": "stairwell",
+      "cast": [
+       "marco",
+       "rosa"
+      ],
+      "beat": "Night on the landing. Marco sits on his suitcase between the two doors and writes a song that is even worse than the first. Rosa's door opens a crack. \"Mio Dio, che faccia.\" She holds out a plate. He shakes his head. She pulls the plate back into the flat, slowly, until he follows it. \"Avanti.\""
+     }
+    },
+    {
+     "words": [
+      "salve",
+      "specie",
+      "bocca",
+      "genere",
+      "luogo"
+     ],
+     "ep": {
+      "title": {
+       "t": "Salve",
+       "en": "Hello"
+      },
+      "set": "bathroom",
+      "cast": [
+       "marco",
+       "ded",
+       "rosa"
+      ],
+      "beat": "Marco opens Rosa's bathroom door. At the mirror stands an old man with a white beard and a toothbrush in his mouth. \"Salve.\" – \"Salve.\" Marco closes the door, thinks, opens it again. What kind of ghost brushes its teeth? \"Non sono Aldo,\" says the man through the foam. \"Chiudi la bocca, Marco,\" says Rosa behind him."
+     }
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "title": {
+    "t": "L'altro Marco",
+    "en": "The other Marco"
+   },
+   "arc": "Marco Ferri moves in and measures. Eight steps away three people share Rosa's little flat, and Marco, who has just sworn never to lie again, has to promise to keep the biggest secret of all. Then Ferri opens a window, because the parrot talks too much.",
+   "blocks": [
+    {
+     "words": [
+      "martedì",
+      "costruire",
+      "interno",
+      "area",
+      "metro"
+     ],
+     "ep": {
+      "title": {
+       "t": "Trentadue metri",
+       "en": "Thirty-two metres"
+      },
+      "set": "livingroom",
+      "cast": [
+       "dima",
+       "giulia",
+       "gosha"
+      ],
+      "beat": "Tuesday. Ferri moves in with a laptop and a tape measure and measures everything: the area, the inside of the cupboard, Otello. Here he will build six small rooms. Where will the people live? \"Quali persone?\" He writes down a number and compliments her: great location, Paola."
+     }
+    },
+    {
+     "words": [
+      "computer",
+      "codice",
+      "livello",
+      "gestire",
+      "uso"
+     ],
+     "ep": {
+      "title": {
+       "t": "Regola trentanove",
+       "en": "Rule thirty-nine"
+      },
+      "set": "kitchen",
+      "cast": [
+       "giulia",
+       "dima"
+      ],
+      "beat": "Giulia hangs up her rules, and Ferri is thrilled: he has far more! On his computer there is a code for everything: how to use the kitchen, level one, level two; for the coffee one needs a password. She reads the list. It could be hers. She does not feel well."
+     }
+    },
+    {
+     "words": [
+      "proporre",
+      "coinvolgere",
+      "scopo",
+      "pregare",
+      "mantenere"
+     ],
+     "ep": {
+      "title": {
+       "t": "Non mi dica niente",
+       "en": "Don't tell me anything"
+      },
+      "set": "kitchen",
+      "cast": [
+       "ded",
+       "marco",
+       "rosa"
+      ],
+      "beat": "Aldo wants to explain everything to Marco. \"La prego, non mi coinvolga!\" Marco has sworn never to tell a lie again; that was this morning. But Aldo has already begun, and Rosa has already filled his plate. In the end he promises, and keeps his hands over his ears: \"Ma niente più segreti.\""
+     }
+    },
+    {
+     "words": [
+      "opera",
+      "creare",
+      "forma",
+      "professore",
+      "studiare"
+     ],
+     "ep": {
+      "title": {
+       "t": "L'opera",
+       "en": "The opera"
+      },
+      "set": "kitchen",
+      "cast": [
+       "marco",
+       "ded",
+       "boris"
+      ],
+      "beat": "Marco composes at Rosa's kitchen table. Aldo listens with his eyes closed, like a professor. Where did he study? \"In autobus.\" The form is weak, says Aldo, the first line is nothing. Marco defends it. By midnight both are singing, and Baffo has moved to the balcony with his cushion."
+     }
+    },
+    {
+     "words": [
+      "azienda",
+      "prodotto",
+      "valore",
+      "costo",
+      "decisione"
+     ],
+     "ep": {
+      "title": {
+       "t": "Quanto vale il bar?",
+       "en": "What's the bar worth?"
+      },
+      "set": "barcaffe",
+      "cast": [
+       "dima",
+       "enzo"
+      ],
+      "beat": "Ferri's company also wants to buy the bar. Enzo's bar is not a product! It has a value that no man can… Ferri writes a number on a napkin. Enzo sits down. He looks at the number, at the counter, at Rosa's stool. Then he dries a cup with the napkin. \"Sono un euro e dieci, il caffè.\""
+     }
+    },
+    {
+     "words": [
+      "serie",
+      "vario",
+      "interesse",
+      "riguardo",
+      "qualunque"
+     ],
+     "ep": {
+      "title": {
+       "t": "È la radio",
+       "en": "It's the radio"
+      },
+      "set": "stairwell",
+      "cast": [
+       "giulia",
+       "rosa"
+      ],
+      "beat": "Through Rosa's door Giulia hears \"Ciao, amore…\". She rings. \"È la radio.\" At this hour? Some series. She asks, without the least interest, whether anyone has heard from that… person. \"Quale persona?\" Any person. Rosa shuts the door, and behind it \"la radio\" plays a wrong note and says sorry."
+     }
+    },
+    {
+     "words": [
+      "articolo",
+      "termine",
+      "sociale",
+      "diretto",
+      "altrimenti"
+     ],
+     "ep": {
+      "title": {
+       "t": "Articolo terzo",
+       "en": "Article three"
+      },
+      "set": "office",
+      "cast": [
+       "dima",
+       "giulia"
+      ],
+      "beat": "In his glass office Ferri needs Giulia's signature by Friday, otherwise the client is gone. Thirty-eight pages. \"Articolo primo,\" Giulia begins to read aloud. That is not necessary, he says, just sign directly. \"Articolo primo,\" says Giulia. It gets dark outside the window. \"Articolo terzo.\" He is lying with his forehead on the table."
+     }
+    },
+    {
+     "words": [
+      "liberare",
+      "volo",
+      "controllo",
+      "animale",
+      "attaccare"
+     ],
+     "ep": {
+      "title": {
+       "t": "La finestra",
+       "en": "The window"
+      },
+      "set": "livingroom",
+      "cast": [
+       "dima",
+       "gosha",
+       "giulia"
+      ],
+      "beat": "Ferri is on a video call and Otello is on his head. \"Non sono Marco Ferri!\" he tells the clients. Is there a control for this animal? Ferri opens the window, only to get a little air. A gust of wind, a green feather. When Giulia comes in with the coffee, the perch is still swinging."
+     }
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "title": {
+    "t": "Otello",
+    "en": "Otello"
+   },
+   "arc": "Otello is gone, and everybody is looking for him: together, but not on speaking terms. Pietro translates between Giulia and Marco. Aldo commands the search like a general from behind Rosa's kitchen door. In the night Giulia hears a voice through the wall that says goodnight to somebody.",
+   "blocks": [
+    {
+     "words": [
+      "oggetto",
+      "simile",
+      "negozio",
+      "tesoro",
+      "ricerca"
+     ],
+     "ep": {
+      "title": {
+       "t": "Uno simile",
+       "en": "A similar one"
+      },
+      "set": "street",
+      "cast": [
+       "giulia",
+       "dima"
+      ],
+      "beat": "Giulia sticks notices on every wall: a search for a green parrot. Ferri means well and solves the problem at the shop: \"Ne ho comprato uno simile.\" It is a yellow chick. \"Non è un oggetto!\" shouts Giulia. The chick looks up at Ferri, follows him down the street, and does not stop following him."
+     }
+    },
+    {
+     "words": [
+      "appuntamento",
+      "duro",
+      "raggiungere",
+      "divertente",
+      "fantastico"
+     ],
+     "ep": {
+      "title": {
+       "t": "Dice che…",
+       "en": "He says…"
+      },
+      "set": "vicolo",
+      "cast": [
+       "pietro",
+       "giulia",
+       "marco"
+      ],
+      "beat": "Giulia and Marco have to search together, but she is not talking to him. Pietro translates. \"Digli che è cattivo\" becomes \"Dice: ciao.\" – \"Ditele che mi manca\" becomes \"Dice: a destra.\" By the third corner he is only saying what he thinks himself, and charging both of them for it."
+     }
+    },
+    {
+     "words": [
+      "nord",
+      "sud",
+      "centro",
+      "paese",
+      "nero"
+     ],
+     "ep": {
+      "title": {
+       "t": "L'hanno visto",
+       "en": "They've seen him"
+      },
+      "set": "barcaffe",
+      "cast": [
+       "enzo",
+       "pietro"
+      ],
+      "beat": "Enzo's phone does not stop ringing: the whole city has seen the parrot. In the north: a crow. In the south: a hen. In the centre, on a roof, a strange black animal, quite flat, that does not move. Pietro looks up at Enzo's head. The wind was strong this morning."
+     }
+    },
+    {
+     "words": [
+      "attacco",
+      "naturale",
+      "peso",
+      "pericolo",
+      "distruggere"
+     ],
+     "ep": {
+      "title": {
+       "t": "Il peso di Baffo",
+       "en": "Baffo's weight"
+      },
+      "set": "kitchen",
+      "cast": [
+       "rosa",
+       "boris"
+      ],
+      "beat": "Rosa finds Baffo on his cushion with a green feather in his mouth. She goes very quiet. She puts him on the kitchen scale. Same weight as yesterday. She puts the feather next to him. He pushes it back to her with one paw: a present. \"Miao.\" It is the first time he has not said \"mio\"."
+     }
+    },
+    {
+     "words": [
+      "generale",
+      "esercito",
+      "soldato",
+      "militare",
+      "caccia"
+     ],
+     "ep": {
+      "title": {
+       "t": "Il generale Aldo",
+       "en": "General Aldo"
+      },
+      "set": "kitchen",
+      "cast": [
+       "ded",
+       "marco",
+       "pietro"
+      ],
+      "beat": "Aldo, with a wooden spoon for a sword, leads the hunt from Rosa's kitchen with a map of Rome. His army: two soldiers. One is ten and wants to be paid, the other is homesick. \"Generale, perché non viene anche Lei?\" asks Pietro. Aldo studies the map. A general, he says, stays behind. Nobody laughs."
+     }
+    },
+    {
+     "words": [
+      "sostenere",
+      "unire",
+      "fisico",
+      "energia",
+      "ottimo"
+     ],
+     "ep": {
+      "title": {
+       "t": "Più in alto",
+       "en": "Higher"
+      },
+      "set": "balcony",
+      "cast": [
+       "marco",
+       "giulia"
+      ],
+      "beat": "Marco stands on the balcony rail with his guitar and sings for Otello over the roofs; Giulia holds him by the belt, purely for physical reasons. Nothing. Louder! She joins in with the second line, because that one is hers. Then, from very far away, over the roofs, a small voice: \"…senza te!\""
+     }
+    },
+    {
+     "words": [
+      "affrontare",
+      "dettaglio",
+      "sicurezza",
+      "capitare",
+      "anzi"
+     ],
+     "ep": {
+      "title": {
+       "t": "Non posso",
+       "en": "I can't"
+      },
+      "set": "stairwell",
+      "cast": [
+       "marco",
+       "giulia"
+      ],
+      "beat": "\"Ti devo dire una cosa. Anzi, no. Non posso.\" Giulia thinks she has misheard. He has sworn never to lie to her again, so he tells her that there is something he cannot tell her. Small or big? He measures it in the air: beard length. She slams the door. He leans his forehead against it, honest and miserable."
+     }
+    },
+    {
+     "words": [
+      "presenza",
+      "alcuno",
+      "superiore",
+      "maniera",
+      "nonostante"
+     ],
+     "ep": {
+      "title": {
+       "t": "Buonanotte, Aldo",
+       "en": "Goodnight, Aldo"
+      },
+      "set": "bedroom",
+      "cast": [
+       "giulia",
+       "gosha",
+       "ded"
+      ],
+      "beat": "Giulia is lying awake. Through the wall, from Rosa's side, very softly, comes the voice she has been missing for a whole day: \"Buonanotte, Marco. Buonanotte, Rosa.\" She sits up. A pause. \"Buonanotte, Aldo.\" – \"Shh,\" says an old man."
+     }
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "title": {
+    "t": "Otto passi",
+    "en": "Eight steps"
+   },
+   "arc": "Everything points to the door opposite: birdseed in Rosa's shopping, Enzo's silence, Pietro's essay for school. Marco gives Aldo until midnight. The flat is already for sale on the internet. In the night two doors open at the same moment.",
+   "blocks": [
+    {
+     "words": [
+      "spesa",
+      "sacco",
+      "carico",
+      "fondo",
+      "pratica"
+     ],
+     "ep": {
+      "title": {
+       "t": "Per chi sono?",
+       "en": "Who are they for?"
+      },
+      "set": "stairwell",
+      "cast": [
+       "giulia",
+       "rosa"
+      ],
+      "beat": "Rosa comes up the stairs, loaded like a donkey. Giulia politely takes a sack from her. Birdseed, five kilos. Who is it for? \"Per me.\" Giulia waits. Rosa opens the sack, takes a handful and chews. In practice it is bread, she says. \"In fondo è buono.\" She goes in without swallowing."
+     }
+    },
+    {
+     "words": [
+      "girare",
+      "veloce",
+      "papà",
+      "passaggio",
+      "membro"
+     ],
+     "ep": {
+      "title": {
+       "t": "Il signore del giornale",
+       "en": "The gentleman with the newspaper"
+      },
+      "set": "stairwell",
+      "cast": [
+       "dima",
+       "ded"
+      ],
+      "beat": "In the lift Ferri meets a newspaper with boots. Does he live here? \"No.\" The newspaper has two holes. His dad, says Ferri, had a friend with exactly such boots, who used to spin him round until he screamed. The newspaper trembles a bit. \"Ti piaceva?\" it asks. Then it gets out on the wrong floor, very fast."
+     }
+    },
+    {
+     "words": [
+      "proposito",
+      "questione",
+      "relazione",
+      "ex",
+      "reale"
+     ],
+     "ep": {
+      "title": {
+       "t": "Io non dico niente",
+       "en": "I'm not saying anything"
+      },
+      "set": "barcaffe",
+      "cast": [
+       "enzo",
+       "giulia"
+      ],
+      "beat": "Enzo has promised to say nothing, so he says before she has asked anything: there is no relation at all between Rosa's flat and Giulia's uncle. \"Perché, chi ha parlato di mio zio?\" Nobody! It is not even a question! And by the way, he adds, sweating, the moustache isn't real either. \"Quali baffi?\""
+     }
+    },
+    {
+     "words": [
+      "classe",
+      "studente",
+      "direttore",
+      "studio",
+      "principale"
+     ],
+     "ep": {
+      "title": {
+       "t": "Il mio palazzo",
+       "en": "My building"
+      },
+      "set": "vicolo",
+      "cast": [
+       "pietro",
+       "giulia"
+      ],
+      "beat": "Giulia is to check Pietro's essay for school. \"Il mio palazzo. Nel mio palazzo vivono sei persone e un signore che non c'è.\" She reads the sentence again. Is that a spelling mistake? Pietro looks up at the third floor. \"No.\" For this one, he says, he will not charge anything."
+     }
+    },
+    {
+     "words": [
+      "ferire",
+      "azione",
+      "accompagnare",
+      "dimostrare",
+      "legare"
+     ],
+     "ep": {
+      "title": {
+       "t": "O Lei o io",
+       "en": "Either you or me"
+      },
+      "set": "kitchen",
+      "cast": [
+       "marco",
+       "ded",
+       "rosa"
+      ],
+      "beat": "Marco stands up to Aldo: \"O lo dice Lei, o lo dico io.\" By midnight. She is so attached to her uncle, and every day it hurts her more. Aldo says a general does not take orders. Marco offers to go with him, all eight steps. \"Mangia,\" says Rosa. For the first time Marco pushes the plate away."
+     }
+    },
+    {
+     "words": [
+      "trasformare",
+      "sala",
+      "rappresentare",
+      "russo",
+      "sito"
+     ],
+     "ep": {
+      "title": {
+       "t": "È già sul sito",
+       "en": "It's already online"
+      },
+      "set": "livingroom",
+      "cast": [
+       "dima",
+       "giulia"
+      ],
+      "beat": "Ferri shows Giulia the plan on his computer: this room will be transformed into three. What does the red point stand for? \"Lei, Paola. Domani non c'è più.\" A Russian client is coming; the flat is already on the website. She sees a photo of her own bed, with herself asleep in it, in the background."
+     }
+    },
+    {
+     "words": [
+      "intorno",
+      "atto",
+      "corso",
+      "richiedere",
+      "merito"
+     ],
+     "ep": {
+      "title": {
+       "t": "Un atto di coraggio",
+       "en": "An act of courage"
+      },
+      "set": "stairwell",
+      "cast": [
+       "ded",
+       "rosa"
+      ],
+      "beat": "Eleven at night. Aldo has combed his beard and crosses the landing. One, two, three… he walks once around the lift and comes back. Such an act requires time. He sets off again. Rosa comments from the keyhole: in the course of an hour he has managed four steps. \"Vai, vecchio pazzo.\" She has put his cap on straight."
+     }
+    },
+    {
+     "words": [
+      "incontro",
+      "ritardo",
+      "aspetto",
+      "contrario",
+      "maggiore"
+     ],
+     "ep": {
+      "title": {
+       "t": "Zio?",
+       "en": "Uncle?"
+      },
+      "set": "stairwell",
+      "cast": [
+       "giulia",
+       "ded",
+       "gosha"
+      ],
+      "beat": "Midnight. Giulia opens her door to knock at Rosa's. At the same moment Rosa's door opens. An old man, a cap, a coffee pot, and on his shoulder Otello. Nobody breathes. \"Scusi,\" says Giulia, very politely, \"Lei è il fratello maggiore di mia madre?\" – \"Al contrario,\" says the man. \"Aldo!\" says Otello."
+     }
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "title": {
+    "t": "Non sono Aldo",
+    "en": "I'm not Aldo"
+   },
+   "arc": "Uncle Aldo is found, eight steps from home, and everybody owes somebody an explanation. The second bargain comes out: Rosa has him on trial for thirty days as well. Marco pays for keeping his promise. Then Otello says one sentence too many in Rosa's voice.",
+   "blocks": [
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Questa è mia",
+       "en": "This is mine"
+      },
+      "set": "stairwell",
+      "cast": [
+       "giulia",
+       "ded",
+       "gosha"
+      ],
+      "beat": "He is not Aldo. He is a cousin of Aldo's; he is here about the water; he is a ghost. Giulia treats every version with great politeness, and after each one Otello says \"Aldo!\" from his shoulder. Then she counts: twenty-five days, eight steps. She takes the coffee pot out of his hand, \"Questa è mia,\" hits him with his own newspaper and doesn't let go of him for quite a while."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Anche voi?",
+       "en": "You two as well?"
+      },
+      "set": "kitchen",
+      "cast": [
+       "giulia",
+       "rosa",
+       "ded"
+      ],
+      "beat": "One in the morning, a hearing at Rosa's kitchen table; Giulia takes notes. Why the letter? Why \"far away\"? Aldo and Rosa blame each other in half sentences. Then it comes out: he is here on trial, thirty days, and then she decides. \"Trenta giorni,\" Giulia repeats slowly, and reads out her own rules from day two. Rosa finds them quite good. Aldo asks whether there is a rule about snoring; there is now."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Da lunedì",
+       "en": "Since Monday"
+      },
+      "set": "stairwell",
+      "cast": [
+       "giulia",
+       "marco",
+       "rosa"
+      ],
+      "beat": "\"Lo sapevi.\" – \"Sì.\" Since when? Since Monday. He had promised. Giulia is almost calm: for three weeks he told her lies and she believed them, and the first time he tells the truth, it is that he can't say anything. He has no answer to that, and says so. Her door closes. He talks to the door for a while, nicely; another door opens: \"Mangi?\" – \"No, Rosa.\" It is the second no of his life."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Il cliente russo",
+       "en": "The Russian client"
+      },
+      "set": "livingroom",
+      "cast": [
+       "dima",
+       "ded",
+       "giulia"
+      ],
+      "beat": "Ferri shows the flat to the Russian client on video: light, space, location! In the armchair sits an old man drinking coffee. \"Chi è quel signore?\" Ferri, smiling: comes with the furniture. \"La casa è mia,\" says the furniture. Ferri lowers the computer. Aldo! He is alive! \"Perché, chi ha detto il contrario?\" It takes Ferri three seconds. Then he is happier than before: now he needs only one signature."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Chi ha vinto?",
+       "en": "Who won?"
+      },
+      "set": "barcaffe",
+      "cast": [
+       "enzo",
+       "pietro",
+       "rosa"
+      ],
+      "beat": "Uproar at the bar: the uncle is not away, so does the bet count at all? One Marco left, the other came; who has lost? Rosa wants her thirty euros back, with interest. Enzo reads the rules, which he makes up while reading, and moves the decision to day thirty. Then Pietro reminds him of the envelope from day three, with the two euros. It is still closed. \"Apri il trenta.\""
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Nove e cinque",
+       "en": "Five past nine"
+      },
+      "set": "kitchen",
+      "cast": [
+       "rosa",
+       "giulia",
+       "gosha"
+      ],
+      "beat": "While they wash up Rosa tells Giulia what she has never told anybody. She did go to the station. A cut to the platform, long ago: young Rosa, played by Giulia, with a suitcase and an empty bench. It was five past nine and the train had gone. Has she ever told him? \"Non me l'ha mai chiesto.\" She dries the same plate three times. On the fridge sits Otello, with his head on one side."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Due parole",
+       "en": "A word or two"
+      },
+      "set": "balcony",
+      "cast": [
+       "ded",
+       "marco",
+       "boris"
+      ],
+      "beat": "Two men on a balcony, both in disgrace. Marco wants to sing for Giulia. Aldo wrote letters for a year, beautiful ones, and what did it get him? No songs. \"Due parole,\" looking at her, that's all. \"Quali?\" Aldo thinks for a long time; he doesn't know one either. They practise on Baffo. He listens to Marco's sentence, gets up, and leaves."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Cinque minuti",
+       "en": "Five minutes"
+      },
+      "set": "livingroom",
+      "cast": [
+       "ded",
+       "gosha"
+      ],
+      "beat": "Aldo is at last alone in his own armchair, with his own coffee; he explains to Otello that a man needs nobody. Otello has heard something new and practises it in Rosa's voice: \"Sono arrivata alle nove e cinque.\" The cup stops on its way to his mouth. \"Cosa hai detto?\" Otello says it again, with the little sigh at the end. Aldo puts on his cap, sits down again, and looks at the clock until it gets light."
+     }
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "title": {
+    "t": "Fuori!",
+    "en": "Out!"
+   },
+   "arc": "Rosa finds out that Aldo knows, and by breakfast his boots are standing on the landing. Now he asks for a room in his own flat, where there are already too many people. Hurt, he wants to sell. Pietro gives everything back and the street learns every secret in two minutes. And the cat has the end of the letter.",
+   "blocks": [
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Chi te l'ha detto?",
+       "en": "Who told you that?"
+      },
+      "set": "kitchen",
+      "cast": [
+       "ded",
+       "rosa",
+       "boris"
+      ],
+      "beat": "Aldo stands in front of Rosa with the kitchen clock in his hands. Why did she never tell him? Who told HIM? They quarrel about five minutes and fifty years: he didn't wait five minutes, she was late as always. \"Io c'ero!\" – \"Anch'io c'ero!\" It is the first time that both have said it, and both are too angry to notice. She puts his boots out on the landing, side by side, very neatly. \"Fuori.\""
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Cerco una stanza",
+       "en": "I'm looking for a room"
+      },
+      "set": "stairwell",
+      "cast": [
+       "ded",
+       "giulia",
+       "gosha"
+      ],
+      "beat": "The bell. At the door stands Aldo with a suitcase. \"Buongiorno. Cerco una stanza.\" Giulia looks him up and down as Rosa once did with Marco: who is he? \"Io sono Aldo.\" – \"Aldo? No.\" She lets him stand there for exactly as long as he deserves. Then she pulls him in. Where is the bed, he asks. There is one bed. She looks around the room with great care and points at the very small chair."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Chi c'è in bagno?",
+       "en": "Who's in the bathroom?"
+      },
+      "set": "livingroom",
+      "cast": [
+       "dima",
+       "ded",
+       "gosha",
+       "giulia"
+      ],
+      "beat": "One bathroom. Outside it stand Ferri with a laptop, Aldo with a towel and Giulia with the list, which says who may go in when. A voice inside keeps calling \"Un minuto!\" They discuss the order, politely, then less politely. Aldo takes the pencil out of Giulia's hair and writes a new first line: rule zero, the flat is his. Then somebody counts how many they are, and who is actually in there. Otello, in the bath: \"Ancora un minuto!\""
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Per sei",
+       "en": "For six"
+      },
+      "set": "kitchen",
+      "cast": [
+       "rosa",
+       "marco",
+       "boris"
+      ],
+      "beat": "Rosa has cooked for six. Only Marco is sitting there. She lays Aldo's place, takes it away again, lays it once more, for the cat, she says. The man never stopped talking, he cheated at cards, he sang at night. How quiet it is, finally. Marco doesn't say what he thinks; he eats, for three people, without a word, and that is the kindest thing anybody has done all day. \"Ha dimenticato la radio,\" says Rosa."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Un milione",
+       "en": "A million"
+      },
+      "set": "livingroom",
+      "cast": [
+       "dima",
+       "ded",
+       "giulia"
+      ],
+      "beat": "Ferri knows when a man is ready. He shows Aldo a picture on the screen: a small house by the sea, sun, peace, and a million in the bank. \"Da solo?\" asks Aldo. \"Con un milione!\" Aldo looks across at the wall behind which Rosa lives. Nothing keeps him here. \"Dove devo firmare?\" In the doorway stands Giulia with the coffee and for once doesn't know a single rule."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "I conti di Pietro",
+       "en": "Pietro's accounts"
+      },
+      "set": "piazza",
+      "cast": [
+       "pietro",
+       "enzo",
+       "rosa"
+      ],
+      "beat": "Pietro cannot sleep, and closes his business. In the square he gives everything back and reads from his notebook what it was for: \"Enzo, dieci gelati: i capelli. Rosa, due euro: il signore nel bagno.\" He reads slowly and clearly. Heads turn, windows open. After two minutes everybody knows everything about everybody. Pietro closes the book. He feels much better. Nobody else does."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Lo sapevamo",
+       "en": "We knew"
+      },
+      "set": "barcaffe",
+      "cast": [
+       "marco",
+       "enzo",
+       "pietro"
+      ],
+      "beat": "Enzo has locked himself in behind the bar and speaks only through the hatch: he will never come out again, the whole street knows about his hair. \"Lo sapevamo,\" says Marco. Since when? They work it out: since it changed colour, in the summer three years ago. And nobody said anything? \"Nemmeno tu a noi.\" A long silence. Then he comes out, with the hair on, because it suits him. \"Un caffè?\" Today it is on him."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Chiedi al gatto",
+       "en": "Ask the cat"
+      },
+      "set": "bedroom",
+      "cast": [
+       "giulia",
+       "ded",
+       "boris"
+      ],
+      "beat": "Giulia wants to know one thing: how did the letter end? Aldo suddenly has a great deal to do. He doesn't remember. He was tired. It was something short. \"Zio.\" He clears his throat and looks at the window. \"Chiedi al gatto.\" On the windowsill sits Baffo with a small piece of paper under his paw. He looks at Giulia. Giulia looks at him. \"Mio,\" says Baffo, and she jumps."
+     }
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "title": {
+    "t": "La fine della lettera",
+    "en": "The end of the letter"
+   },
+   "arc": "The whole building chases a cat who doesn't even run, and under his cushion lies the answer to all the small mysteries of the month. The torn-off line is shorter than anybody thought. Ferri does something for nothing for the first time. Marco has one sentence ready, and at dawn Rosa's door is open and the flat is empty.",
+   "blocks": [
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Mio",
+       "en": "Mine"
+      },
+      "set": "stairwell",
+      "cast": [
+       "giulia",
+       "boris",
+       "enzo",
+       "pietro"
+      ],
+      "beat": "The hunt for Baffo, almost without words: over the stairs, through the bar, across the market, round the fountain. Giulia has a plan, Enzo a broom, Pietro a sausage, and at every corner one more person joins in, last of all the yellow chick. Baffo doesn't run. He walks, always three metres ahead, and stops now and then so that they can keep up. In the end he goes home, sits down on his cushion and closes his eyes."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Sotto il gatto",
+       "en": "Under the cat"
+      },
+      "set": "kitchen",
+      "cast": [
+       "giulia",
+       "rosa",
+       "boris"
+      ],
+      "beat": "It takes two of them to lift Baffo. Under his cushion lies the whole month: Giulia's red shoe, the key from the first day, three kings, Enzo's comb, the little sign saying \"Aldo\". With every single thing somebody says \"ah\". Rosa puts the kings into her apron without a comment. At the very bottom is an egg with a name on it, and under it, quite flat and a bit chewed, the corner of a letter."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Scusate",
+       "en": "Sorry"
+      },
+      "set": "livingroom",
+      "cast": [
+       "giulia",
+       "marco",
+       "ded"
+      ],
+      "beat": "Giulia lays the corner against the letter; it fits. She reads: \"Se restate tutti e due, la casa è vostra. Ma se Rosa mi manda via, torno io. Scusate.\" Nobody speaks. She turns the paper over; nothing more comes. Twenty-eight days, a line on the floor, five o'clock in the morning, for a \"forse\"? A sound comes out of Giulia. Marco thinks that she is crying. She is laughing, and then he is too, until they have to hold on to each other."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Articolo trentotto",
+       "en": "Article thirty-eight"
+      },
+      "set": "kitchen",
+      "cast": [
+       "dima",
+       "giulia",
+       "ded",
+       "gosha"
+      ],
+      "beat": "Sunday, the contract, a pen. Giulia only wants to read it first, aloud, all of it, a contract is a contract. At article eleven Aldo falls asleep. At twenty Ferri offers to pay for the reading. In article thirty-eight, very small, it says that everybody who lives in the flat must agree. \"Scritto da Lei,\" says Giulia warmly. She agrees with herself, she counts, and holds the paper out to Otello. \"No,\" says Otello, in Ferri's voice."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "La finestra rotta",
+       "en": "The broken window"
+      },
+      "set": "kitchen",
+      "cast": [
+       "rosa",
+       "dima"
+      ],
+      "beat": "Ferri goes across to change Rosa's mind and finds himself on a chair with a plate in front of him. She tells him about a boy who broke her window and then sat on the stairs until evening because nobody came to fetch him, until Aldo came and played football with him. His phone rings. He lets it ring. Then he says what his father always told him: that night at nine Aldo did not give up. He ran to her house."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Quanto costa?",
+       "en": "How much is it?"
+      },
+      "set": "stairwell",
+      "cast": [
+       "dima",
+       "pietro"
+      ],
+      "beat": "On the stairs Ferri has a piece of information for Aldo: that Rosa was at the station while Aldo was outside her door. Pietro is the expert: what is something like that worth? They reckon. A thousand? A million? The longer they reckon, the stupider it sounds. \"Questa non si vende,\" says Pietro finally, out of experience. Ferri has never given anything away and asks how it's done. \"Suoni e parli.\" Between them sits the chick."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Dilla",
+       "en": "Say it"
+      },
+      "set": "vicolo",
+      "cast": [
+       "marco",
+       "giulia",
+       "rosa",
+       "enzo"
+      ],
+      "beat": "Marco stands in the lane without a guitar, with one sentence. \"Giulia!\" All the windows open except hers. Louder, advises Enzo. Slower, says Rosa. Someone knows the sentence already and doesn't think much of it. Giulia is standing behind him with the rubbish, and has been for some time. \"Dilla.\" He turns round. The whole lane leans forward. \"Hai… mangiato?\" A groan from nine windows. Only Giulia doesn't groan. \"No,\" she says."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "È aperto",
+       "en": "It's open"
+      },
+      "set": "stairwell",
+      "cast": [
+       "ded",
+       "marco",
+       "giulia",
+       "boris"
+      ],
+      "beat": "Seven in the morning; now Aldo knows, and he hasn't slept. In his good cap and with flowers he crosses the landing, eight steps without a single stop, and lifts his hand to ring. Rosa's door is open. It has never been open. The kitchen is dark, the stove is cold, there is one clean plate on the table and under it a piece of paper: \"Vado alla stazione. Rosa.\" – \"A quest'ora?\" says Marco. Aldo reads it once more and looks at the clock. \"Alle nove,\" he says."
+     }
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "title": {
+    "t": "Alle nove",
+    "en": "At nine o'clock"
+   },
+   "arc": "Monday morning, eight o'clock, and everybody has to get to the station: seven people, a parrot, a chick and one car. Rosa is sitting on the same bench as fifty years ago. On the opposite platform Giulia and Marco can't hear a word and speak the parts themselves.",
+   "blocks": [
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Tutti in macchina",
+       "en": "Everybody in the car"
+      },
+      "set": "street",
+      "cast": [
+       "ded",
+       "dima",
+       "giulia",
+       "enzo"
+      ],
+      "beat": "Ten past eight. Which station, which train? \"Il treno delle nove,\" says Aldo, as if there had only ever been one. Enzo's car doesn't start. Everybody looks at Ferri. He has a meeting, he has a client, he has… He puts his phone in his pocket. \"Ho la macchina.\" Everyone wants to come, nobody can be left out, and the flowers go on the roof. \"Che ore sono?\" asks Aldo, for the fifth time in one minute."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "La strada più veloce",
+       "en": "The fastest way"
+      },
+      "set": "carinside",
+      "cast": [
+       "dima",
+       "enzo",
+       "ded"
+      ],
+      "beat": "Ferri drives by the voice of his computer, Enzo drives with his hands from the passenger seat: left! The computer says right. They argue about the fastest way through Rome, and Aldo in the back says the time aloud every few seconds. Out of the window: the bar. Later: the bar. The third time a customer steps out and brings them three coffees through the window. \"Otto e trentacinque,\" says Aldo."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "A piedi",
+       "en": "On foot"
+      },
+      "set": "street",
+      "cast": [
+       "ded",
+       "marco",
+       "pietro"
+      ],
+      "beat": "Nothing moves any more, cars as far as the eye can see. Aldo gets out. He is eighty and he is walking. Marco runs after him with the flowers: it's four kilometres! \"Allora cammina.\" At the corner stands Pietro, who should be at school, with a scooter he has hired; he paid for it himself, and he shows them the receipt as proof. \"In due non si può,\" says Marco. Cut: they can. Aldo has his newspaper under his arm and is shouting with joy."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Il secondo caffè",
+       "en": "The second coffee"
+      },
+      "set": "station",
+      "cast": [
+       "rosa",
+       "boris"
+      ],
+      "beat": "Rosa is sitting on the bench, the good bag on her knees, lunch for two in it, and Baffo, who wasn't asked. She talks to him so as not to talk to herself. If he comes at nine, fine. If he doesn't come, also fine, then she'll eat the pasta alone. Two coffees are standing next to her and getting cold. The big hand jumps to twelve. Nobody. One past. Two past. She moves the second coffee a little further away from her. Then back again."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Sei in ritardo",
+       "en": "You're late"
+      },
+      "set": "station",
+      "cast": [
+       "ded",
+       "rosa"
+      ],
+      "beat": "Five past nine. He is standing there with half a bunch of flowers and no breath. \"Sei in ritardo.\" – \"Cinque minuti.\" – \"Cinquant'anni.\" She was here; he was outside her house; they put it together piece by piece, each still a bit offended. \"E il treno?\" Behind them it leaves, long and loud, and neither of them turns round. She pushes the cold coffee over to him. \"È freddo,\" he says. \"E di chi è la colpa?\" says Rosa. He drinks it all."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Cosa dicono?",
+       "en": "What are they saying?"
+      },
+      "set": "station",
+      "cast": [
+       "giulia",
+       "marco"
+      ],
+      "beat": "Giulia and Marco are on the wrong platform and can't hear anything, so they speak the parts: he does Aldo, she does Rosa. \"Hai portato la pasta?\" At first it is silly. Then her Rosa asks: \"Perché non me l'hai detto?\" and his Aldo needs a moment: \"Avevo paura.\" – \"Di cosa?\" – \"Della porta. Di stare fuori.\" A train goes through between them and the old people. When it has passed, the two over there are looking across at them, and Rosa's lips are moving: she is doing Giulia."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Il tema di Pietro",
+       "en": "Pietro's essay"
+      },
+      "set": "classroom",
+      "cast": [
+       "pietro"
+      ],
+      "beat": "Pietro arrives at school two hours late and has to explain himself in front of the class. He does it calmly: a man was late, by fifty years, and somebody had to pay for the scooter. The teacher, whom we only hear, asks if all of that is true. He thinks. The prices are true. And what has he learnt from it? He looks at his notebook, at the class, out of the window. That letters should be posted would be one possibility; he says: \"Niente gelato prima delle nove.\""
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Quattro buonanotte",
+       "en": "Four goodnights"
+      },
+      "set": "stairwell",
+      "cast": [
+       "rosa",
+       "ded",
+       "giulia",
+       "marco"
+      ],
+      "beat": "Night, four people on the landing, two doors, one suitcase. Nobody says who sleeps where; everybody is tired and nobody goes. Tomorrow is day thirty. \"Domani decido,\" says Rosa to Aldo. Giulia mentions, to the lift, that the small chair is free. Four times goodnight. The doors close, Marco is inside. Then, on both sides, an eye goes to the keyhole. \"Cosa vedi?\" whisper Aldo and Marco. \"La porta,\" say Rosa and Giulia."
+     }
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "title": {
+    "t": "Trenta",
+    "en": "Thirty"
+   },
+   "arc": "The last day. All bets are settled, everyone gets a room, and Rosa has made up her mind. Marco's song has an ending, although it is not by him. In the evening it is as quiet as on the first night, except for Otello.",
+   "blocks": [
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Di nuovo le cinque",
+       "en": "Five o'clock again"
+      },
+      "set": "livingroom",
+      "cast": [
+       "giulia",
+       "marco",
+       "gosha"
+      ],
+      "beat": "Five in the morning. This time Giulia is up first; the coffee is ready, and she stands there trying to look as if it were nothing. On the wall hangs a new rule: days at Rosa's count. So that makes thirty. Both have won. They drink their coffee and don't know what people do on a day on which nobody has to win. \"Torno a dormire,\" says Marco. \"È presto,\" says Giulia, falling asleep on her feet."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Mille euro",
+       "en": "A thousand euros"
+      },
+      "set": "barcaffe",
+      "cast": [
+       "enzo",
+       "pietro",
+       "rosa"
+      ],
+      "beat": "Enzo settles the bets. Giulia won, says one table; Marco, says the other; Rosa puts her hand out in any case. Then he opens the envelope from day three. In pencil: \"Nessuno va via. Pietro.\" Silence. He counts a thousand euros into the hand of a ten-year-old. Pietro looks at the money and is, for the first time, at a loss. A cut to the lane: the whole street is eating ice cream. He is going from one to the next, collecting receipts."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "C'è una stanza?",
+       "en": "Is there a room?"
+      },
+      "set": "stairwell",
+      "cast": [
+       "dima",
+       "giulia",
+       "pietro"
+      ],
+      "beat": "Ferri has packed: no flat, no client, one chick. Where to now? He really doesn't know. By the way, says Pietro, his mother has a room free again, one floor up. A month ago a man was supposed to come and see it, but he never turned up. Giulia slowly turns towards the kitchen, where Marco is singing. So it was that door. Ferri goes up with his suitcase and rings. \"Buongiorno. Sono Marco.\" – \"Quale?\" asks a voice. On the stairs he calls back: \"Ciao, Giulia!\" It is the first time he gets it right."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "L'esame di Aldo",
+       "en": "Aldo's exam"
+      },
+      "set": "kitchen",
+      "cast": [
+       "rosa",
+       "ded",
+       "boris"
+      ],
+      "beat": "Aldo sits at the kitchen table, his cap straight, like a schoolboy in an exam. Rosa reads from a sheet of paper: day two, eats too much. Day eleven, votes for himself. Day fourteen, moves her chair because he got used to it. There is also a second column; it is short, and she reads it very fast and very quietly. She folds the paper. \"Allora?\" – \"Altri trenta giorni.\" And then? \"Poi vediamo.\" He beams. Baffo gets up, leaves the good chair, and looks at Aldo. \"Tuo.\""
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "La casa",
+       "en": "The flat"
+      },
+      "set": "livingroom",
+      "cast": [
+       "ded",
+       "giulia",
+       "marco",
+       "gosha"
+      ],
+      "beat": "And who gets the flat? Aldo looks surprised: nobody, it's his, he is alive. But he's over there now, and somebody has to be here for Otello. So they can stay as long as Rosa keeps him. Giulia is already writing: rent? One coffee a day, brought across, hot. And if Rosa throws him out? Then he'll need the bed. All three look at the wall. \"Dobbiamo essere molto gentili con Rosa,\" says Marco. Through the wall: \"Sì.\""
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "La canzone",
+       "en": "The song"
+      },
+      "set": "piazza",
+      "cast": [
+       "marco",
+       "giulia",
+       "enzo",
+       "rosa"
+      ],
+      "beat": "Evening in the square, everybody is there. Marco sings the whole song, and every line belongs to somebody: hers about leaving, the coffee, five o'clock in the morning, the empty pot of pasta. People recognise themselves and pretend they don't. The wind comes up; Enzo holds on to his hair with one hand and claps with the other. Then the last line is missing. Marco stops playing and looks at her. Giulia, who can't sing, sings it: she stays, for the coffee."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Marco, e poi?",
+       "en": "Marco who?"
+      },
+      "set": "balcony",
+      "cast": [
+       "giulia",
+       "marco"
+      ],
+      "beat": "Late, on the balcony. Giulia wants to do it once more, properly. \"Tu sei Marco?\" – \"Sì.\" – \"Marco, e poi?\" – \"Rossi.\" She narrows her eyes. \"Rossi.\" Every second man in Italy is called Rossi! That's what somebody would say who… He shows her his papers. Rossi, Marco. She checks the photo, the date, the back. That's really everything, he says, he has nothing left. She takes the last of the tape out of her pocket and gives him one end. \"Trenta giorni?\" – \"Trenta giorni.\" The scarf stays where it is."
+     }
+    },
+    {
+     "words": [],
+     "ep": {
+      "title": {
+       "t": "Buonanotte, Marco Rossi",
+       "en": "Goodnight, Marco Rossi"
+      },
+      "set": "livingroom",
+      "cast": [
+       "gosha",
+       "marco",
+       "giulia"
+      ],
+      "beat": "Night, as on the first day. In the lane the lights go out, at the bar, at Rosa's, one floor up. In the dark Otello goes through the month in everybody's voice: \"Un minuto!\" – \"Mangi?\" – \"Non dico niente a nessuno.\" – \"Sei in ritardo.\" – \"È la radio.\" A cat's shadow sits down next to him and is allowed to stay. \"Zitto, Otello,\" says Giulia from her side. \"Buonanotte,\" says Marco from his. Otello considers it. The last word is his, naturally: \"Buonanotte, Marco Rossi.\""
+     }
+    }
+   ]
+  }
+ ]
+}
