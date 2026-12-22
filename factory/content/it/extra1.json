@@ -1,0 +1,2047 @@
+[
+ {
+  "id": "possibile",
+  "day": 13,
+  "block": 1,
+  "clip": {
+   "set": "bedroom",
+   "time": "day",
+   "cast": {
+    "marco": "CR",
+    "giulia": "OFFL"
+   },
+   "props": [
+    "b=bed@CR*1.5"
+   ],
+   "say": [
+    {
+     "who": "marco",
+     "t": "Arrivo, arrivo! Il prima possibile!",
+     "en": "I'm coming, I'm coming! As soon as possible!",
+     "do": [
+      "cam wide",
+      "gest marco phone",
+      "mood marco happy",
+      "look marco cam",
+      "fx sweat marco"
+     ],
+     "after": [
+      "gest marco rest",
+      "sleep marco",
+      "fx zzz marco"
+     ]
+    },
+    {
+     "who": "giulia",
+     "t": "Ti vedo.",
+     "en": "I can see you.",
+     "do": [
+      "cam wide",
+      "enter giulia L",
+      "gest giulia phone",
+      "mood giulia angry",
+      "look giulia marco"
+     ],
+     "after": [
+      "wake marco",
+      "mood marco scared",
+      "look marco giulia"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "guardia",
+  "day": 14,
+  "block": 1,
+  "clip": {
+   "set": "livingroom",
+   "time": "night",
+   "cast": {
+    "marco": "L",
+    "gosha": "R"
+   },
+   "props": [],
+   "say": [
+    {
+     "who": "gosha",
+     "t": "Sono le tre! Sono le tre!",
+     "en": "It's three in the morning! It's three in the morning!",
+     "do": [
+      "cam wide",
+      "hold marco shoes",
+      "mood marco scared",
+      "look marco cam",
+      "mood gosha angry",
+      "look gosha marco",
+      "jump gosha"
+     ]
+    },
+    {
+     "who": "marco",
+     "t": "Shh! E tu chi sei, la guardia?",
+     "en": "Shh! What are you, the guard?",
+     "do": [
+      "cam marco mid",
+      "mood marco angry",
+      "look marco gosha"
+     ]
+    },
+    {
+     "who": "gosha",
+     "t": "Nome!",
+     "en": "Name!",
+     "do": [
+      "cam gosha close",
+      "look gosha marco",
+      "mood gosha angry"
+     ],
+     "after": [
+      "cam marco close",
+      "mood marco scared",
+      "look marco cam"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "proteggere",
+  "day": 15,
+  "block": 1,
+  "clip": {
+   "set": "kitchen",
+   "time": "evening",
+   "cast": {
+    "giulia": "CL",
+    "marco": "L",
+    "mysh": "R"
+   },
+   "props": [],
+   "say": [
+    {
+     "who": "marco",
+     "t": "Ferma. Ti proteggo io.",
+     "en": "Don't move. I'll protect you.",
+     "do": [
+      "cam wide",
+      "mood marco scared",
+      "look marco mysh",
+      "fx sweat marco",
+      "mood giulia neutral",
+      "look giulia mysh",
+      "look mysh cam"
+     ]
+    },
+    {
+     "who": "giulia",
+     "t": "Da lì dietro?",
+     "en": "From back there?",
+     "do": [
+      "cam giulia close",
+      "look giulia marco",
+      "mood giulia smug"
+     ],
+     "after": [
+      "cam wide",
+      "jump mysh",
+      "jump marco",
+      "look giulia cam"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "verso",
+  "day": 16,
+  "block": 1,
+  "clip": {
+   "set": "vicolo",
+   "time": "day",
+   "cast": {
+    "marco": "L",
+    "giulia": "R"
+   },
+   "props": [],
+   "say": [
+    {
+     "who": "marco",
+     "t": "Torno verso le otto.",
+     "en": "I'll be back around eight.",
+     "do": [
+      "cam wide",
+      "hold marco guitar",
+      "mood marco happy",
+      "look marco giulia",
+      "look giulia marco",
+      "hold giulia notebook"
+     ]
+    },
+    {
+     "who": "giulia",
+     "t": "Le otto e un minuto o le otto e due?",
+     "en": "One minute past or two minutes past?",
+     "do": [
+      "cam giulia mid",
+      "look giulia down",
+      "mood giulia neutral",
+      "think giulia clock:8:00,question"
+     ]
+    },
+    {
+     "who": "marco",
+     "t": "…Verso.",
+     "en": "…Around.",
+     "do": [
+      "cam marco close",
+      "mood marco scared",
+      "look marco cam"
+     ],
+     "after": [
+      "cam wide",
+      "exit marco left",
+      "look giulia marco"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "prigione",
+  "day": 16,
+  "block": 2,
+  "clip": {
+   "set": "barcaffe",
+   "time": "day",
+   "cast": {
+    "rosa": "L",
+    "enzo": "R"
+   },
+   "props": [],
+   "say": [
+    {
+     "who": "rosa",
+     "t": "Due euro per un caffè? C'è gente in prigione per meno.",
+     "en": "Two euros for a coffee? There are people in prison for less.",
+     "do": [
+      "cam wide",
+      "hold rosa bill",
+      "mood rosa angry",
+      "look rosa enzo",
+      "think rosa prison",
+      "hold enzo towel",
+      "mood enzo scared",
+      "look enzo rosa"
+     ]
+    },
+    {
+     "who": "enzo",
+     "t": "Ma è doppio!",
+     "en": "But it's a double!",
+     "do": [
+      "cam enzo mid",
+      "hold enzo espresso",
+      "mood enzo sad",
+      "look enzo rosa"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "giovedì",
+  "day": 17,
+  "block": 1,
+  "clip": {
+   "set": "kitchen",
+   "time": "evening",
+   "cast": {
+    "giulia": "L",
+    "marco": "R"
+   },
+   "props": [],
+   "say": [
+    {
+     "who": "giulia",
+     "t": "Giovedì la cena la faccio io.",
+     "en": "I'm making dinner on Thursday.",
+     "do": [
+      "cam wide",
+      "hold giulia calendarday",
+      "mood giulia smug",
+      "look giulia marco",
+      "mood marco neutral",
+      "look marco giulia"
+     ]
+    },
+    {
+     "who": "marco",
+     "t": "Allora mangio venerdì.",
+     "en": "Then I'll eat on Friday.",
+     "do": [
+      "cam marco mid",
+      "mood marco neutral",
+      "look marco cam"
+     ],
+     "after": [
+      "cam giulia close",
+      "mood giulia angry",
+      "look giulia marco"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "assumere",
+  "day": 17,
+  "block": 2,
+  "clip": {
+   "set": "barcaffe",
+   "time": "morning",
+   "cast": {
+    "giulia": "L",
+    "enzo": "OFFR"
+   },
+   "props": [],
+   "say": [
+    {
+     "who": "giulia",
+     "t": "Le nove e due, Enzo.",
+     "en": "Two minutes past nine, Enzo.",
+     "do": [
+      "cam wide",
+      "hold giulia notebook",
+      "mood giulia angry",
+      "enter enzo R",
+      "mood enzo sleepy",
+      "look enzo giulia",
+      "look giulia enzo",
+      "think giulia clock:9:02"
+     ]
+    },
+    {
+     "who": "enzo",
+     "t": "Ma se ti ho assunta io!",
+     "en": "But I hired you!",
+     "do": [
+      "cam enzo mid",
+      "mood enzo surprised",
+      "gest enzo chest",
+      "look enzo giulia"
+     ]
+    },
+    {
+     "who": "giulia",
+     "t": "E hai fatto bene.",
+     "en": "And you did the right thing.",
+     "do": [
+      "cam giulia close",
+      "mood giulia smug",
+      "look giulia enzo"
+     ],
+     "after": [
+      "cam wide",
+      "gest enzo rest",
+      "mood enzo confused",
+      "look enzo cam"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "popolo",
+  "day": 18,
+  "block": 1,
+  "clip": {
+   "set": "piazza",
+   "time": "night",
+   "cast": {
+    "enzo": "L",
+    "giulia": "OFFR"
+   },
+   "props": [],
+   "say": [
+    {
+     "who": "enzo",
+     "t": "Popolo di Roma! Abbiamo vinto!",
+     "en": "People of Rome! We won!",
+     "do": [
+      "cam wide",
+      "hold enzo trophy",
+      "mood enzo happy",
+      "look enzo cam",
+      "jump enzo",
+      "fx confetti enzo",
+      "sfx cheer"
+     ]
+    },
+    {
+     "who": "giulia",
+     "t": "Il popolo domani lavora!",
+     "en": "The people have work tomorrow!",
+     "do": [
+      "cam wide",
+      "look enzo up",
+      "mood enzo scared"
+     ],
+     "after": [
+      "sfx splash",
+      "fx splash enzo",
+      "mood enzo sad",
+      "look enzo cam",
+      "hold enzo none"
+     ],
+     "off": true
+    }
+   ]
+  }
+ },
+ {
+  "id": "insegnare",
+  "day": 18,
+  "block": 2,
+  "clip": {
+   "set": "carinside",
+   "time": "day",
+   "cast": {
+    "giulia": "L",
+    "enzo": "R"
+   },
+   "props": [],
+   "say": [
+    {
+     "who": "giulia",
+     "t": "Enzo, ma chi ti ha insegnato a guidare?",
+     "en": "Enzo, who on earth taught you to drive?",
+     "do": [
+      "cam wide",
+      "mood giulia scared",
+      "look giulia enzo",
+      "fx sweat giulia",
+      "mood enzo happy",
+      "look enzo cam",
+      "shake giulia"
+     ]
+    },
+    {
+     "who": "enzo",
+     "t": "Nessuno! Ho imparato da solo.",
+     "en": "Nobody! I learned on my own.",
+     "do": [
+      "cam enzo close",
+      "mood enzo smug",
+      "look enzo giulia"
+     ],
+     "after": [
+      "cam wide",
+      "sfx crash",
+      "shake giulia",
+      "shake enzo",
+      "fx stars enzo",
+      "look enzo cam",
+      "mood enzo surprised"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "nemico",
+  "day": 19,
+  "block": 1,
+  "clip": {
+   "set": "market",
+   "time": "day",
+   "cast": {
+    "rosa": "L",
+    "pietro": "C",
+    "baba": "R"
+   },
+   "props": [],
+   "say": [
+    {
+     "who": "rosa",
+     "t": "Ciao, cara! Ciao, ciao.",
+     "en": "Hello, dear! Hello, hello.",
+     "do": [
+      "cam wide",
+      "gest rosa wave",
+      "mood rosa happy",
+      "look rosa baba",
+      "gest baba wave",
+      "mood baba happy",
+      "look baba rosa",
+      "look pietro baba"
+     ]
+    },
+    {
+     "who": "pietro",
+     "t": "È una tua amica?",
+     "en": "Is she a friend of yours?",
+     "do": [
+      "cam pietro close",
+      "look pietro rosa",
+      "mood pietro neutral"
+     ]
+    },
+    {
+     "who": "rosa",
+     "t": "Una nemica. Da una vita.",
+     "en": "An enemy. Since forever.",
+     "do": [
+      "cam rosa close",
+      "mood rosa happy",
+      "look rosa baba"
+     ],
+     "after": [
+      "look rosa cam"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "doppio",
+  "day": 19,
+  "block": 2,
+  "clip": {
+   "set": "market",
+   "time": "day",
+   "cast": {
+    "giulia": "L",
+    "pietro": "R"
+   },
+   "props": [
+    "t=table@C*1.1",
+    "a=watermelon@CL*.7 on:t"
+   ],
+   "say": [
+    {
+     "who": "giulia",
+     "t": "E se ne prendo due?",
+     "en": "And if I take two?",
+     "do": [
+      "cam wide",
+      "mood giulia smug",
+      "look giulia pietro",
+      "prop b=watermelon@C*.7 on:t pop",
+      "mood pietro neutral",
+      "look pietro giulia"
+     ]
+    },
+    {
+     "who": "pietro",
+     "t": "Il doppio.",
+     "en": "Double.",
+     "do": [
+      "cam pietro close",
+      "look pietro cam"
+     ]
+    },
+    {
+     "who": "giulia",
+     "t": "…Bravo. Sai contare.",
+     "en": "…Well done. You can count.",
+     "do": [
+      "cam giulia mid",
+      "mood giulia neutral",
+      "look giulia pietro"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "entrambi",
+  "day": 19,
+  "block": 3,
+  "clip": {
+   "set": "cafe",
+   "time": "day",
+   "cast": {
+    "giulia": "L",
+    "rosa": "R"
+   },
+   "props": [],
+   "say": [
+    {
+     "who": "giulia",
+     "t": "E il tuo fidanzato chi era? Lui o lui?",
+     "en": "So which one was your boyfriend? Him or him?",
+     "do": [
+      "cam wide",
+      "hold giulia book",
+      "mood giulia happy",
+      "look giulia rosa",
+      "think giulia man,man",
+      "mood rosa neutral",
+      "look rosa giulia"
+     ]
+    },
+    {
+     "who": "rosa",
+     "t": "Entrambi.",
+     "en": "Both.",
+     "do": [
+      "cam rosa close",
+      "look rosa cam",
+      "mood rosa smug"
+     ],
+     "after": [
+      "cam giulia close",
+      "mood giulia surprised",
+      "look giulia rosa"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "onore",
+  "day": 20,
+  "block": 1,
+  "clip": {
+   "set": "metro",
+   "time": "evening",
+   "cast": {
+    "enzo": "L",
+    "rosa": "C",
+    "pietro": "R"
+   },
+   "props": [],
+   "say": [
+    {
+     "who": "enzo",
+     "t": "Siamo arrivati. Chi la sveglia?",
+     "en": "This is us. Who's going to wake her?",
+     "do": [
+      "cam wide",
+      "sleep rosa",
+      "fx zzz rosa",
+      "mood enzo scared",
+      "look enzo rosa",
+      "mood pietro neutral",
+      "look pietro rosa"
+     ]
+    },
+    {
+     "who": "pietro",
+     "t": "Prego. A te l'onore.",
+     "en": "Please. The honour is yours.",
+     "do": [
+      "cam pietro mid",
+      "look pietro enzo",
+      "mood pietro neutral"
+     ]
+    },
+    {
+     "who": "rosa",
+     "t": "Guardate che vi sento.",
+     "en": "I can hear you, you know.",
+     "do": [
+      "cam rosa close"
+     ],
+     "after": [
+      "cam wide",
+      "jump enzo",
+      "jump pietro",
+      "mood pietro scared"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "inviare",
+  "day": 20,
+  "block": 2,
+  "clip": {
+   "set": "park",
+   "time": "day",
+   "cast": {
+    "marco": "L",
+    "rosa": "R"
+   },
+   "props": [],
+   "say": [
+    {
+     "who": "marco",
+     "t": "Rosa, mi hai inviato trenta foto del tuo dito.",
+     "en": "Rosa, you've sent me thirty photos of your finger.",
+     "do": [
+      "cam wide",
+      "hold marco phone",
+      "mood marco confused",
+      "look marco rosa",
+      "think marco finger,finger,finger",
+      "hold rosa phone",
+      "mood rosa neutral",
+      "look rosa down"
+     ]
+    },
+    {
+     "who": "rosa",
+     "t": "Sono venute bene, eh?",
+     "en": "They came out nice, huh?",
+     "do": [
+      "cam rosa mid",
+      "mood rosa smug",
+      "look rosa marco"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "società",
+  "day": 20,
+  "block": 3,
+  "clip": {
+   "set": "kitchen",
+   "time": "evening",
+   "cast": {
+    "rosa": "L",
+    "pietro": "R"
+   },
+   "props": [
+    "t=table@C",
+    "d=cleanplate@C*.9 on:t"
+   ],
+   "say": [
+    {
+     "who": "rosa",
+     "t": "Chi ha mangiato il dolce?",
+     "en": "Who ate the cake?",
+     "do": [
+      "cam wide",
+      "gest rosa hips",
+      "mood rosa angry",
+      "look rosa pietro",
+      "hold pietro spoon",
+      "mood pietro neutral",
+      "look pietro cam"
+     ]
+    },
+    {
+     "who": "pietro",
+     "t": "È colpa della società.",
+     "en": "I blame society.",
+     "do": [
+      "cam pietro close",
+      "hold pietro none",
+      "look pietro rosa",
+      "mood pietro neutral"
+     ]
+    },
+    {
+     "who": "rosa",
+     "t": "Allora la società va a letto senza cena.",
+     "en": "Then society goes to bed without dinner.",
+     "do": [
+      "cam rosa close",
+      "look rosa pietro",
+      "mood rosa neutral"
+     ],
+     "after": [
+      "cam wide",
+      "exit pietro right"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "compagnia",
+  "day": 20,
+  "block": 4,
+  "clip": {
+   "set": "restaurant",
+   "time": "evening",
+   "cast": {
+    "dima": "L",
+    "enzo": "R"
+   },
+   "props": [
+    "t=table@C",
+    "k=candle@CL*.8 on:t"
+   ],
+   "say": [
+    {
+     "who": "enzo",
+     "t": "È da solo, signore?",
+     "en": "Just you, sir?",
+     "do": [
+      "cam wide",
+      "hold enzo menu",
+      "mood enzo sad",
+      "look enzo dima",
+      "mood dima neutral",
+      "look dima enzo"
+     ]
+    },
+    {
+     "who": "dima",
+     "t": "No, no. Sono in compagnia.",
+     "en": "No, no. I've got company.",
+     "do": [
+      "cam wide",
+      "hold enzo none",
+      "prop p=phone@C*1.1 on:t pop",
+      "mood dima happy",
+      "look dima p",
+      "sfx ding"
+     ],
+     "after": [
+      "cam enzo close",
+      "look enzo cam",
+      "mood enzo sad"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "artista",
+  "day": 21,
+  "block": 1,
+  "clip": {
+   "set": "street",
+   "time": "day",
+   "cast": {
+    "marco": "L",
+    "rosa": "R"
+   },
+   "props": [
+    "b=bag@C*1.4"
+   ],
+   "say": [
+    {
+     "who": "marco",
+     "t": "Non posso, Rosa. Ho mani da artista.",
+     "en": "I can't, Rosa. I've got an artist's hands.",
+     "do": [
+      "cam wide",
+      "gest marco raise",
+      "mood marco sad",
+      "look marco rosa",
+      "mood rosa neutral",
+      "look rosa marco",
+      "fx sweat rosa"
+     ]
+    },
+    {
+     "who": "rosa",
+     "t": "E le braccia?",
+     "en": "And the arms?",
+     "do": [
+      "cam rosa close",
+      "look rosa marco",
+      "mood rosa smug"
+     ],
+     "after": [
+      "cam wide",
+      "unprop b",
+      "gest marco rest",
+      "hold marco bag",
+      "mood marco surprised",
+      "fx sweat marco",
+      "look marco down"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "scoprire",
+  "day": 21,
+  "block": 2,
+  "clip": {
+   "set": "park",
+   "time": "day",
+   "cast": {
+    "enzo": "L",
+    "rosa": "R"
+   },
+   "props": [],
+   "say": [
+    {
+     "who": "enzo",
+     "t": "Ho scoperto dove si mangia meglio a Roma: da te!",
+     "en": "I've discovered the best place to eat in Rome: yours!",
+     "do": [
+      "cam wide",
+      "hold enzo flowers",
+      "mood enzo love",
+      "look enzo rosa",
+      "mood rosa neutral",
+      "look rosa enzo"
+     ]
+    },
+    {
+     "who": "rosa",
+     "t": "La domenica sono chiusa.",
+     "en": "I'm closed on Sundays.",
+     "do": [
+      "cam rosa mid",
+      "look rosa enzo",
+      "mood rosa neutral"
+     ],
+     "after": [
+      "cam wide",
+      "hold enzo none",
+      "hold rosa flowers",
+      "exit rosa right",
+      "mood enzo sad",
+      "look enzo cam"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "crescere",
+  "day": 21,
+  "block": 3,
+  "clip": {
+   "set": "bathroom",
+   "time": "morning",
+   "cast": {
+    "enzo": "L",
+    "pietro": "R"
+   },
+   "props": [],
+   "say": [
+    {
+     "who": "enzo",
+     "t": "Pietro, guarda! Mi sta crescendo un capello!",
+     "en": "Pietro, look! I'm growing a hair!",
+     "do": [
+      "cam wide",
+      "mood enzo happy",
+      "gest enzo raise",
+      "look enzo pietro",
+      "jump enzo",
+      "mood pietro neutral",
+      "look pietro enzo"
+     ]
+    },
+    {
+     "who": "pietro",
+     "t": "…È di Baffo.",
+     "en": "…It's Baffo's.",
+     "do": [
+      "cam pietro close",
+      "look pietro enzo",
+      "mood pietro neutral"
+     ],
+     "after": [
+      "cam wide",
+      "enter boris C pop",
+      "look boris cam",
+      "mood boris smug",
+      "gest enzo rest",
+      "mood enzo sad",
+      "look enzo boris"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "colpire",
+  "day": 21,
+  "block": 4,
+  "clip": {
+   "set": "street",
+   "time": "day",
+   "cast": {
+    "marco": "L",
+    "pietro": "R"
+   },
+   "props": [
+    "t=table@C*.8",
+    "b=bottle@C*.7 on:t"
+   ],
+   "say": [
+    {
+     "do": [
+      "cam wide",
+      "hold marco ball",
+      "mood marco thinking",
+      "look marco b",
+      "look pietro b"
+     ],
+     "wait": 0.5
+    },
+    {
+     "do": [
+      "cam wide",
+      "hold marco none",
+      "sfx whoosh",
+      "look pietro right",
+      "jump marco"
+     ],
+     "wait": 0.6
+    },
+    {
+     "who": "marco",
+     "t": "L'ho colpita! Hai visto?",
+     "en": "I hit it! Did you see?",
+     "do": [
+      "cam wide",
+      "sfx crash",
+      "mood marco happy",
+      "look marco pietro"
+     ]
+    },
+    {
+     "who": "pietro",
+     "t": "Sì. La macchina di Enzo.",
+     "en": "Yes. Enzo's car.",
+     "do": [
+      "cam pietro close",
+      "look pietro right",
+      "mood pietro neutral"
+     ]
+    },
+    {
+     "cut": {
+      "set": "street",
+      "time": "day",
+      "cast": {
+       "enzo": "L"
+      },
+      "props": [
+       "c=crash@CR*1.8",
+       "p=ball@C*.6"
+      ]
+     }
+    },
+    {
+     "do": [
+      "cam wide",
+      "mood enzo sad",
+      "look enzo c"
+     ],
+     "wait": 1.0
+    }
+   ]
+  }
+ },
+ {
+  "id": "pubblicare",
+  "day": 22,
+  "block": 1,
+  "clip": {
+   "set": "doctor",
+   "time": "day",
+   "cast": {
+    "enzo": "L",
+    "rosa": "R"
+   },
+   "props": [],
+   "say": [
+    {
+     "who": "enzo",
+     "t": "Che cosa scrivi, Rosa?",
+     "en": "What are you writing, Rosa?",
+     "do": [
+      "cam wide",
+      "hold rosa notebook",
+      "look rosa down",
+      "mood rosa neutral",
+      "mood enzo happy",
+      "look enzo rosa"
+     ]
+    },
+    {
+     "who": "rosa",
+     "t": "Tutto quello che so. Lo pubblico quando siete morti.",
+     "en": "Everything I know. I'm publishing it when you're all dead.",
+     "do": [
+      "cam rosa close",
+      "look rosa enzo",
+      "mood rosa smug"
+     ],
+     "after": [
+      "cam enzo close",
+      "mood enzo scared",
+      "look enzo cam"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "attraverso",
+  "day": 22,
+  "block": 2,
+  "clip": {
+   "set": "piazza",
+   "time": "day",
+   "cast": {
+    "ded": "L",
+    "pietro": "OFFR"
+   },
+   "props": [
+    "ta=table@L*.8",
+    "gi=newspaper@L*2 on:ta"
+   ],
+   "say": [
+    {
+     "who": "ded",
+     "t": "Attraverso il giornale vedo tutto. E nessuno vede me.",
+     "en": "Through the newspaper I see everything. And nobody sees me.",
+     "do": [
+      "cam wide",
+      "mood ded smug",
+      "look ded cam"
+     ]
+    },
+    {
+     "who": "pietro",
+     "t": "Ciao, Aldo.",
+     "en": "Hi, Aldo.",
+     "do": [
+      "cam wide",
+      "enter pietro R",
+      "hold pietro icecream",
+      "mood pietro neutral",
+      "look pietro ded"
+     ],
+     "after": [
+      "unprop gi",
+      "sfx whoosh",
+      "mood ded angry",
+      "look ded pietro"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "centrale",
+  "day": 22,
+  "block": 3,
+  "clip": {
+   "set": "cinema",
+   "time": "evening",
+   "cast": {
+    "ded": "L",
+    "papa": "C",
+    "rosa": "R"
+   },
+   "props": [],
+   "say": [
+    {
+     "who": "ded",
+     "t": "Due posti centrali, Rosa. I migliori.",
+     "en": "Two central seats, Rosa. The best ones.",
+     "do": [
+      "cam wide",
+      "mood ded happy",
+      "look ded rosa",
+      "hold papa chips",
+      "mood papa happy",
+      "look papa cam",
+      "mood rosa neutral",
+      "look rosa papa"
+     ]
+    },
+    {
+     "who": "rosa",
+     "t": "Il migliore ce l'ha lui.",
+     "en": "He's got the best one.",
+     "do": [
+      "cam rosa close",
+      "look rosa papa",
+      "mood rosa neutral"
+     ],
+     "after": [
+      "cam wide",
+      "eat papa",
+      "mood ded sad",
+      "look ded papa"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "inoltre",
+  "day": 22,
+  "block": 4,
+  "clip": {
+   "set": "restaurant",
+   "time": "evening",
+   "cast": {
+    "rosa": "L",
+    "enzo": "R"
+   },
+   "props": [
+    "t=table@C",
+    "p=cleanplate@C*.9 on:t"
+   ],
+   "say": [
+    {
+     "who": "rosa",
+     "t": "La pasta era fredda. Inoltre, era poca.",
+     "en": "The pasta was cold. Besides, there was too little of it.",
+     "do": [
+      "cam wide",
+      "mood rosa angry",
+      "look rosa enzo",
+      "hold rosa fork",
+      "mood enzo scared",
+      "look enzo rosa"
+     ]
+    },
+    {
+     "who": "enzo",
+     "t": "Ma l'ha mangiata tutta!",
+     "en": "But you ate it all!",
+     "do": [
+      "cam enzo mid",
+      "mood enzo surprised",
+      "look enzo p",
+      "gest enzo point"
+     ]
+    },
+    {
+     "who": "rosa",
+     "t": "Eh. Era poca.",
+     "en": "Well. There was too little.",
+     "do": [
+      "cam rosa close",
+      "look rosa enzo",
+      "mood rosa neutral",
+      "gest enzo rest"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "soffrire",
+  "day": 22,
+  "block": 5,
+  "clip": {
+   "set": "busstopset",
+   "time": "evening",
+   "cast": {
+    "enzo": "L",
+    "pietro": "C",
+    "marco": "R"
+   },
+   "props": [
+    "v=suitcase@CR*.9"
+   ],
+   "say": [
+    {
+     "who": "enzo",
+     "t": "Senti come soffre, povero Marco.",
+     "en": "Listen to him suffer, poor Marco.",
+     "do": [
+      "cam wide",
+      "mood enzo sad",
+      "look enzo marco",
+      "mood marco sad",
+      "look marco up",
+      "fx notes marco",
+      "mood pietro neutral",
+      "look pietro marco"
+     ]
+    },
+    {
+     "who": "pietro",
+     "t": "Sta cantando.",
+     "en": "He's singing.",
+     "do": [
+      "cam pietro close",
+      "look pietro enzo",
+      "mood pietro neutral"
+     ]
+    },
+    {
+     "who": "enzo",
+     "t": "…Allora soffriamo noi.",
+     "en": "…Then we're the ones suffering.",
+     "do": [
+      "cam enzo close",
+      "look enzo cam",
+      "mood enzo scared"
+     ],
+     "after": [
+      "cam wide",
+      "fx notes marco"
+     ]
+    }
+   ],
+   "weather": "rain"
+  }
+ },
+ {
+  "id": "pubblico",
+  "day": 23,
+  "block": 1,
+  "clip": {
+   "set": "vicolo",
+   "time": "morning",
+   "cast": {
+    "enzo": "L",
+    "pietro": "R",
+    "rosa": "OFFR"
+   },
+   "props": [],
+   "say": [
+    {
+     "who": "enzo",
+     "t": "Shh. Il mio pubblico mi aspetta.",
+     "en": "Shh. My audience is waiting for me.",
+     "do": [
+      "cam wide",
+      "mood enzo smug",
+      "look enzo up",
+      "gest enzo chest",
+      "fx sparkle enzo",
+      "mood pietro neutral",
+      "look pietro enzo"
+     ]
+    },
+    {
+     "who": "rosa",
+     "t": "Enzo! Allora, questo caffè?",
+     "en": "Enzo! Where's that coffee?",
+     "do": [
+      "cam wide",
+      "jump enzo",
+      "gest enzo rest",
+      "mood enzo scared",
+      "look enzo right",
+      "look pietro right"
+     ],
+     "off": true
+    },
+    {
+     "who": "pietro",
+     "t": "Pubblico difficile.",
+     "en": "Tough crowd.",
+     "do": [
+      "cam pietro close",
+      "look pietro cam",
+      "mood pietro neutral"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "intendere",
+  "day": 23,
+  "block": 2,
+  "clip": {
+   "set": "livingroom",
+   "time": "day",
+   "cast": {
+    "dima": "R",
+    "giulia": "L"
+   },
+   "props": [
+    "t=table@C",
+    "c=laptop@C*.8 on:t"
+   ],
+   "say": [
+    {
+     "who": "dima",
+     "t": "E qui, una bella finestra.",
+     "en": "And here, a lovely window.",
+     "do": [
+      "cam wide",
+      "gest dima raise",
+      "mood dima happy",
+      "look dima giulia",
+      "think dima window",
+      "mood giulia confused",
+      "look giulia dima"
+     ]
+    },
+    {
+     "who": "giulia",
+     "t": "Ma lì c'è il muro.",
+     "en": "But there's a wall there.",
+     "do": [
+      "cam giulia mid",
+      "look giulia dima",
+      "mood giulia neutral"
+     ]
+    },
+    {
+     "who": "dima",
+     "t": "Intendo sul computer.",
+     "en": "I mean on the computer.",
+     "do": [
+      "cam wide",
+      "gest dima rest",
+      "look dima c",
+      "mood dima happy",
+      "sfx ding"
+     ],
+     "after": [
+      "cam giulia close",
+      "look giulia cam",
+      "mood giulia neutral"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "trattare",
+  "day": 23,
+  "block": 3,
+  "clip": {
+   "set": "stairwell",
+   "time": "day",
+   "cast": {
+    "pietro": "CL",
+    "rosa": "OFFR"
+   },
+   "props": [],
+   "say": [
+    {
+     "who": "rosa",
+     "t": "Se si tratta di soldi, non sono in casa!",
+     "en": "If it's about money, I'm not at home!",
+     "do": [
+      "cam wide",
+      "sfx knock",
+      "look pietro right",
+      "mood pietro neutral"
+     ],
+     "off": true
+    },
+    {
+     "who": "pietro",
+     "t": "No, no. È un regalo.",
+     "en": "No, no. It's a present.",
+     "do": [
+      "cam pietro close",
+      "look pietro right",
+      "mood pietro neutral"
+     ]
+    },
+    {
+     "who": "rosa",
+     "t": "…Quale regalo?",
+     "en": "…What present?",
+     "do": [
+      "cam wide",
+      "enter rosa R pop",
+      "sfx door",
+      "mood rosa happy",
+      "look rosa pietro"
+     ],
+     "after": [
+      "hold pietro bill",
+      "sfx ding",
+      "mood rosa surprised",
+      "look pietro cam"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "parere",
+  "day": 23,
+  "block": 4,
+  "clip": {
+   "set": "shop",
+   "time": "day",
+   "cast": {
+    "enzo": "L",
+    "pietro": "R"
+   },
+   "props": [],
+   "say": [
+    {
+     "who": "enzo",
+     "t": "Mi serve un parere. Come sto?",
+     "en": "I need an opinion. How do I look?",
+     "do": [
+      "cam wide",
+      "hold enzo jacket",
+      "mood enzo smug",
+      "look enzo pietro",
+      "fx sparkle enzo",
+      "mood pietro neutral",
+      "look pietro enzo"
+     ]
+    },
+    {
+     "who": "pietro",
+     "t": "Quello vero costa due euro.",
+     "en": "The honest one costs two euros.",
+     "do": [
+      "cam pietro close",
+      "look pietro enzo",
+      "mood pietro neutral"
+     ],
+     "after": [
+      "cam enzo close",
+      "mood enzo scared",
+      "look enzo cam"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "braccio",
+  "day": 23,
+  "block": 5,
+  "clip": {
+   "set": "bedroom",
+   "time": "night",
+   "cast": {
+    "marco": "L",
+    "boris": "CL",
+    "rosa": "R"
+   },
+   "props": [
+    "b=bed@CL*1.6"
+   ],
+   "say": [
+    {
+     "who": "marco",
+     "t": "Rosa… non mi sento più il braccio.",
+     "en": "Rosa… I can't feel my arm any more.",
+     "do": [
+      "cam wide",
+      "sleep boris",
+      "fx zzz boris",
+      "mood marco sad",
+      "look marco rosa",
+      "mood rosa neutral",
+      "look rosa marco"
+     ]
+    },
+    {
+     "who": "rosa",
+     "t": "Shh. Baffo dorme.",
+     "en": "Shh. Baffo is asleep.",
+     "do": [
+      "cam rosa mid",
+      "look rosa marco",
+      "mood rosa love"
+     ],
+     "after": [
+      "cam wide",
+      "fx zzz boris",
+      "look marco cam"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "benvenuto",
+  "day": 23,
+  "block": 6,
+  "clip": {
+   "set": "kitchen",
+   "time": "evening",
+   "cast": {
+    "ded": "L",
+    "marco": "C",
+    "rosa": "R"
+   },
+   "props": [],
+   "say": [
+    {
+     "who": "ded",
+     "t": "Benvenuto in prigione, ragazzo.",
+     "en": "Welcome to prison, son.",
+     "do": [
+      "cam wide",
+      "mood ded neutral",
+      "look ded marco",
+      "hold marco suitcase",
+      "mood marco scared",
+      "look marco ded",
+      "hold rosa pot",
+      "mood rosa neutral",
+      "look rosa ded"
+     ]
+    },
+    {
+     "who": "rosa",
+     "t": "La porta è lì.",
+     "en": "There's the door.",
+     "do": [
+      "cam rosa close",
+      "look rosa ded",
+      "mood rosa neutral"
+     ]
+    },
+    {
+     "who": "ded",
+     "t": "…Dopo cena.",
+     "en": "…After dinner.",
+     "do": [
+      "cam ded close",
+      "look ded rosa",
+      "mood ded scared"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "colpo",
+  "day": 23,
+  "block": 7,
+  "clip": {
+   "set": "balcony",
+   "time": "day",
+   "cast": {
+    "ded": "L",
+    "rosa": "R"
+   },
+   "props": [
+    "t=table@C*.8",
+    "r=tv@C*.8 on:t"
+   ],
+   "say": [
+    {
+     "who": "ded",
+     "t": "La televisione è morta.",
+     "en": "The TV is dead.",
+     "do": [
+      "cam wide",
+      "mood ded sad",
+      "look ded r",
+      "hold rosa broom",
+      "mood rosa neutral",
+      "look rosa r"
+     ]
+    },
+    {
+     "who": "rosa",
+     "t": "Ma no, basta un colpo.",
+     "en": "No, no, all it needs is a whack.",
+     "do": [
+      "cam rosa mid",
+      "look rosa r",
+      "mood rosa smug"
+     ],
+     "after": [
+      "cam wide",
+      "unprop r poof",
+      "sfx whoosh",
+      "fx stars t",
+      "jump ded"
+     ]
+    },
+    {
+     "who": "rosa",
+     "t": "…Adesso è morta.",
+     "en": "…Now it's dead.",
+     "do": [
+      "cam wide",
+      "sfx crash",
+      "look rosa down",
+      "look ded down",
+      "mood ded surprised",
+      "mood rosa neutral"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "falso",
+  "day": 24,
+  "block": 1,
+  "clip": {
+   "set": "cafe",
+   "time": "day",
+   "cast": {
+    "enzo": "R",
+    "rosa": "L"
+   },
+   "props": [
+    "t=table@C",
+    "c=espresso@C*.6 on:t"
+   ],
+   "say": [
+    {
+     "who": "enzo",
+     "t": "Rosa, questi soldi sono falsi.",
+     "en": "Rosa, this money is fake.",
+     "do": [
+      "cam wide",
+      "hold enzo banknotes",
+      "mood enzo angry",
+      "look enzo rosa",
+      "mood rosa neutral",
+      "look rosa enzo"
+     ]
+    },
+    {
+     "who": "rosa",
+     "t": "Anche il tuo caffè.",
+     "en": "So is your coffee.",
+     "do": [
+      "cam rosa close",
+      "look rosa enzo",
+      "mood rosa neutral"
+     ],
+     "after": [
+      "cam enzo close",
+      "mood enzo sad",
+      "look enzo cam"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "necessario",
+  "day": 24,
+  "block": 1,
+  "clip": {
+   "set": "forest",
+   "time": "day",
+   "cast": {
+    "marco": "L",
+    "rosa": "R"
+   },
+   "props": [
+    "a=chair@C*1.1",
+    "p=pot@CR*.8",
+    "u=umbrella@CL*.8"
+   ],
+   "say": [
+    {
+     "who": "marco",
+     "t": "Rosa! Avevo detto: solo il necessario!",
+     "en": "Rosa! I said: only what we need!",
+     "do": [
+      "cam wide",
+      "hold marco backpack",
+      "mood marco surprised",
+      "look marco a",
+      "hold rosa basket",
+      "mood rosa neutral",
+      "look rosa marco"
+     ]
+    },
+    {
+     "who": "rosa",
+     "t": "Infatti. Il tavolo è rimasto a casa.",
+     "en": "Exactly. The table stayed at home.",
+     "do": [
+      "cam rosa mid",
+      "look rosa marco",
+      "mood rosa smug"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "pelle",
+  "day": 24,
+  "block": 2,
+  "clip": {
+   "set": "piazza",
+   "time": "day",
+   "cast": {
+    "dima": "L",
+    "pietro": "R"
+   },
+   "props": [
+    "k=chick@CL*.5"
+   ],
+   "say": [
+    {
+     "who": "dima",
+     "t": "Che bella pelle, campione. Qual è il segreto?",
+     "en": "What lovely skin, champ. What's your secret?",
+     "do": [
+      "cam wide",
+      "mood dima happy",
+      "look dima pietro",
+      "think dima face",
+      "hold pietro icecream",
+      "mood pietro neutral",
+      "look pietro dima"
+     ]
+    },
+    {
+     "who": "pietro",
+     "t": "Ho dieci anni.",
+     "en": "I'm ten.",
+     "do": [
+      "cam pietro close",
+      "look pietro cam",
+      "mood pietro neutral"
+     ]
+    },
+    {
+     "who": "dima",
+     "t": "Aspetta, me lo scrivo.",
+     "en": "Hold on, I'm writing that down.",
+     "do": [
+      "cam dima close",
+      "hold dima phone",
+      "look dima down",
+      "mood dima thinking"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "piuttosto",
+  "day": 24,
+  "block": 3,
+  "clip": {
+   "set": "street",
+   "time": "day",
+   "cast": {
+    "giulia": "L",
+    "pietro": "R",
+    "marco": "OFFR"
+   },
+   "props": [
+    "s=ladder@C*2.4"
+   ],
+   "say": [
+    {
+     "who": "marco",
+     "t": "È piuttosto alto, qui…",
+     "en": "It's rather high up here…",
+     "do": [
+      "cam wide",
+      "look giulia up",
+      "look pietro up",
+      "mood giulia scared",
+      "mood pietro neutral"
+     ],
+     "off": true
+    },
+    {
+     "who": "giulia",
+     "t": "Digli di non guardare giù.",
+     "en": "Tell him not to look down.",
+     "do": [
+      "cam giulia mid",
+      "look giulia pietro",
+      "mood giulia angry"
+     ]
+    },
+    {
+     "who": "pietro",
+     "t": "Dice: salta.",
+     "en": "She says: jump.",
+     "do": [
+      "cam pietro close",
+      "look pietro up",
+      "mood pietro neutral"
+     ],
+     "after": [
+      "cam wide",
+      "look giulia pietro",
+      "mood giulia surprised"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "ruolo",
+  "day": 24,
+  "block": 4,
+  "clip": {
+   "set": "office",
+   "time": "day",
+   "cast": {
+    "giulia": "L",
+    "dima": "R"
+   },
+   "props": [
+    "t=table@C",
+    "k=chick@C*.6 on:t"
+   ],
+   "say": [
+    {
+     "who": "giulia",
+     "t": "E lui che ruolo ha?",
+     "en": "And what's his role?",
+     "do": [
+      "cam wide",
+      "mood giulia confused",
+      "look giulia k",
+      "hold dima phone",
+      "look dima down",
+      "mood dima neutral"
+     ]
+    },
+    {
+     "who": "dima",
+     "t": "Responsabile del personale.",
+     "en": "Head of personnel.",
+     "do": [
+      "cam dima mid",
+      "look dima k",
+      "mood dima happy"
+     ],
+     "after": [
+      "cam k mid",
+      "sfx ding"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "paziente",
+  "day": 24,
+  "block": 5,
+  "clip": {
+   "set": "street",
+   "time": "day",
+   "cast": {
+    "rosa": "L",
+    "boris": "C",
+    "dima": "R"
+   },
+   "props": [
+    "k=chick@CR*.5"
+   ],
+   "say": [
+    {
+     "who": "dima",
+     "t": "Che gatto paziente! Mi segue da un'ora.",
+     "en": "What a patient cat! He's been following me for an hour.",
+     "do": [
+      "cam wide",
+      "mood dima happy",
+      "look dima boris",
+      "look boris k",
+      "mood boris neutral",
+      "mood rosa neutral",
+      "look rosa boris"
+     ]
+    },
+    {
+     "who": "rosa",
+     "t": "Non segue Lei.",
+     "en": "It's not you he's following.",
+     "do": [
+      "cam rosa close",
+      "look rosa k",
+      "mood rosa neutral"
+     ],
+     "after": [
+      "cam wide",
+      "mood boris love",
+      "look boris k",
+      "look dima k",
+      "mood dima scared"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "oltre",
+  "day": 24,
+  "block": 6,
+  "clip": {
+   "set": "bedroom",
+   "time": "night",
+   "cast": {
+    "marco": "CR",
+    "ded": "L"
+   },
+   "props": [
+    "w=wall@RR*2"
+   ],
+   "say": [
+    {
+     "who": "marco",
+     "t": "Oltre questo muro c'è Giulia.",
+     "en": "Beyond this wall is Giulia.",
+     "do": [
+      "cam wide",
+      "mood marco sad",
+      "look marco w",
+      "mood ded neutral",
+      "look ded marco"
+     ]
+    },
+    {
+     "who": "ded",
+     "t": "…E il mio letto.",
+     "en": "…And my bed.",
+     "do": [
+      "cam ded close",
+      "mood ded sad",
+      "look ded w"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "evento",
+  "day": 24,
+  "block": 7,
+  "clip": {
+   "set": "piazza",
+   "time": "day",
+   "cast": {
+    "enzo": "L",
+    "pietro": "R"
+   },
+   "props": [
+    "t=table@C",
+    "z=halfpizza@C*1 on:t"
+   ],
+   "say": [
+    {
+     "who": "enzo",
+     "t": "Oggi grande evento: pizza a metà prezzo!",
+     "en": "Big event today: pizza at half price!",
+     "do": [
+      "cam wide",
+      "gest enzo raise",
+      "mood enzo happy",
+      "look enzo cam",
+      "fx confetti enzo",
+      "sfx cheer",
+      "mood pietro neutral",
+      "look pietro z"
+     ]
+    },
+    {
+     "who": "pietro",
+     "t": "Ecco perché è mezza.",
+     "en": "So that's why it's half a pizza.",
+     "do": [
+      "cam pietro close",
+      "look pietro enzo",
+      "mood pietro neutral"
+     ]
+    }
+   ]
+  }
+ }
+]
